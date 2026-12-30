@@ -4,7 +4,13 @@
 
 PgChangeProof rehearses PostgreSQL migrations on synthetic data before you merge them. It records which statements committed, checks your data contracts, measures reader waits and writes portable evidence for review. The merge workflow requires PostgreSQL 16, 17 and 18 to pass independently.
 
-**Public preview for evaluation only. The 24-hour lab campaign passed.** This build has no production signature. Independent machines, hosted GitHub checks and native Windows and macOS runs are still open. The included public keys identify lab evidence only. See [validation](docs/VALIDATION-2.4.0.md) for the current decision and its limits.
+**Public preview for evaluation only.** The 24-hour lab campaign passed. This build has no production signature. The included public keys identify lab evidence only. See the [lab validation report](docs/VALIDATION-2.4.0.md) for the original scope and limitations.
+
+### Hosted checks after publication
+
+[PR #1](https://github.com/onerkoray/pgchangeproof/pull/1) passed [three PostgreSQL rehearsals and the merge gate](https://github.com/onerkoray/pgchangeproof/actions/runs/52802059757). The [Windows MSVC](https://github.com/onerkoray/pgchangeproof/actions/runs/52802063602/job/163441789535) and [Linux GNU](https://github.com/onerkoray/pgchangeproof/actions/runs/52802063602/job/163441789086) jobs built, tested and packaged the corrected CLI on native runners. These checks cover the post-preview commit. The original Preview 2 downloads retain the lab build.
+
+See the [native build history](https://github.com/onerkoray/pgchangeproof/actions/workflows/release.yml) for Apple Silicon and subsequent runs. The merge queue trial, independent-host failover and production signing remain open.
 
 ## Start here
 
