@@ -1,0 +1,28 @@
+  <section class="panel" id="panel-endurance" hidden>
+    <div class="head">
+      <div class="line"><h2>Durability lab</h2><button id="dur-download">Export review JSON</button></div>
+      <p>30 minutes of paced writes per server · Four clients · 100,000 rows · Shared virtual disk. The lab tests PostgreSQL recovery after an immediate stop. Host power failure is outside its scope.</p>
+    </div>
+    <div class="pad">
+      <div class="stress-options">
+        <label>Measurement<select class="sel" id="dur-metric">
+          <option value="latency">Update p95</option><option value="tail">Update p99</option>
+          <option value="tps">Updates per second</option><option value="wal_bytes">WAL generated</option>
+          <option value="checkpoints">Checkpoints</option><option value="autovacuum">Autovacuum runs</option>
+          <option value="dead_estimate">Estimated dead rows</option><option value="space">WAL files on disk</option>
+        </select></label>
+        <label class="dur-time">Sample ending at <output id="dur-clock" for="dur-time"></output><input id="dur-time" type="range" min="1" max="60" value="60" step="1"></label>
+        <a href="#docs/endurance">Protocol and limits →</a>
+      </div>
+      <div id="dur-traces" aria-label="Server measurements"></div>
+      <p class="stress-note" id="dur-note"></p>
+      <div class="line dur-select"><h3 id="dur-server"></h3><span class="badge pass">2 recoveries verified</span></div>
+      <div id="dur-summary" class="kpis"></div>
+      <div class="dur-columns">
+        <div><h3>Database activity</h3><div id="dur-activity"></div></div>
+        <div><h3>Storage probes</h3><div id="dur-disk"></div></div>
+        <div><h3>Crash recovery</h3><div id="dur-cycles"></div></div>
+      </div>
+      <details class="stress-proof"><summary>Verified inputs and timing details</summary><div id="dur-proof"></div></details>
+    </div>
+  </section>

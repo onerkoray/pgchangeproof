@@ -1,0 +1,63 @@
+{
+  "admission": false,
+  "campaign_key_sha256": "e8fbc5b307d520a72bf627b18f3cc08c2bf482ba374aacb30c89b7d6f0aba2ee",
+  "criteria_sha256": "af46f63f06089944fc04e19bc4bceedee81ecc41f3a10ba3663980d9195b360b",
+  "daily_profile": false,
+  "end": 1215,
+  "engine": "2.4.0",
+  "planned": 1440,
+  "previous_sha256": "ff9534c1a8400f05b0aa6c2f079a832896e0bc1c1887b272a03519ba02d1664b",
+  "reconciled": false,
+  "results": [
+    {
+      "clients": [
+        721167,
+        721168,
+        721167,
+        721168
+      ],
+      "elapsed_us": 72900000346,
+      "last_wal_counter_bytes": 7131300744,
+      "major": 16,
+      "minutes": 1215,
+      "progress_sha256": "7d59412eae1e813cf74410742347c59ee81e6aa149aa2ad651f39cd8bf0beef7",
+      "reported_updates": 2884670,
+      "slowest_minute": 2344,
+      "worst_minute_p95_us": 2205
+    },
+    {
+      "clients": [
+        721167,
+        721169,
+        721168,
+        721167
+      ],
+      "elapsed_us": 72900000264,
+      "last_wal_counter_bytes": 7225118151,
+      "major": 17,
+      "minutes": 1215,
+      "progress_sha256": "3e240e494934687542da4854211304619bd78563fec5007e6c689001aff94928",
+      "reported_updates": 2884671,
+      "slowest_minute": 2344,
+      "worst_minute_p95_us": 2100
+    },
+    {
+      "clients": [
+        721168,
+        721168,
+        721168,
+        721167
+      ],
+      "elapsed_us": 72900000204,
+      "last_wal_counter_bytes": 7294599938,
+      "major": 18,
+      "minutes": 1215,
+      "progress_sha256": "a951974191484d5cc5795d0339eb4cb3b62cc846a604ead708bd6f5f3c692cfa",
+      "reported_updates": 2884671,
+      "slowest_minute": 2344,
+      "worst_minute_p95_us": 2191
+    }
+  ],
+  "schema": "pgchangeproof.progress-journal/1",
+  "start": 1201
+}

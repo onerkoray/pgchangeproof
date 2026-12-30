@@ -1,0 +1,12 @@
+{
+  "schema": "pgchangeproof.keyring/1",
+  "algorithm": "ed25519",
+  "keys": [
+    {
+      "key_id": "842e32524562748f",
+      "label": "lab-evidence-130",
+      "public_b64": "zajT1f/Ejyb4EeITWIU154iDcbI3J9J85X7gmyl+z44=",
+      "active": true
+    }
+  ]
+}

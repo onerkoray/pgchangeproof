@@ -1,0 +1,9 @@
+18 safe CC OK verified
+18 concurrent CCC OK verified
+18 rollback RRFS 23502 verified
+18 partial CRFS 23502 verified
+18 autocommit_error CFS 23502 verified
+18 deferred RR 23505 verified
+18 timeout RFS 57014 verified
+18 syntax_error RFS 42601 verified
+18 index_error FS 23505 verified

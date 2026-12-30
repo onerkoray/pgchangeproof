@@ -1,0 +1,6 @@
+PG16 wrong major exit=4 empty=true
+PG16 interrupt exit=130 empty=true
+PG17 wrong major exit=4 empty=true
+PG17 interrupt exit=130 empty=true
+PG18 wrong major exit=4 empty=true
+PG18 interrupt exit=130 empty=true

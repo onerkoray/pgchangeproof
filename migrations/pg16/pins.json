@@ -1,0 +1,11 @@
+{
+  "safe": "c54a1964c73891ce84df6ebd3f89acafe4a402c515faf236e1af13637dcd6e9b",
+  "rollback": "ac097e0065a4a209d1a2d9a35b0da4977d4aeb6e9e76d1e9573830fe52b3c53d",
+  "concurrent": "d7f23dd431568456d69b754c63f7c2af16c48ade48f7e7471b872a8ae65213f9",
+  "deferred": "78dcc80c9257125975345c6576a89c26ffb8a7a195e3b3faa5515d7c3cedfb39",
+  "partial": "c949cb699e07675539c20de53709104c1bca0133e082ca8b248a104f83d5bffb",
+  "index_error": "589a4794a876b90713deab335f84a7a5dbc4e2250ec15f7fed1cb0ecb9ff1e2a",
+  "timeout": "17e6c162876fa856c0f4e42510a0c41dbcbbd73e3614d847fed3ecca8d66866d",
+  "autocommit_error": "4cc3e4e4e2ee0650cde72e7fbc40a1490a42b0ae43001baf15d75d1cd77d73ac",
+  "syntax_error": "181d91dbfdac87dbdc4f8eab44e170c5a7ccd9943f58116c711b8c3d91a5486d"
+}

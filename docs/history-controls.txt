@@ -1,0 +1,16 @@
+test_pull_request_preserves_two_commits (__main__.EventTests.test_pull_request_preserves_two_commits) ... ok
+test_queue_commit_and_base_match (__main__.EventTests.test_queue_commit_and_base_match) ... ok
+test_wrong_repository_or_event (__main__.EventTests.test_wrong_repository_or_event) ... ok
+test_changed_snapshot_and_wrong_key (__main__.HistoryTests.test_changed_snapshot_and_wrong_key) ... ok
+test_cross_project_alias (__main__.HistoryTests.test_cross_project_alias) ... ok
+test_inconsistent_receipt (__main__.HistoryTests.test_inconsistent_receipt) ... ok
+test_missing_major_and_invalid_risk (__main__.HistoryTests.test_missing_major_and_invalid_risk) ... ok
+test_portfolio_and_retry (__main__.HistoryTests.test_portfolio_and_retry) ... ok
+test_refuse_existing_output (__main__.HistoryTests.test_refuse_existing_output) ... ok
+test_replay_and_rollback (__main__.HistoryTests.test_replay_and_rollback) ... ok
+test_untrusted_decision_pin (__main__.HistoryTests.test_untrusted_decision_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.130s
+
+OK

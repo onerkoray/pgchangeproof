@@ -1,0 +1,25 @@
+PgChangeProof 2.4.0 platform checks
+Executables
+1873efa2a1d4110310759e9dfc2d1051023f12deb220fc604288952e3e22cbcd  pgchangeproof
+fa654aec6ec5a5eaf7ee5f1d9515c7649a6ba9c1571239480a237ec764a6adb0  pgchangeproof-musl
+6304e828e3cef9f4f859a624927465d2de298e5b71f0ee1ff77d46c8df3332be  pgchangeproof.exe
+
+Linux x86-64 GNU, signed lab packages
+PASS install 2.3.0
+PASS upgrade to 2.4.0
+PASS roll back to 2.3.0 with an overlap keyring
+PASS upgrade again
+PASS refuse 2.3.0 after its key was revoked, 2.4.0 kept
+PASS refuse an altered 2.4.0 package, 2.4.0 kept
+PASS remove the executable, prefix empty
+
+Linux x86-64 musl
+PASS migration matrices 2.0.0, 2.2.0 and 2.4.0 equal the GNU output
+PASS signing, keyring, inventory, inspect, lint and readiness tests
+
+Windows x86-64 GNU under Wine 9.0 on Linux
+PASS inspect, lint, verify and verify-file equal the Linux output and exit status in seven cases
+PASS a signature created by the Windows executable verifies on Linux
+
+Not executed
+Native Windows, Windows MSVC packaging, native macOS

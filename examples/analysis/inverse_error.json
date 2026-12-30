@@ -1,0 +1,29 @@
+{
+  "schema": "pgchangeproof.plan/0",
+  "fixture": "fixture.sql",
+  "migration": [
+    "add_index.sql"
+  ],
+  "contracts": [
+    {
+      "id": "conserved",
+      "file": "conserved.sql"
+    }
+  ],
+  "probe": "probe.sql",
+  "table": "public.accounts",
+  "columns": [
+    "id",
+    "balance"
+  ],
+  "samples": 200,
+  "keys": 2000,
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 100000,
+    "min_samples": 150
+  },
+  "rollback": [
+    "invalid.sql"
+  ]
+}

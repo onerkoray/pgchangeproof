@@ -1,0 +1,109 @@
+=== m1-pg16 (exit=0) ===
+safe pass verified
+incomplete fail verified
+invalid fail verified
+drift fail verified
+blocked fail verified
+Offline policy, integrity, input and output checks passed
+
+=== m1-pg17 (exit=0) ===
+safe pass verified
+incomplete fail verified
+invalid fail verified
+drift fail verified
+blocked fail verified
+Offline policy, integrity, input and output checks passed
+
+=== m2-mig-docker-16 (exit=0) ===
+16 safe CC OK verified
+16 concurrent CCC OK verified
+16 rollback RRFS 23502 verified
+16 partial CRFS 23502 verified
+16 autocommit_error CFS 23502 verified
+16 deferred RR 23505 verified
+16 timeout RFS 57014 verified
+16 syntax_error RFS 42601 verified
+16 index_error FS 23505 verified
+
+=== m2-mig-native-16 (exit=0) ===
+16 safe CC OK verified
+16 concurrent CCC OK verified
+16 rollback RRFS 23502 verified
+16 partial CRFS 23502 verified
+16 autocommit_error CFS 23502 verified
+16 deferred RR 23505 verified
+16 timeout RFS 57014 verified
+16 syntax_error RFS 42601 verified
+16 index_error FS 23505 verified
+
+=== m2-mig-docker-17 (exit=0) ===
+17 safe CC OK verified
+17 concurrent CCC OK verified
+17 rollback RRFS 23502 verified
+17 partial CRFS 23502 verified
+17 autocommit_error CFS 23502 verified
+17 deferred RR 23505 verified
+17 timeout RFS 57014 verified
+17 syntax_error RFS 42601 verified
+17 index_error FS 23505 verified
+
+=== m2-mig-native-17 (exit=0) ===
+17 safe CC OK verified
+17 concurrent CCC OK verified
+17 rollback RRFS 23502 verified
+17 partial CRFS 23502 verified
+17 autocommit_error CFS 23502 verified
+17 deferred RR 23505 verified
+17 timeout RFS 57014 verified
+17 syntax_error RFS 42601 verified
+17 index_error FS 23505 verified
+
+=== m2-work-16 (exit=0) ===
+native16 clean pass verified
+native16 blocked fail verified
+native16 slower fail verified
+native16 orphan fail verified
+native16 incomplete inconclusive verified
+native16 deadline inconclusive verified
+native16 timeout fail verified
+native16 metadata fail verified
+native16 small inconclusive verified
+native16 slower2 fail verified
+native16 slower3 fail verified
+docker16 clean pass verified
+docker16 blocked fail verified
+docker16 slower fail verified
+docker16 orphan fail verified
+
+=== m2-work-17 (exit=0) ===
+native17 clean pass verified
+native17 blocked fail verified
+native17 slower fail verified
+native17 orphan fail verified
+native17 incomplete inconclusive verified
+native17 deadline inconclusive verified
+native17 timeout fail verified
+native17 metadata fail verified
+native17 small inconclusive verified
+native17 slower2 fail verified
+native17 slower3 fail verified
+docker17 clean pass verified
+docker17 blocked fail verified
+docker17 slower fail verified
+docker17 orphan fail verified
+
+=== m3-ev-16 (exit=0) ===
+{"pg": "16.16", "scenario": "safe", "backend": "docker", "verdict": "pass", "verify_exit": 0, "audit_exit": 0, "roundtrip": true, "manifest_sha256": "6322b5c71bed296b7816f824e1c11e5ded9b4ad907d5ba2442502700ad797f95", "archive_sha256": "b4f1117f6adc23db5d04dad5df556cf54861cf88905ce7ce71d5e45411a450b9", "bytes": 12910}
+{"pg": "16.16", "scenario": "partial", "backend": "docker", "verdict": "fail", "verify_exit": 0, "audit_exit": 1, "roundtrip": true, "manifest_sha256": "3440b18ba846fec8a0d71b73c300ff7deec8da6904d89514fd584e1c057c80ad", "archive_sha256": "50ae1291f19f6607e91c4553235f19d03516d43457cf78d40ff744cb273ddd16", "bytes": 9977}
+{"pg": "16.16", "scenario": "small", "backend": "docker", "verdict": "inconclusive", "verify_exit": 0, "audit_exit": 3, "roundtrip": true, "manifest_sha256": "200d71ccdd6c386a82fe851d9ae79bf936cea61f117c79f5074aac5dc8ac123a", "archive_sha256": "d63c3fc492a70f831ccb032b274e98f055526f780b85eb280a1f5b0f846a414a", "bytes": 28476}
+{"pg": "16.16", "scenario": "safe", "backend": "native", "verdict": "pass", "verify_exit": 0, "audit_exit": 0, "roundtrip": true, "manifest_sha256": "e97d0cd805467febceb2cff87842b179e13c307d3aed0d09297ecd253ab722a0", "archive_sha256": "fc44ef17c598e26ade53a1751e5fc00f5d3e4fd635f75adfb63e713a417f3c90", "bytes": 9581}
+{"pg": "16.16", "scenario": "partial", "backend": "native", "verdict": "fail", "verify_exit": 0, "audit_exit": 1, "roundtrip": true, "manifest_sha256": "9bdd77a526f25ea34e8d404effcc1494f398033c5ff4a1b97330946d2d806f24", "archive_sha256": "38b35909ca6ff065a548f283af0e9e627694814fcd82333fa56254005fb1f2c1", "bytes": 8876}
+{"pg": "16.16", "scenario": "small", "backend": "native", "verdict": "inconclusive", "verify_exit": 0, "audit_exit": 3, "roundtrip": true, "manifest_sha256": "c3fa73a7621e3db83dafa3000ca02e2f6bcef21c86251911256666dc7f7c304d", "archive_sha256": "0486cee8ec793b7c12ed543287133026bfa22f6e6ab7877a91d2284be03336d8", "bytes": 35394}
+
+=== m3-ev-17 (exit=0) ===
+{"pg": "17.12", "scenario": "safe", "backend": "docker", "verdict": "pass", "verify_exit": 0, "audit_exit": 0, "roundtrip": true, "manifest_sha256": "573692b5032ffc8ca1ee618b96119258cd97ac3e40899bbd75d365cc4dd2ea71", "archive_sha256": "4048b0c90a0630eb28d56b7658c7940e73b9c5853fade95c44e9ac3c6d976d32", "bytes": 13042}
+{"pg": "17.12", "scenario": "partial", "backend": "docker", "verdict": "fail", "verify_exit": 0, "audit_exit": 1, "roundtrip": true, "manifest_sha256": "60548359e6a1d895e7939e1adccfb9a54776413676ca440b56a4d64dafcdcd74", "archive_sha256": "2d285347f2b3ec55998155d5f7fd605c5eff455321d371b764d9034e51871bab", "bytes": 9964}
+{"pg": "17.12", "scenario": "small", "backend": "docker", "verdict": "inconclusive", "verify_exit": 0, "audit_exit": 3, "roundtrip": true, "manifest_sha256": "e544be2bf07397d3e27cd4af3a6a5c77576f8f03e4574de7635690f12ea79833", "archive_sha256": "e651ca44926420f34565c0356a7cdd81d478dcad0c45dc43f272b5f62cd6e8ea", "bytes": 30683}
+{"pg": "17.12", "scenario": "safe", "backend": "native", "verdict": "pass", "verify_exit": 0, "audit_exit": 0, "roundtrip": true, "manifest_sha256": "cd0c03ad3abc47e5e22fb5fc18bb33194a6026270914cd91ce2343557cde840b", "archive_sha256": "0372293871c01f029d84b80246f7c84d454cccd4a0fc51966f4828100ce1ebac", "bytes": 9688}
+{"pg": "17.12", "scenario": "partial", "backend": "native", "verdict": "fail", "verify_exit": 0, "audit_exit": 1, "roundtrip": true, "manifest_sha256": "8066b00c2dfd79fe5640102cdddd7e59d3534cc833978a62c561847b2877a4b6", "archive_sha256": "b596659142bf99060af7a14d59a2ae736404c7b3394b024df04710411fbe61ee", "bytes": 8886}
+{"pg": "17.12", "scenario": "small", "backend": "native", "verdict": "inconclusive", "verify_exit": 0, "audit_exit": 3, "roundtrip": true, "manifest_sha256": "c6f771d7fdaaea8a43d272edb1e3352e11639defded2f6785571471ef9803175", "archive_sha256": "9d3a71fe4fa4a1b52c2435e536a200a78f38a5811bbf9d150a3f0e2d540f89d3", "bytes": 34840}

@@ -1,0 +1,29 @@
+{
+  "admission": false,
+  "bad_checksums": 0,
+  "blocks_checked": 6877,
+  "clean_stop": true,
+  "clients": [
+    48902,
+    48903,
+    48903,
+    48901
+  ],
+  "daily_profile": false,
+  "marker_rows": 0,
+  "matched_rows": 100000,
+  "postgres": "16.16",
+  "progress_sha256": "91e99ce07ae15de2dca085a37f7bfb8ff57f98e6c121160e2820bba645a9acb8",
+  "recovered_clients": [
+    49216,
+    49216,
+    49216,
+    49213
+  ],
+  "recovered_updates": 196861,
+  "redo": true,
+  "reported_updates": 195609,
+  "rows_sha256": "9e65505e370a0e89ceaa0bdfe869dde226bb789f171a32cae2e4685f067fd842",
+  "schema": "pgchangeproof.offline-recovery/1",
+  "tail_updates": 1252
+}

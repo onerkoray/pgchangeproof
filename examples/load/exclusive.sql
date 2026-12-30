@@ -1,0 +1,1 @@
+LOCK TABLE public.accounts IN ACCESS EXCLUSIVE MODE

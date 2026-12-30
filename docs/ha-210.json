@@ -1,0 +1,97 @@
+{
+  "admission": false,
+  "results": [
+    {
+      "faster_cutovers": 3,
+      "median_paired_delta_us": 15770.5,
+      "postgres": "16.16",
+      "profiles": [
+        {
+          "cutovers": 8,
+          "max_us": 386061,
+          "median_catchup_us": 212342.0,
+          "median_promotion_us": 146858.0,
+          "median_rebuild_us": 1302162.5,
+          "median_route_us": 31769.5,
+          "median_us": 256274.5,
+          "over_1s": 0,
+          "profile": "control"
+        },
+        {
+          "cutovers": 8,
+          "max_us": 311315,
+          "median_catchup_us": 182947.5,
+          "median_promotion_us": 161425.5,
+          "median_rebuild_us": 1306755.0,
+          "median_route_us": 27384.5,
+          "median_us": 272804.5,
+          "over_1s": 0,
+          "profile": "fast"
+        }
+      ],
+      "sha256": "ec819a80eedfe61daac6d90e31d9ee016de82f2559f3aa324f4464753f73ee05"
+    },
+    {
+      "faster_cutovers": 4,
+      "median_paired_delta_us": -3546.5,
+      "postgres": "17.12",
+      "profiles": [
+        {
+          "cutovers": 8,
+          "max_us": 319446,
+          "median_catchup_us": 178371.0,
+          "median_promotion_us": 127553.5,
+          "median_rebuild_us": 1106997.5,
+          "median_route_us": 26463.5,
+          "median_us": 218158.0,
+          "over_1s": 0,
+          "profile": "control"
+        },
+        {
+          "cutovers": 8,
+          "max_us": 274431,
+          "median_catchup_us": 166061.0,
+          "median_promotion_us": 125815.5,
+          "median_rebuild_us": 1165339.0,
+          "median_route_us": 26158.5,
+          "median_us": 221426.0,
+          "over_1s": 0,
+          "profile": "fast"
+        }
+      ],
+      "sha256": "1e8447883e55738966ddbdb5e90219d54091af089113411012e83b829d0b0166"
+    },
+    {
+      "faster_cutovers": 4,
+      "median_paired_delta_us": 8077.5,
+      "postgres": "18.7",
+      "profiles": [
+        {
+          "cutovers": 8,
+          "max_us": 367787,
+          "median_catchup_us": 160595.5,
+          "median_promotion_us": 182537.0,
+          "median_rebuild_us": 1284771.5,
+          "median_route_us": 29041.0,
+          "median_us": 287450.0,
+          "over_1s": 0,
+          "profile": "control"
+        },
+        {
+          "cutovers": 8,
+          "max_us": 406344,
+          "median_catchup_us": 130404.5,
+          "median_promotion_us": 175993.0,
+          "median_rebuild_us": 1251968.5,
+          "median_route_us": 29145.5,
+          "median_us": 281618.0,
+          "over_1s": 0,
+          "profile": "fast"
+        }
+      ],
+      "sha256": "8b1a26c05cc0e6eec2e335bb3cdeaae4c4ae14a9a37e685c7a767989645700a8"
+    }
+  ],
+  "schema": "pgchangeproof.ha-review/1",
+  "signer": "ac12a9d5801c6e2b"
+}

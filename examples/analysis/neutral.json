@@ -1,0 +1,30 @@
+{
+  "schema": "pgchangeproof.plan/0",
+  "fixture": "fixture.sql",
+  "migration": [
+    "noop.sql"
+  ],
+  "contracts": [
+    {
+      "id": "conserved",
+      "file": "conserved.sql"
+    }
+  ],
+  "probe": "probe.sql",
+  "table": "public.accounts",
+  "columns": [
+    "id",
+    "balance"
+  ],
+  "samples": 200,
+  "keys": 2000,
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 100000,
+    "min_samples": 150
+  },
+  "rollback": [
+    "noop.sql"
+  ],
+  "expected_schema_sha256": "527d6becf5df811aa2214cf6aff1f30d285303be1ca25f7131734a9fe2a1d38f"
+}

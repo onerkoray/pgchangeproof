@@ -1,0 +1,112 @@
+{
+  "schema": "pgchangeproof.report/0",
+  "verdict": "fail",
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 200000,
+    "min_samples": 100,
+    "max_regression_bps": 100000
+  },
+  "checks": [
+    {
+      "rule": "migration",
+      "status": "pass",
+      "detail": "Committed"
+    },
+    {
+      "rule": "execution",
+      "status": "pass",
+      "detail": "2 of 2 committed, committed"
+    },
+    {
+      "rule": "contract_coverage",
+      "status": "pass",
+      "detail": "6 required assertions"
+    },
+    {
+      "rule": "contract.count",
+      "status": "pass",
+      "detail": "before true, after true, restored true"
+    },
+    {
+      "rule": "contract.total",
+      "status": "pass",
+      "detail": "before true, after true, restored true"
+    },
+    {
+      "rule": "contract.currency",
+      "status": "pass",
+      "detail": "before true, after true, restored true"
+    },
+    {
+      "rule": "contract.epoch",
+      "status": "pass",
+      "detail": "before true, after true, restored true"
+    },
+    {
+      "rule": "contract.orphan_count",
+      "status": "fail",
+      "detail": "before true, after false, restored true"
+    },
+    {
+      "rule": "contract.linked",
+      "status": "fail",
+      "detail": "before true, after false, restored true"
+    },
+    {
+      "rule": "protected_rows",
+      "status": "pass",
+      "detail": "1000 to 1000 rows, 0 changed, 0 missing, 0 added, column coverage true"
+    },
+    {
+      "rule": "fresh_restore",
+      "status": "pass",
+      "detail": "1000 to 1000 rows, 0 changed, 0 missing, 0 added, column coverage true"
+    },
+    {
+      "rule": "workload.primary.baseline",
+      "status": "pass",
+      "detail": "120 ok, 0 errors (0 canceled), 0 unissued, p95 8363 us"
+    },
+    {
+      "rule": "workload.primary.during",
+      "status": "pass",
+      "detail": "41 ok, 0 errors (0 canceled), 0 unissued, p95 unknown us"
+    },
+    {
+      "rule": "workload.primary.post",
+      "status": "pass",
+      "detail": "120 ok, 0 errors (0 canceled), 0 unissued, p95 7499 us"
+    },
+    {
+      "rule": "regression.primary",
+      "status": "pass",
+      "detail": "p95 change -1033 bps, limit 100000 bps"
+    },
+    {
+      "rule": "workload.orders.baseline",
+      "status": "pass",
+      "detail": "120 ok, 0 errors (0 canceled), 0 unissued, p95 9717 us"
+    },
+    {
+      "rule": "workload.orders.during",
+      "status": "pass",
+      "detail": "41 ok, 0 errors (0 canceled), 0 unissued, p95 unknown us"
+    },
+    {
+      "rule": "workload.orders.post",
+      "status": "pass",
+      "detail": "120 ok, 0 errors (0 canceled), 0 unissued, p95 8322 us"
+    },
+    {
+      "rule": "regression.orders",
+      "status": "pass",
+      "detail": "p95 change -1435 bps, limit 100000 bps"
+    },
+    {
+      "rule": "reader_wait",
+      "status": "inconclusive",
+      "detail": "5 polls, 2 blocked, max observed 34789 us, max gap 96896 us, limit 100 ms"
+    }
+  ]
+}

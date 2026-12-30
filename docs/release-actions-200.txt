@@ -1,0 +1,2 @@
+push matching plans act exit 0 archives 7 qualified 1
+push foreign PG18 plan act exit 1 archives 6 qualified 0

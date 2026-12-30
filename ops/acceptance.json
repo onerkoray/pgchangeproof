@@ -1,0 +1,26 @@
+{
+  "schema": "pgchangeproof.acceptance/1",
+  "minutes": 1440,
+  "recovery_point": {
+    "max_unreconciled_rows": 0
+  },
+  "recovery_time": {
+    "max_restart_us": 60000000,
+    "max_failover_through_write_us": 60000000
+  },
+  "load": {
+    "min_updates_per_minute": 1200,
+    "max_statement_us": 30000000,
+    "max_hourly_p95_us": 100000
+  },
+  "resources": {
+    "max_runner_growth_kib": 32768,
+    "max_postmaster_growth_kib": 16384,
+    "max_relation_growth_bps": 15000,
+    "max_wal_per_update_growth_bps": 15000
+  },
+  "maintenance": {
+    "min_checkpoints": 1380,
+    "min_autovacuum": 144
+  }
+}

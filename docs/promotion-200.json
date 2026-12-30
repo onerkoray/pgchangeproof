@@ -1,0 +1,67 @@
+{
+  "admission": false,
+  "results": [
+    {
+      "postgres": "16.16",
+      "settings": [
+        {
+          "max_us": 223107,
+          "median_us": 120294,
+          "over_one_second": 0,
+          "retry_ms": 5000,
+          "trials": 6
+        },
+        {
+          "max_us": 127741,
+          "median_us": 122559,
+          "over_one_second": 0,
+          "retry_ms": 250,
+          "trials": 6
+        }
+      ],
+      "sha256": "1b14163f9a18f92bb1c365aa4db8c3e751620e7b25166002d6846edc573085ba"
+    },
+    {
+      "postgres": "17.12",
+      "settings": [
+        {
+          "max_us": 5140554,
+          "median_us": 123350,
+          "over_one_second": 1,
+          "retry_ms": 5000,
+          "trials": 6
+        },
+        {
+          "max_us": 145904,
+          "median_us": 123309,
+          "over_one_second": 0,
+          "retry_ms": 250,
+          "trials": 6
+        }
+      ],
+      "sha256": "ea9f8f9e161f85bbef37f352f7eed0094de6debd6f0aa5afb66d380be6deee6f"
+    },
+    {
+      "postgres": "18.7",
+      "settings": [
+        {
+          "max_us": 127890,
+          "median_us": 124018,
+          "over_one_second": 0,
+          "retry_ms": 5000,
+          "trials": 6
+        },
+        {
+          "max_us": 145541,
+          "median_us": 127342,
+          "over_one_second": 0,
+          "retry_ms": 250,
+          "trials": 6
+        }
+      ],
+      "sha256": "7645f5c41a7be69b7c853bb5a7e5f9f9d121029252d6f5e73d5a1ec5cf15b11a"
+    }
+  ],
+  "schema": "pgchangeproof.promotion-review/1",
+  "signer": "480f97ba18441b2d"
+}

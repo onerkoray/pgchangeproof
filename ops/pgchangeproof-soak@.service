@@ -1,0 +1,26 @@
+[Unit]
+Description=PgChangeProof daily PostgreSQL recovery campaign %i
+After=local-fs.target
+
+[Service]
+Type=exec
+User=pgchangeproof
+Group=pgchangeproof
+WorkingDirectory=/opt/pgchangeproof
+StateDirectory=pgchangeproof
+StateDirectoryMode=0700
+UMask=0077
+ExecStartPre=/usr/bin/python3 -I scripts/run_resilience.py --check-only --profile daily --output /var/lib/pgchangeproof/%i --pg16 /usr/lib/postgresql/16/bin --pg17 /usr/lib/postgresql/17/bin --pg18 /usr/lib/postgresql/18/bin
+ExecStart=/usr/bin/python3 -I scripts/run_resilience.py --profile daily --output /var/lib/pgchangeproof/%i --pg16 /usr/lib/postgresql/16/bin --pg17 /usr/lib/postgresql/17/bin --pg18 /usr/lib/postgresql/18/bin
+RuntimeMaxSec=25h
+TimeoutStopSec=8min
+KillMode=mixed
+Restart=no
+PrivateTmp=yes
+PrivateNetwork=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6

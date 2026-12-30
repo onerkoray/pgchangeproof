@@ -1,0 +1,7 @@
+{
+  "schema": "pgchangeproof.public-key/1",
+  "algorithm": "ed25519",
+  "key_id": "c6c43d10108e1872",
+  "label": "disposable-lab",
+  "public_b64": "rhFAlU1+nYW/FIXzoVcY1KkXEhGRQ4O62sHimFR7US8="
+}

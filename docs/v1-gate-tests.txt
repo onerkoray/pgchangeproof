@@ -1,0 +1,11 @@
+test_artifact_binding (__main__.Gate.test_artifact_binding) ... ok
+test_fail_closed (__main__.Gate.test_fail_closed) ... ok
+test_matrix (__main__.Gate.test_matrix) ... ok
+test_reject_invalid_entries (__main__.Gate.test_reject_invalid_entries) ... ok
+test_single_major_veto (__main__.Gate.test_single_major_veto) ... ok
+test_stricter_base_policy (__main__.Gate.test_stricter_base_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.874s
+
+OK

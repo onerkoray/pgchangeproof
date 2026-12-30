@@ -1,0 +1,8 @@
+test_no_secret_keys_in_dist_or_unexpected_paths (__main__.OssReadinessTests.test_no_secret_keys_in_dist_or_unexpected_paths) ... ok
+test_required_oss_files_present_and_nonempty (__main__.OssReadinessTests.test_required_oss_files_present_and_nonempty) ... ok
+test_version_alignment_across_workspace_and_artifacts (__main__.OssReadinessTests.test_version_alignment_across_workspace_and_artifacts) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+OK

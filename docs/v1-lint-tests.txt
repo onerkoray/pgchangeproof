@@ -1,0 +1,10 @@
+test_comments_and_string_literals_are_ignored (__main__.LintTests.test_comments_and_string_literals_are_ignored) ... ok
+test_concurrent_in_transaction_fails_without_leaking_sql (__main__.LintTests.test_concurrent_in_transaction_fails_without_leaking_sql) ... ok
+test_example_partial_warns_non_atomic_prefix (__main__.LintTests.test_example_partial_warns_non_atomic_prefix) ... ok
+test_example_safe_has_no_errors_and_strict_flags_lock_warning (__main__.LintTests.test_example_safe_has_no_errors_and_strict_flags_lock_warning) ... ok
+test_example_small_warns_insufficient_samples (__main__.LintTests.test_example_small_warns_insufficient_samples) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.017s
+
+OK

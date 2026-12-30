@@ -1,0 +1,419 @@
+{
+  "schema": "pgchangeproof.preflight/1",
+  "version": "2.4.0",
+  "platform": "linux",
+  "binary": "pgchangeproof",
+  "binary_sha256": "1873efa2a1d4110310759e9dfc2d1051023f12deb220fc604288952e3e22cbcd",
+  "passed": true,
+  "steps_passed": 53,
+  "steps_total": 53,
+  "steps": [
+    {
+      "name": "cargo_fmt",
+      "ok": true,
+      "exit_code": 0,
+      "log": null,
+      "log_sha256": null
+    },
+    {
+      "name": "cargo_clippy",
+      "ok": true,
+      "exit_code": 0,
+      "log": null,
+      "log_sha256": null
+    },
+    {
+      "name": "cargo_test",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-rust-tests.txt",
+      "log_sha256": "ff8e569b0d6c4e53614bd2bf89ef587d806edc8b536c3103b57449b8c0a1bf29"
+    },
+    {
+      "name": "compatibility_88",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-compatibility.txt",
+      "log_sha256": "1bff7550b820ec4630a8543ae7b4fc37460039c2993c1d844db5aa7c93769039"
+    },
+    {
+      "name": "m4_gate",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-gate-tests.txt",
+      "log_sha256": "411675e7556cd1be1b479620e4dfaa48651d0c674e8023fcd13659e6dd68952c"
+    },
+    {
+      "name": "m5_signing",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-signing-tests.txt",
+      "log_sha256": "639c71f54cf61e1314b76dc519231dca09ff12c0cc670b73df5058fd9a101934"
+    },
+    {
+      "name": "m5_sbom",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-sbom-tests.txt",
+      "log_sha256": "55ae83202ae8909cf0a1365e674e131d491ae0d2dc23ed5b1d40d57665f9887a"
+    },
+    {
+      "name": "m5_release",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-release-tests.txt",
+      "log_sha256": "e21c4e4bcb1f7693726b164fe7bc954ca1eab810bae32a90bd418aae4496b3e6"
+    },
+    {
+      "name": "m6_inspect",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-inspect-tests.txt",
+      "log_sha256": "42d5a418c72ae3d5a6a7d4a5a2b323c850952d68122d4e1e909c57cf440d418b"
+    },
+    {
+      "name": "m6_oss_readiness",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-oss-tests.txt",
+      "log_sha256": "d6210e1d68be43e86803e217f846d23e44e37ebde87948e1706ff5e393bd316c"
+    },
+    {
+      "name": "v1_lint",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-lint-tests.txt",
+      "log_sha256": "aaaa90dbcf84d6c155115661a94dc506f8989cdc0ed38c4feff250a5c8918be0"
+    },
+    {
+      "name": "v1_keyring_and_sums",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-keyring-tests.txt",
+      "log_sha256": "2fea096a5d9ec1562b97c2c4dbc2237232bc65f3594982ea4dece210c284873c"
+    },
+    {
+      "name": "signed_delivery",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-delivery-tests.txt",
+      "log_sha256": "1aaf87d8b2b1c8048f389b0695b622a46c632e78444dcc832fb1af7d205b7580"
+    },
+    {
+      "name": "signed_live_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/v1-live-matrix.jsonl",
+      "log_sha256": "bb045d5cfd5095d917f2b5e6029586905ca672c56428617fc5f29bb2fa9103c6"
+    },
+    {
+      "name": "pg18_migrations",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/pg18-migrations.txt",
+      "log_sha256": "0727c00db3d4bdd5ac9635299532395bd55be8089b7f475e23136dd5d6e20dac"
+    },
+    {
+      "name": "three_major_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-110.jsonl",
+      "log_sha256": "55de7a16aeec44e7149f175fcbf2790a7f0d3c6b460e567b5a20b81e57d86d83"
+    },
+    {
+      "name": "release_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/release-controls.txt",
+      "log_sha256": "7cc2eeee89e403d279754a2465c8cfe15bf1576140f3570f5c2dbccc9b83df6d"
+    },
+    {
+      "name": "analysis_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-120.jsonl",
+      "log_sha256": "01f3a8bb24eea9511b47bff54681e959e024ded39a7dae73da6b69202b3e9f1c"
+    },
+    {
+      "name": "analysis_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/analysis-controls.txt",
+      "log_sha256": "c90f2af9485738fd3a01fb60c9a43e62558f8a4d79c38e5407b18bab27bd6d19"
+    },
+    {
+      "name": "calibration_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-130.jsonl",
+      "log_sha256": "e99b7597f44a5d1c92e8cd358994c5807ee774017304d6556bca3caa4525c4d1"
+    },
+    {
+      "name": "calibration_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/calibration-controls.txt",
+      "log_sha256": "f427e63f548a3a7acf5c761aa51539afbb1f81bccbd41278c677a358469e2b91"
+    },
+    {
+      "name": "qualification_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-140.jsonl",
+      "log_sha256": "0138f4fd824861ed79e52fa206e35e194caecfd15922cfe3a880e748c709cecf"
+    },
+    {
+      "name": "site_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-150.jsonl",
+      "log_sha256": "c751ff54c47e2e175f255efd935562121ddf6dba63f991473dc288f86f271fa7"
+    },
+    {
+      "name": "history_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-160.jsonl",
+      "log_sha256": "3a38313a3729f167ce7ddea2a95a68969665f9869428b4c2a0d30c5d3f25db9a"
+    },
+    {
+      "name": "stress_release_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-170.jsonl",
+      "log_sha256": "5e3a6cc6002e4bd5e3f7700e5fa4db614ec840df0945739f67e5a6a4fbfc9e90"
+    },
+    {
+      "name": "contention_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-180.jsonl",
+      "log_sha256": "628e87a9dfb79a1eae8253680596c160e23d2f1abb550837c93a369ef999290d"
+    },
+    {
+      "name": "endurance_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-190.jsonl",
+      "log_sha256": "8bede1b08d7df9d9f4926cf1132fb7f7d28bcba644bcb50bb3402527d59f4792"
+    },
+    {
+      "name": "recovery_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-200.jsonl",
+      "log_sha256": "7554b571eb0eb61ebdc87a9f7c2e08dcfba7f412d590d76525210ab8871d1a6b"
+    },
+    {
+      "name": "ha_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-210.jsonl",
+      "log_sha256": "ad323909fa478edfc60c643812770298c82ff7212f68992a7c21c10af7a2a0cc"
+    },
+    {
+      "name": "ha_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/ha-210.json",
+      "log_sha256": "1c863a2f1cb60cc83772a99d6f61a79efc240538c109b7c32ef6790b41f0c6ba"
+    },
+    {
+      "name": "ha_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/ha-controls.txt",
+      "log_sha256": "765eb65d77c1245e8831a20917a7fffe85fa005174ef4516b532a8e5b7ed746f"
+    },
+    {
+      "name": "partition_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-220.jsonl",
+      "log_sha256": "73be2482ed4450c0074dcbb992a1aa336ba98ccea20de8fe04e9aaa9f17d885c"
+    },
+    {
+      "name": "partition_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/partition-230.json",
+      "log_sha256": "447cd60bd18ead16537e11dcbd296b3ded15862d231890b22b1e367a3a67121a"
+    },
+    {
+      "name": "partition_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/partition-controls.txt",
+      "log_sha256": "5183403216cd28a19546c4c08ab33c2aecc3c4d5b14f01b83ecf9c7677e1d378"
+    },
+    {
+      "name": "quorum_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-230.jsonl",
+      "log_sha256": "a159199b6b1cf36f107081397d12591ecba74d4fab2d3a62f1756364e39cc7a1"
+    },
+    {
+      "name": "quorum_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/quorum-230.json",
+      "log_sha256": "3f01084f5dd3c21d624ce9002d59eab126f003a3a52d7cb41839b729a6d32314"
+    },
+    {
+      "name": "quorum_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/quorum-controls.txt",
+      "log_sha256": "0430f2258f50514072d2ab68f0735a0b762702e8df10504a5de7922affc5a0d3"
+    },
+    {
+      "name": "release_matrix",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/matrix-240.jsonl",
+      "log_sha256": "fc49d6398fa369109461bf8363e05182e6b7a4c52e3c2c8313c10108b38bbfcc"
+    },
+    {
+      "name": "failover_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/failover-240.json",
+      "log_sha256": "74cfa1c290bd13de153c473e115f920615000d28f051a2148ada9c7ccb895b9e"
+    },
+    {
+      "name": "failover_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/failover-controls.txt",
+      "log_sha256": "c064034371dbf06bf822ab425cc69ecd5a603bbb7b340752f94229354f048ea9"
+    },
+    {
+      "name": "acceptance_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/acceptance-controls.txt",
+      "log_sha256": "44a270ce8c5358cca75d18d9208f36ffcdf97095dba8ed8fada789e444a0a64f"
+    },
+    {
+      "name": "recovery_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/recovery-240.json",
+      "log_sha256": "4e1dd1d8f2b6b5f1d65f4b65474a4fd23da68d9286f56606531ad3011d9dca2a"
+    },
+    {
+      "name": "daily_assessment",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/daily-240.json",
+      "log_sha256": "20e6753a68b0608eb9eea1722b2cce28247ea6eef59779ace875ee9bdda8b52f"
+    },
+    {
+      "name": "recovery_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/recovery-controls.txt",
+      "log_sha256": "f6892098728de8ac16c26a74b26b6608de90dea3b3f422080f5e069b33770427"
+    },
+    {
+      "name": "endurance_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/endurance-190.json",
+      "log_sha256": "ad6dae2a8cef7c0706e4d09b4ef91bd6f829779c0035529b1a936caf6979fb23"
+    },
+    {
+      "name": "endurance_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/endurance-controls.txt",
+      "log_sha256": "b6f28436deba955050e67752e2f7d91de8a98437db662be478bf51d04ee9e38c"
+    },
+    {
+      "name": "contention_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/contention-180.json",
+      "log_sha256": "4c07007d6888c78564392cce2da81c50470b8ca077d9af6e9c37290518d5b20f"
+    },
+    {
+      "name": "contention_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/contention-controls.txt",
+      "log_sha256": "8b6c46c537ef902975b89061eaf07449e756bef14d907b38ef66dfa882057207"
+    },
+    {
+      "name": "qualification_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/qualification-controls.txt",
+      "log_sha256": "4e3e1d259f5b998e8b947264c88d0c44f18d5840d5e990bb9c3d55c6da1a35e2"
+    },
+    {
+      "name": "history_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/history-controls.txt",
+      "log_sha256": "1eb50f9adfdf784ce4708dfcb84c5c819a7e068d14be73de95d5066cc5460fb2"
+    },
+    {
+      "name": "stress_replay",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/stress-170.json",
+      "log_sha256": "229358bd1cdc8dbca5a25d4aceea1fcc23f85242545c92f42998e3cdfbb6051a"
+    },
+    {
+      "name": "stress_controls",
+      "ok": true,
+      "exit_code": 0,
+      "log": "docs/stress-controls.txt",
+      "log_sha256": "10371d934d5e7b28960dff0191d579bfd0c063a2c706dd25ac77c12160a916cd"
+    },
+    {
+      "name": "workflow_audit",
+      "ok": true,
+      "exit_code": 0,
+      "details": [
+        {
+          "workflow": "migration.yml",
+          "uses_count": 15,
+          "unpinned": [],
+          "pull_request_target": false,
+          "contents_read_only": true,
+          "checkouts_persist_false": "8/8",
+          "ok": true
+        },
+        {
+          "workflow": "offline.yml",
+          "uses_count": 1,
+          "unpinned": [],
+          "pull_request_target": false,
+          "contents_read_only": true,
+          "checkouts_persist_false": "1/1",
+          "ok": true
+        },
+        {
+          "workflow": "release.yml",
+          "uses_count": 13,
+          "unpinned": [],
+          "pull_request_target": false,
+          "contents_read_only": true,
+          "checkouts_persist_false": "3/3",
+          "ok": true
+        },
+        {
+          "workflow": "site.yml",
+          "uses_count": 2,
+          "unpinned": [],
+          "pull_request_target": false,
+          "contents_read_only": true,
+          "checkouts_persist_false": "1/1",
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

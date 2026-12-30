@@ -1,0 +1,10 @@
+test_all_12_demo_signatures_verify_and_audit (__main__.SigningTests.test_all_12_demo_signatures_verify_and_audit) ... ok
+test_keygen_refuses_overwrite (__main__.SigningTests.test_keygen_refuses_overwrite) ... ok
+test_sign_and_verify_file_roundtrip (__main__.SigningTests.test_sign_and_verify_file_roundtrip) ... ok
+test_signed_ci_exchange_handoff (__main__.SigningTests.test_signed_ci_exchange_handoff) ... ok
+test_signed_gate_and_tamper_rejection (__main__.SigningTests.test_signed_gate_and_tamper_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.409s
+
+OK

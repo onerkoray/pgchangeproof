@@ -1,0 +1,78 @@
+{
+  "accepted": true,
+  "admission": false,
+  "criteria_sha256": "af46f63f06089944fc04e19bc4bceedee81ecc41f3a10ba3663980d9195b360b",
+  "daily_profile": true,
+  "limits": {
+    "max_failover_through_write_us": 60000000,
+    "max_hourly_p95_us": 100000,
+    "max_postmaster_growth_kib": 16384,
+    "max_relation_growth_bps": 15000,
+    "max_restart_us": 60000000,
+    "max_runner_growth_kib": 32768,
+    "max_statement_us": 30000000,
+    "max_unreconciled_rows": 0,
+    "max_wal_per_update_growth_bps": 15000,
+    "min_autovacuum": 144,
+    "min_checkpoints": 1380,
+    "min_updates_per_minute": 1200
+  },
+  "minutes": 1440,
+  "results": [
+    {
+      "exceeded": [],
+      "observed": {
+        "max_failover_through_write_us": 223759,
+        "max_hourly_p95_us": 1536,
+        "max_postmaster_growth_kib": 0,
+        "max_relation_growth_bps": 10000,
+        "max_restart_us": 51469,
+        "max_runner_growth_kib": 5832,
+        "max_statement_us": 501259,
+        "max_unreconciled_rows": 0,
+        "max_wal_per_update_growth_bps": 11622,
+        "min_autovacuum": 2337,
+        "min_checkpoints": 1439,
+        "min_updates_per_minute": 2344
+      },
+      "postgres": "16.16"
+    },
+    {
+      "exceeded": [],
+      "observed": {
+        "max_failover_through_write_us": 224999,
+        "max_hourly_p95_us": 1523,
+        "max_postmaster_growth_kib": 0,
+        "max_relation_growth_bps": 10000,
+        "max_restart_us": 50791,
+        "max_runner_growth_kib": 5804,
+        "max_statement_us": 501639,
+        "max_unreconciled_rows": 0,
+        "max_wal_per_update_growth_bps": 11878,
+        "min_autovacuum": 2221,
+        "min_checkpoints": 1439,
+        "min_updates_per_minute": 2344
+      },
+      "postgres": "17.12"
+    },
+    {
+      "exceeded": [],
+      "observed": {
+        "max_failover_through_write_us": 224811,
+        "max_hourly_p95_us": 1535,
+        "max_postmaster_growth_kib": 0,
+        "max_relation_growth_bps": 10000,
+        "max_restart_us": 70434,
+        "max_runner_growth_kib": 5816,
+        "max_statement_us": 501820,
+        "max_unreconciled_rows": 0,
+        "max_wal_per_update_growth_bps": 13327,
+        "min_autovacuum": 2092,
+        "min_checkpoints": 1439,
+        "min_updates_per_minute": 2344
+      },
+      "postgres": "18.7"
+    }
+  ],
+  "schema": "pgchangeproof.daily-assessment/1"
+}

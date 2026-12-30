@@ -1,0 +1,9 @@
+{
+  "schema": "pgchangeproof.failover-acceptance/1",
+  "trials_per_major": 5,
+  "max_missing_acknowledged": 0,
+  "max_acknowledged_without_quorum": 0,
+  "max_unplanned_outage_ms": 120000,
+  "max_planned_outage_ms": 60000,
+  "max_degraded_gap_ms": 60000
+}

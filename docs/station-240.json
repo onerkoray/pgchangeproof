@@ -1,0 +1,332 @@
+{
+  "accepted": true,
+  "binary_sha256": "1873efa2a1d4110310759e9dfc2d1051023f12deb220fc604288952e3e22cbcd",
+  "distinct_accounts": 4,
+  "hosted_provenance": false,
+  "path": "production-code-with-simulated-provenance",
+  "placeholder_candidates": [
+    "aarch64-apple-darwin",
+    "x86_64-pc-windows-msvc"
+  ],
+  "production_signature": false,
+  "schema": "pgchangeproof.station-drill/1",
+  "separate_machines": false,
+  "steps": [
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "producer",
+      "step": "producer creates evidence-producer"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "approver",
+      "step": "approver creates release-approver"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "signer",
+      "step": "signer creates release-signer-1"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "producer",
+      "step": "producer cannot read the approver key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "producer",
+      "step": "producer cannot read the signer key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "approver cannot read the producer key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "approver cannot read the signer key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "signer cannot read the producer key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "signer cannot read the approver key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "consumer",
+      "step": "consumer cannot read the producer key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "consumer",
+      "step": "consumer cannot read the approver key"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "consumer",
+      "step": "consumer cannot read the signer key"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "completed",
+      "role": "signer",
+      "step": "signer has no network interface"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "signer cannot open a connection"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "approver",
+      "step": "approver prepares policy authority-1"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "altered candidate is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "altered candidate with its own digest is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "other commit is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "other target is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "unpinned policy is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "approver cannot also be the signer"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "unpinned campaign is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "missing provenance is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "approver",
+      "step": "approver authorizes the candidate"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "edited approval is refused"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "producer key cannot sign a release"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "completed",
+      "role": "signer",
+      "step": "offline signer issues release 1"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "existing release is preserved"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "consumer",
+      "step": "consumer installs release 1"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "consumer",
+      "step": "wrong version is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "consumer",
+      "step": "approver key cannot verify a release"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "consumer",
+      "step": "altered package is refused"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "signer",
+      "step": "signer creates release-signer-2"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "approver",
+      "step": "approver builds the overlap keyring"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "approver",
+      "step": "approver builds the retired keyring"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "approver",
+      "step": "approver prepares policy authority-2"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "old approval is refused under the new policy"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "approver",
+      "step": "policy cannot name a revoked signer"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "approver",
+      "step": "approver authorizes the rotated signer"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "rejected",
+      "role": "signer",
+      "step": "retired signer is refused"
+    },
+    {
+      "expected": true,
+      "offline": true,
+      "outcome": "completed",
+      "role": "signer",
+      "step": "offline signer issues release 2"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "consumer",
+      "step": "overlap keyring accepts release 2"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "consumer",
+      "step": "overlap keyring rolls back to release 1"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "completed",
+      "role": "consumer",
+      "step": "retired keyring accepts release 2"
+    },
+    {
+      "expected": true,
+      "offline": false,
+      "outcome": "rejected",
+      "role": "consumer",
+      "step": "retired keyring refuses release 1"
+    }
+  ],
+  "version": "2.4.0"
+}

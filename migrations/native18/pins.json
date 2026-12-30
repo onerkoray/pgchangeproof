@@ -1,0 +1,11 @@
+{
+  "safe": "90fc6c4de76e0020586e975606d05f589fe4a811bbb24f960de7a182c62f8c03",
+  "concurrent": "dd9a4627d72fa91d7b9b82e6b5483656d9b6c149b9ed1691355eb87331dd1d01",
+  "rollback": "3b2d32e1bbc4d7b14deeaa76508a729c9ca8fb6bfa2a6480a1cbdc681a9d4fd4",
+  "partial": "68baf69ba0b522c8ace53e1030d82817d87a5013b74ed94e1047b37801bd6ea9",
+  "autocommit_error": "310b8b2a8c8848a65a54d976e8c76fde267a9cfaeeb35aaa6b3eababcfdc28b5",
+  "deferred": "59ef72029e5937a8ec77d5aa7bcf0b307f777329ce1e83958dbfccd7b0e82903",
+  "timeout": "61ae6c1aa96577552b9f55d1993569cdc80cc5bd2629e44e2c544ba82a4d8e8c",
+  "syntax_error": "e8e8ef7d81571036b5004b0115f97183bc6ca2754b97c1e8b2f616820339c76b",
+  "index_error": "6cd604a200fae2dfe4c36fa0c0b77cf5a6e041f1faedae9bfab599cbdcb751d8"
+}

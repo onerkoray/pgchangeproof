@@ -1,0 +1,2 @@
+390 px: overview/lint, simulator, 178 catalogue, WebCrypto Ed25519 valid/revoked/custom key/mismatch/tamper, zero network requests, keyring, 20/20 gates, 147 SBOM rows (filtered=2) and dark mode passed
+1366 px: overview/lint, simulator, 178 catalogue, WebCrypto Ed25519 valid/revoked/custom key/mismatch/tamper, zero network requests, keyring, 20/20 gates, 147 SBOM rows (filtered=2) and dark mode passed

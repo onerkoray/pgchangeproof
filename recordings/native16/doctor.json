@@ -1,0 +1,13 @@
+{
+  "ready": true,
+  "runtime": "native",
+  "schema": "pgchangeproof.doctor/1",
+  "tools": {
+    "initdb": "16.16",
+    "pg_ctl": "16.16",
+    "pg_dump": "16.16",
+    "pg_restore": "16.16",
+    "postgres": "16.16",
+    "trueup": "0.8.2"
+  }
+}

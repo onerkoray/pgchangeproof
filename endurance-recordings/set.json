@@ -1,0 +1,21 @@
+{
+  "receipts": [
+    {
+      "postgres": "16.16",
+      "space": "e7b7432e07e80a3954e3a2c07297bc92c9de1a56ea34c0bbc22fb490c4a95ce6",
+      "workload": "c95c2857415015103c067df68bd38d9e29af54a7bd23702a5be6d347cae406d3"
+    },
+    {
+      "postgres": "17.12",
+      "space": "d2494bd75104c04e013723d1c731a27c29ccbe34cb9e7bf3ebc7303947e09cb8",
+      "workload": "b8b82170020732728c3ac9b3098b16fa237ac71f136f633fa3daadf038a0f697"
+    },
+    {
+      "postgres": "18.7",
+      "space": "3087699085feccdcdf6b62a81c48852edbebebdd209b76dca4fad005fef543d4",
+      "workload": "da75e551f1a16770343adb36785fd4fc109a56600f8e67f11d44a0c2924c7053"
+    }
+  ],
+  "schema": "pgchangeproof.endurance-set/1",
+  "seconds": 1800
+}

@@ -1,0 +1,10 @@
+test_offline_promotion_and_install (__main__.Controls.test_offline_promotion_and_install) ... ok
+test_pg18_required_and_signed (__main__.Controls.test_pg18_required_and_signed) ... ok
+test_privacy_in_binary_and_nested_zip (__main__.Controls.test_privacy_in_binary_and_nested_zip) ... ok
+test_three_signed_receipts (__main__.Controls.test_three_signed_receipts) ... ok
+test_workflow_boundary (__main__.Controls.test_workflow_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.051s
+
+OK

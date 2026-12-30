@@ -1,0 +1,22 @@
+  <section class="panel" id="panel-contention" hidden>
+    <div class="head">
+      <div class="line"><h2>Mixed workload</h2><button id="mix-download">Export review JSON</button></div>
+      <p>10 million rows per server · 256 operations per client per round · 25% of requests target 32 hot keys. These native lab measurements are separate from the Docker merge gate.</p>
+    </div>
+    <div class="pad">
+      <div class="stress-options">
+        <div><span>Concurrent clients</span><div class="seg" role="group" aria-label="Total clients"><button data-clients="8">8</button><button data-clients="32">32</button><button data-clients="64">64</button></div></div>
+        <label>Write share<select class="sel" id="mix-write"><option value="25">25% writes</option><option value="50" selected>50% writes</option></select></label>
+        <label>Latency<select class="sel" id="mix-rank"><option value="p50_us">Median</option><option value="p95_us" selected>95th percentile</option><option value="p99_us">99th percentile</option></select></label>
+        <a href="#docs/contention">Method and limits →</a>
+      </div>
+      <div class="line"><h3 id="mix-title"></h3><small>Median of three rounds</small></div>
+      <div id="mix-chart" aria-live="polite"></div>
+      <p class="stress-note">Bars share one latency scale. Throughput includes both roles. Select a server to inspect the separate transaction tests.</p>
+      <div class="stress-analysis">
+        <div><h3 id="mix-server"></h3><div id="mix-stat"></div></div>
+        <div><h3>Deadlocks and long transactions</h3><div id="mix-locks"></div></div>
+      </div>
+      <details class="stress-proof"><summary>Round timings and verified input</summary><div id="mix-details"></div></details>
+    </div>
+  </section>

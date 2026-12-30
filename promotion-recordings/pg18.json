@@ -1,0 +1,162 @@
+{
+  "admission": false,
+  "results": [
+    {
+      "fence_us": 10235,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 1,
+      "postgres": "18.7",
+      "promotion_us": 126983,
+      "retry_ms": 5000,
+      "through_write_us": 162034,
+      "timeline": 2
+    },
+    {
+      "fence_us": 9749,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 1,
+      "postgres": "18.7",
+      "promotion_us": 128125,
+      "retry_ms": 250,
+      "through_write_us": 155826,
+      "timeline": 2
+    },
+    {
+      "fence_us": 18677,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 2,
+      "postgres": "18.7",
+      "promotion_us": 125852,
+      "retry_ms": 250,
+      "through_write_us": 172019,
+      "timeline": 2
+    },
+    {
+      "fence_us": 17695,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 2,
+      "postgres": "18.7",
+      "promotion_us": 126749,
+      "retry_ms": 5000,
+      "through_write_us": 161304,
+      "timeline": 2
+    },
+    {
+      "fence_us": 11204,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 3,
+      "postgres": "18.7",
+      "promotion_us": 120498,
+      "retry_ms": 5000,
+      "through_write_us": 155337,
+      "timeline": 2
+    },
+    {
+      "fence_us": 9705,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 3,
+      "postgres": "18.7",
+      "promotion_us": 126559,
+      "retry_ms": 250,
+      "through_write_us": 174152,
+      "timeline": 2
+    },
+    {
+      "fence_us": 8412,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 4,
+      "postgres": "18.7",
+      "promotion_us": 145541,
+      "retry_ms": 250,
+      "through_write_us": 185101,
+      "timeline": 2
+    },
+    {
+      "fence_us": 9514,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 4,
+      "postgres": "18.7",
+      "promotion_us": 121288,
+      "retry_ms": 5000,
+      "through_write_us": 149731,
+      "timeline": 2
+    },
+    {
+      "fence_us": 10072,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 5,
+      "postgres": "18.7",
+      "promotion_us": 127890,
+      "retry_ms": 5000,
+      "through_write_us": 157870,
+      "timeline": 2
+    },
+    {
+      "fence_us": 17891,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 5,
+      "postgres": "18.7",
+      "promotion_us": 129742,
+      "retry_ms": 250,
+      "through_write_us": 172494,
+      "timeline": 2
+    },
+    {
+      "fence_us": 17884,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 6,
+      "postgres": "18.7",
+      "promotion_us": 121421,
+      "retry_ms": 250,
+      "through_write_us": 160333,
+      "timeline": 2
+    },
+    {
+      "fence_us": 10268,
+      "markers": [
+        1,
+        2
+      ],
+      "pair": 6,
+      "postgres": "18.7",
+      "promotion_us": 118896,
+      "retry_ms": 5000,
+      "through_write_us": 154379,
+      "timeline": 2
+    }
+  ],
+  "schema": "pgchangeproof.promotion-probe/1"
+}

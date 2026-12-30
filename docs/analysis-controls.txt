@@ -1,0 +1,12 @@
+test_digest_binds_inverse_contents (__main__.AnalysisTests.test_digest_binds_inverse_contents) ... ok
+test_legacy_analysis_controls_fail_closed (__main__.AnalysisTests.test_legacy_analysis_controls_fail_closed) ... ok
+test_no_override_of_recorded_failure (__main__.AnalysisTests.test_no_override_of_recorded_failure) ... ok
+test_redaction_and_archives (__main__.AnalysisTests.test_redaction_and_archives) ... ok
+test_risk_ceiling_and_plan_regression (__main__.AnalysisTests.test_risk_ceiling_and_plan_regression) ... ok
+test_schema_drift_and_inverse_failure_are_independent (__main__.AnalysisTests.test_schema_drift_and_inverse_failure_are_independent) ... ok
+test_unknown_rollback_is_not_verified (__main__.AnalysisTests.test_unknown_rollback_is_not_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.255s
+
+OK

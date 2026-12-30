@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a defect in PgChangeProof CLI, evidence verification, signing, CI gate, or offline UI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use **synthetic data only**. Do not paste credentials, connection strings, or production SQL dumps.
+  - type: input
+    id: version
+    attributes:
+      label: PgChangeProof version
+      placeholder: pcp-cli 0.6.0-m6
+    validations:
+      required: true
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Runtime / Mode
+      options:
+        - Offline CLI (verify / audit / inspect / judge / sign)
+        - Docker rehearsal (Linux x86-64)
+        - Native lab rehearsal
+        - GitHub Actions gate / handoff
+        - Offline Dashboard / Homepage HTML
+    validations:
+      required: true
+  - type: dropdown
+    id: postgres
+    attributes:
+      label: PostgreSQL major version
+      options:
+        - "16"
+        - "17"
+        - "18"
+        - "Multiple versions"
+        - "Not applicable"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Host OS
+      placeholder: Ubuntu 24.04 x86-64 / Windows 11 x86-64
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction (synthetic data only)
+      description: Command invoked, expected exit code/JSON, and actual exit code/output.
+    validations:
+      required: true

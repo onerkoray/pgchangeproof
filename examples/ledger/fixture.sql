@@ -1,0 +1,5 @@
+CREATE TABLE public.accounts(id integer PRIMARY KEY, balance bigint NOT NULL CHECK(balance >= 0));
+INSERT INTO public.accounts SELECT i, i * 100 FROM generate_series(1,1000) i;
+CREATE TABLE public.orders(id integer PRIMARY KEY, account_id integer NOT NULL REFERENCES public.accounts(id), memo text);
+INSERT INTO public.orders SELECT i, 1+(i%1000), NULL FROM generate_series(1,10000) i;
+ANALYZE;

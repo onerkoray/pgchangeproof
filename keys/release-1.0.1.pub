@@ -1,0 +1,7 @@
+{
+  "schema": "pgchangeproof.public-key/1",
+  "algorithm": "ed25519",
+  "key_id": "8dd332dbecb40503",
+  "label": "local-101-release",
+  "public_b64": "HAnhX+nCOm1GATwiIb+Rpilym9JLwFG/0ZtYXTYFFNQ="
+}

@@ -1,0 +1,92 @@
+name: Offline contracts
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Keep build paths out of packaged binaries
+        run: |
+          source scripts/portable-env.sh
+          printf 'CARGO_ENCODED_RUSTFLAGS=%s\n' "$CARGO_ENCODED_RUSTFLAGS" >> "$GITHUB_ENV"
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo test --workspace --locked
+      - run: cargo build --locked
+      - run: python3 scripts/test_lab.py --offline --pg 16
+      - run: python3 scripts/test_lab.py --offline --pg 17
+      - name: Validate recorded migrations and rollback evidence
+        run: |
+          for pg in 16 17; do
+            python3 scripts/test_migrations.py --binary target/debug/pgchangeproof --pg "$pg"
+            python3 scripts/test_migrations.py --binary target/debug/pgchangeproof --pg "$pg" --native-evidence
+          done
+      - name: Replay paired workloads and audit release evidence
+        run: |
+          for pg in 16 17; do
+            python3 scripts/test_workload.py --binary target/debug/pgchangeproof --pg "$pg"
+          done
+      - name: Test portable evidence, pins and admission decisions
+        run: |
+          for pg in 16 17; do
+            python3 scripts/test_evidence.py --pg "$pg" --binary target/debug/pgchangeproof
+          done
+      - name: Check the merge gate and artifact handoff
+        run: PCP_BIN="$PWD/target/debug/pgchangeproof" python3 scripts/test_gate.py
+      - name: Verify signing, keyring, sums, lint, SBOM, inspect, release and OSS readiness
+        env:
+          PCP_BIN: ${{ github.workspace }}/target/debug/pgchangeproof
+        run: |
+          python3 scripts/generate_sbom.py --check
+          python3 scripts/test_signing.py
+          python3 scripts/test_sbom.py
+          python3 scripts/test_release.py
+          python3 scripts/test_inspect.py
+          python3 scripts/test_lint.py
+          python3 scripts/test_keyring_and_sums.py
+          python3 scripts/test_oss_readiness.py
+          python3 scripts/test_delivery.py
+          python3 scripts/live_matrix.py
+          python3 scripts/matrix_110.py
+          python3 scripts/test_110.py
+          python3 scripts/matrix_120.py
+          python3 scripts/test_analysis.py
+          python3 scripts/matrix_130.py
+          python3 scripts/test_calibration.py
+          python3 scripts/matrix_140.py
+          python3 scripts/matrix_150.py
+          python3 scripts/matrix_160.py
+          python3 scripts/matrix_170.py
+          python3 scripts/matrix_180.py
+          python3 scripts/matrix_190.py
+          python3 scripts/matrix_200.py
+          python3 scripts/matrix_210.py
+          python3 scripts/ha_review.py
+          python3 scripts/test_ha.py
+          python3 scripts/matrix_220.py
+          python3 scripts/partition_review.py
+          python3 scripts/test_partition.py
+          python3 scripts/matrix_230.py
+          python3 scripts/quorum_review.py
+          python3 scripts/test_quorum.py
+          python3 scripts/matrix_240.py
+          python3 scripts/failover_review.py
+          python3 scripts/test_failover.py
+          python3 scripts/test_acceptance.py
+          python3 scripts/recovery_review.py
+          python3 scripts/daily_assess.py
+          python3 scripts/test_recovery.py
+          python3 scripts/endurance_review.py
+          python3 scripts/test_endurance.py
+          python3 scripts/contention_review.py
+          python3 scripts/test_contention.py
+          python3 scripts/test_qualification.py
+          python3 scripts/test_history.py
+          python3 scripts/stress_review.py
+          python3 scripts/test_stress.py
+          python3 scripts/privacy.py .

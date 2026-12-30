@@ -1,0 +1,69 @@
+{
+  "schema": "pgchangeproof.release/1",
+  "version": "2.4.0",
+  "target": "x86_64-unknown-linux",
+  "archive": "pgchangeproof-2.4.0-x86_64-unknown-linux.zip",
+  "archive_sha256": "88c6401fbe6236d6603225a1a4e825fc44168241e0127735bba2967ed02617fb",
+  "binary_sha256": "1873efa2a1d4110310759e9dfc2d1051023f12deb220fc604288952e3e22cbcd",
+  "cdx_sbom": "pgchangeproof-2.4.0.cdx.json",
+  "cdx_sha256": "a444179bddfde47460708885498ecd0fa019dd5d74de64287b425acb49fd13e1",
+  "spdx_sbom": "pgchangeproof-2.4.0.spdx.json",
+  "spdx_sha256": "86296d44293262f952eb884f30e2f0659f46ac469e719d0256af43506d9ea7d2",
+  "sha256sums_sha256": "65ad3362381ade685e8700e19e3e72edfba10c8905a465057c3d5621d0f1bec8",
+  "signed": false,
+  "signer_key_id": null,
+  "signature_sha256": null,
+  "files": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "install.ps1",
+    "install.py",
+    "install.sh",
+    "pgchangeproof-2.4.0-x86_64-unknown-linux.zip",
+    "pgchangeproof-2.4.0.cdx.json",
+    "pgchangeproof-2.4.0.spdx.json"
+  ]
+}
+test_changed_context_with_recomputed_outer_seal (__main__.Handoff.test_changed_context_with_recomputed_outer_seal) ... ok
+test_crossed_receipt_signatures (__main__.Handoff.test_crossed_receipt_signatures) ... ok
+test_engine_version_pin_and_complete_group (__main__.Handoff.test_engine_version_pin_and_complete_group) ... ok
+test_missing_producer_key (__main__.Handoff.test_missing_producer_key) ... ok
+test_mixed_active_keys_rejected (__main__.Handoff.test_mixed_active_keys_rejected) ... ok
+test_three_signed_receipts_and_outputs (__main__.Handoff.test_three_signed_receipts_and_outputs) ... ok
+test_github_ruleset_schema (__main__.ReleaseTests.test_github_ruleset_schema) ... ok
+test_package_sign_verify_and_install (__main__.ReleaseTests.test_package_sign_verify_and_install) ... ok
+test_workflows_supply_chain_hardening (__main__.ReleaseTests.test_workflows_supply_chain_hardening) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.782s
+
+OK
+test_existing_package_preserved (__main__.Delivery.test_existing_package_preserved) ... ok
+test_reject_changes_before_replacement (__main__.Delivery.test_reject_changes_before_replacement) ... ok
+test_strict_inventory (__main__.Delivery.test_strict_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.551s
+
+OK
+test_approval_binds_run_commit_target_and_hashes (__main__.Qualification.test_approval_binds_run_commit_target_and_hashes) ... ok
+test_attestation_boundary_with_synthetic_other_targets (__main__.Qualification.test_attestation_boundary_with_synthetic_other_targets) ... ok
+test_authority_expires_at_boundary (__main__.Qualification.test_authority_expires_at_boundary) ... ok
+test_authority_rejects_both_revocations_and_scope_changes (__main__.Qualification.test_authority_rejects_both_revocations_and_scope_changes) ... ok
+test_changed_approval_and_wrong_release_secret (__main__.Qualification.test_changed_approval_and_wrong_release_secret) ... ok
+test_expiry_and_clock_skew (__main__.Qualification.test_expiry_and_clock_skew) ... ok
+test_forged_decision_recomputed (__main__.Qualification.test_forged_decision_recomputed) ... ok
+test_known_failure_cannot_be_qualified (__main__.Qualification.test_known_failure_cannot_be_qualified) ... ok
+test_offline_promotion_and_install (__main__.Qualification.test_offline_promotion_and_install) ... ok
+test_policy_rotation_requires_new_approval (__main__.Qualification.test_policy_rotation_requires_new_approval) ... ok
+test_prepare_authority_cli (__main__.Qualification.test_prepare_authority_cli) ... ok
+test_production_rejects_lab_and_unsigned_legacy_cli (__main__.Qualification.test_production_rejects_lab_and_unsigned_legacy_cli) ... ok
+test_production_requires_native_matrix (__main__.Qualification.test_production_requires_native_matrix) ... ok
+test_required_gh_identity_and_failure (__main__.Qualification.test_required_gh_identity_and_failure) ... ok
+test_separate_roles_and_lab_key_exclusion (__main__.Qualification.test_separate_roles_and_lab_key_exclusion) ... ok
+test_unpinned_or_noncanonical_policy (__main__.Qualification.test_unpinned_or_noncanonical_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 17.278s
+
+OK

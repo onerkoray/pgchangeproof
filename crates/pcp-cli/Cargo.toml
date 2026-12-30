@@ -1,0 +1,29 @@
+[package]
+name = "pcp-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+pcp-evidence = { path = "../pcp-evidence" }
+pcp-sign.workspace = true
+pcp-spec.workspace = true
+pcp-policy.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile = "3"
+postgres = "0.19"
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+getrandom.workspace = true
+ctrlc = { version = "3", features = ["termination"] }
+
+[[bin]]
+name = "pgchangeproof"
+path = "src/main.rs"

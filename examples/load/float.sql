@@ -1,0 +1,1 @@
+SELECT 500500::float8

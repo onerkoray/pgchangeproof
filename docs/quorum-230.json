@@ -1,0 +1,181 @@
+{
+  "admission": false,
+  "daily_profile": false,
+  "journal": {
+    "admission": false,
+    "common_minutes": 10,
+    "daily_profile": false,
+    "head_sha256": "4a9c696ee61ecd75dffde26b18f0f4d6ca47df59717608a39001a28511c918df",
+    "planned": 10,
+    "reconciled": false,
+    "results": [
+      {
+        "clients": [
+          5868,
+          5874,
+          5873,
+          5869
+        ],
+        "elapsed_us": 600056616,
+        "last_wal_counter_bytes": 132833720,
+        "major": 16,
+        "minutes": 10,
+        "progress_sha256": "78d7a3763b6e2256ddb6e548fd8e134f00d1ffad27a99f3e398e6b21bf7f705e",
+        "reported_updates": 23484,
+        "slowest_minute": 2341,
+        "worst_minute_p95_us": 10409
+      },
+      {
+        "clients": [
+          5879,
+          5872,
+          5876,
+          5866
+        ],
+        "elapsed_us": 600015585,
+        "last_wal_counter_bytes": 129028993,
+        "major": 17,
+        "minutes": 10,
+        "progress_sha256": "c34b10cc41ca3c351407b0a31a3f83331046f1b70ce4ea724005351da283be50",
+        "reported_updates": 23493,
+        "slowest_minute": 2335,
+        "worst_minute_p95_us": 11142
+      },
+      {
+        "clients": [
+          5873,
+          5873,
+          5868,
+          5871
+        ],
+        "elapsed_us": 600020920,
+        "last_wal_counter_bytes": 129997000,
+        "major": 18,
+        "minutes": 10,
+        "progress_sha256": "d762c5497d20cf447ed09e14f76494841b52626667d0d353c9529b84920acd02",
+        "reported_updates": 23485,
+        "slowest_minute": 2339,
+        "worst_minute_p95_us": 8262
+      }
+    ],
+    "schema": "pgchangeproof.journal-review/1",
+    "signer": "01afcdad7de273f1"
+  },
+  "matched_samples": true,
+  "results": [
+    {
+      "admission": false,
+      "cleanup": true,
+      "commit": "remote_apply",
+      "duplicate_suppressed": true,
+      "engine": "2.3.0",
+      "members": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "one_ack_us": 15515,
+      "postgres": "16.16",
+      "restart_verified": true,
+      "resume_us": 80383,
+      "rows": [
+        1000,
+        1001,
+        1002,
+        1003
+      ],
+      "schema": "pgchangeproof.quorum/1",
+      "sha256": "0a07336f186fee2e006055e74fc3d0ca0630c1af0e9971bd36d5b9c5d91a01e6",
+      "stale_gap_bytes": 336,
+      "stale_rejected": true,
+      "stop_to_write_us": 274109,
+      "sync": "ANY 1",
+      "sync_wait_observed": true,
+      "timelines": [
+        1,
+        2
+      ],
+      "topology": "three-local-processes",
+      "unfenced_rejected": true,
+      "waiting_us": 2023483
+    },
+    {
+      "admission": false,
+      "cleanup": true,
+      "commit": "remote_apply",
+      "duplicate_suppressed": true,
+      "engine": "2.3.0",
+      "members": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "one_ack_us": 16900,
+      "postgres": "17.12",
+      "restart_verified": true,
+      "resume_us": 85612,
+      "rows": [
+        1000,
+        1001,
+        1002,
+        1003
+      ],
+      "schema": "pgchangeproof.quorum/1",
+      "sha256": "5f6dc1f4a47812392ae9baccca1c618a3fd67d3135e32b134d038cf9c5a0a6f0",
+      "stale_gap_bytes": 336,
+      "stale_rejected": true,
+      "stop_to_write_us": 231304,
+      "sync": "ANY 1",
+      "sync_wait_observed": true,
+      "timelines": [
+        1,
+        2
+      ],
+      "topology": "three-local-processes",
+      "unfenced_rejected": true,
+      "waiting_us": 2023033
+    },
+    {
+      "admission": false,
+      "cleanup": true,
+      "commit": "remote_apply",
+      "duplicate_suppressed": true,
+      "engine": "2.3.0",
+      "members": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "one_ack_us": 17202,
+      "postgres": "18.7",
+      "restart_verified": true,
+      "resume_us": 89408,
+      "rows": [
+        1000,
+        1001,
+        1002,
+        1003
+      ],
+      "schema": "pgchangeproof.quorum/1",
+      "sha256": "88ac10287f085b540553f6a45c59b180abc089965d7da800233ec2b2b66f4e45",
+      "stale_gap_bytes": 336,
+      "stale_rejected": true,
+      "stop_to_write_us": 270768,
+      "sync": "ANY 1",
+      "sync_wait_observed": true,
+      "timelines": [
+        1,
+        2
+      ],
+      "topology": "three-local-processes",
+      "unfenced_rejected": true,
+      "waiting_us": 2025301
+    }
+  ],
+  "schema": "pgchangeproof.quorum-review/1",
+  "set_sha256": "ec7dffff5367db12532153a30e6677fa5160b41167c0e26866b67301a040c893",
+  "signer": "204df0b50eb412b0"
+}

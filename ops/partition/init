@@ -1,0 +1,28 @@
+#!/bin/busybox sh
+export PATH=/bin:/usr/bin HOME=/tmp LC_ALL=C
+/bin/busybox --install -s /bin
+mount -t devtmpfs none /dev
+exec </dev/console >/dev/console 2>&1
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+stty -echo
+set -e
+for driver in failover net_failover virtio_net; do
+  if test -f "/$driver.ko"; then insmod "/$driver.ko"; fi
+done
+role="$(cat /sys/class/net/eth0/address | cut -d: -f6)"
+ip link set lo up
+ip address add "192.0.2.$role/24" dev eth0
+ip link set eth0 up
+mkdir /db
+if test -b /dev/vda; then mount -t ext4 /dev/vda /db; fi
+chown 999:999 /db
+chmod 700 /db
+chmod 1777 /tmp
+export PATH=/usr/lib/postgresql/MAJOR/bin:$PATH
+export PGUSER=postgres PGDATABASE=postgres PGHOST=/tmp PGCONNECT_TIMEOUT=3 PGSSLMODE=disable
+echo "READY $role"
+while read -r cmd; do
+  if (set -e; eval "$cmd"); then echo DONE_0; else echo DONE_1; fi
+done
+poweroff -f

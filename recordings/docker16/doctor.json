@@ -1,0 +1,6 @@
+{
+  "ready": true,
+  "runtime": "docker",
+  "schema": "pgchangeproof.doctor/1",
+  "server": "28.5.2"
+}

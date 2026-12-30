@@ -1,0 +1,5 @@
+{
+  "max_wait_ms": 1000,
+  "max_post_p95_us": 100000,
+  "min_samples": 100
+}

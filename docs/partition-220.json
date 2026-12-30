@@ -1,0 +1,59 @@
+{
+  "admission": false,
+  "daily_profile": false,
+  "results": [
+    {
+      "after": 6,
+      "all_writers_done_us": 14663078,
+      "before": 4,
+      "catchup_us": 870471,
+      "duplicate_rows": 0,
+      "first_ack_us": 14011515,
+      "gap_bytes": 154864,
+      "image_sha256": "89a806b97f3c5bfa51a08ddef2e1ff468052441998f87083c38852dd6b9c59a7",
+      "missing_acks": 0,
+      "offline_us": 13152262,
+      "postgres": "16.16",
+      "promote_us": 755236,
+      "retries": 2,
+      "rows": 1010,
+      "sha256": "b488b1175da394ba52818b3040ec216ee2c91da2c20d4e1cc90c61a7d37f171a"
+    },
+    {
+      "after": 6,
+      "all_writers_done_us": 14035002,
+      "before": 3,
+      "catchup_us": 1852210,
+      "duplicate_rows": 0,
+      "first_ack_us": 5321164,
+      "gap_bytes": 154752,
+      "image_sha256": "b7964f1ef42c5fe29060ed47b1447afcaca0d0ea68e535ee37fa6c58382ebac7",
+      "missing_acks": 0,
+      "offline_us": 13713624,
+      "postgres": "17.12",
+      "promote_us": 2326394,
+      "retries": 3,
+      "rows": 1009,
+      "sha256": "c98980759a8820cad3b411f4965daf9e0a51114182f5c53607fd4126cdaaa363"
+    },
+    {
+      "after": 6,
+      "all_writers_done_us": 15064382,
+      "before": 4,
+      "catchup_us": 4123928,
+      "duplicate_rows": 0,
+      "first_ack_us": 4443552,
+      "gap_bytes": 157792,
+      "image_sha256": "24e7470eddf22e12105502c6113e6dcbff8728d6bd1faebcaab6c195cdca57ef",
+      "missing_acks": 0,
+      "offline_us": 14817563,
+      "postgres": "18.7",
+      "promote_us": 960517,
+      "retries": 3,
+      "rows": 1010,
+      "sha256": "6ee831f6e5a4907582b6dc737d2a0b144df06720cfc82bbde14029b05b2a6681"
+    }
+  ],
+  "schema": "pgchangeproof.partition-review/1",
+  "signer": "cbf3759818b59451"
+}

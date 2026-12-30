@@ -1,0 +1,7 @@
+{
+  "schema": "pgchangeproof.public-key/1",
+  "algorithm": "ed25519",
+  "key_id": "cbf3759818b59451",
+  "label": "lab-evidence-220",
+  "public_b64": "rQ1nh3IPE2zrqDE5btYChE4zZPYbHXL5DgWGL5hbSDc="
+}

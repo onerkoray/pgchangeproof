@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pcpe binary
+*.woff2 binary
+*.zip binary
+*.sig text eol=lf
+*.png binary
+*.ico binary

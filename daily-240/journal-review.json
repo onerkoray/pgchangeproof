@@ -1,0 +1,60 @@
+{
+  "admission": false,
+  "common_minutes": 1440,
+  "daily_profile": false,
+  "head_sha256": "d78d85dc214c0a37ebcac30d2beca386f3b4855820c11a124c705926117d091d",
+  "planned": 1440,
+  "reconciled": false,
+  "results": [
+    {
+      "clients": [
+        854703,
+        854704,
+        854703,
+        854704
+      ],
+      "elapsed_us": 86400010756,
+      "last_wal_counter_bytes": 8569864459,
+      "major": 16,
+      "minutes": 1440,
+      "progress_sha256": "d03531f217e7fdb7dae5709453f27f77961073502ade5da1314bd17ef0a9bca5",
+      "reported_updates": 3418814,
+      "slowest_minute": 2344,
+      "worst_minute_p95_us": 2205
+    },
+    {
+      "clients": [
+        854703,
+        854705,
+        854704,
+        854703
+      ],
+      "elapsed_us": 86400007969,
+      "last_wal_counter_bytes": 8681982134,
+      "major": 17,
+      "minutes": 1440,
+      "progress_sha256": "cde3a9388910a7fd0dbe9033f84546b54f34fb45d81153789bb019559f745a4c",
+      "reported_updates": 3418815,
+      "slowest_minute": 2344,
+      "worst_minute_p95_us": 2100
+    },
+    {
+      "clients": [
+        854704,
+        854704,
+        854704,
+        854703
+      ],
+      "elapsed_us": 86400077605,
+      "last_wal_counter_bytes": 8946178762,
+      "major": 18,
+      "minutes": 1440,
+      "progress_sha256": "4e05cf1cde98d076df40afbd1c7660c9f4650093169464a7a5c031354167fb60",
+      "reported_updates": 3418815,
+      "slowest_minute": 2344,
+      "worst_minute_p95_us": 2191
+    }
+  ],
+  "schema": "pgchangeproof.journal-review/1",
+  "signer": "d5015381fbe74782"
+}

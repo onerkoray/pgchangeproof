@@ -1,0 +1,7 @@
+#mix-chart{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-block:12px}
+#mix-chart .trace-line{grid-template-columns:48px minmax(0,1fr) 100px}
+#mix-chart .trace-label small{font-size:12px;color:var(--kd-muted)}
+#mix-locks p{margin:0 0 9px;font-size:14px}
+#mix-details code{display:block;overflow-wrap:anywhere;margin-top:10px;white-space:pre-wrap}
+#mix-stat .item{gap:12px;flex-wrap:wrap}
+@media(max-width:470px){#mix-chart .trace-line{grid-template-columns:1fr auto}}

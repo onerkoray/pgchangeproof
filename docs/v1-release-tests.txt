@@ -1,0 +1,8 @@
+test_github_ruleset_schema (__main__.ReleaseTests.test_github_ruleset_schema) ... ok
+test_package_sign_verify_and_install (__main__.ReleaseTests.test_package_sign_verify_and_install) ... ok
+test_workflows_supply_chain_hardening (__main__.ReleaseTests.test_workflows_supply_chain_hardening) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.785s
+
+OK

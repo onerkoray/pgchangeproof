@@ -1,0 +1,89 @@
+{
+  "schema": "pgchangeproof.plan/2",
+  "fixture": "fixture.sql",
+  "probe": "primary.sql",
+  "table": "public.accounts",
+  "columns": [
+    "id",
+    "balance"
+  ],
+  "contracts": [
+    {
+      "id": "count",
+      "file": "count.sql",
+      "expected": {
+        "type": "int64",
+        "value": 1000
+      }
+    },
+    {
+      "id": "total",
+      "file": "total.sql",
+      "expected": {
+        "type": "decimal",
+        "value": "500500.0000"
+      }
+    },
+    {
+      "id": "currency",
+      "file": "currency.sql",
+      "expected": {
+        "type": "text",
+        "value": "EUR"
+      }
+    },
+    {
+      "id": "epoch",
+      "file": "epoch.sql",
+      "expected": {
+        "type": "utc",
+        "value": "2026-01-01T00:00:00Z"
+      }
+    },
+    {
+      "id": "orphan_count",
+      "file": "orphan_count.sql",
+      "expected": {
+        "type": "int64",
+        "value": 0
+      }
+    },
+    {
+      "id": "linked",
+      "file": "linked.sql"
+    }
+  ],
+  "samples": 120,
+  "keys": 1000,
+  "workload": {
+    "clients": 4,
+    "seed": 42,
+    "warmup": 4,
+    "poll_ms": 20,
+    "query_timeout_ms": 2000,
+    "deadline_ms": 20000,
+    "cooldown_ms": 50,
+    "extra": [
+      {
+        "id": "orders",
+        "file": "orders.sql"
+      }
+    ]
+  },
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 200000,
+    "min_samples": 150,
+    "max_regression_bps": 100000
+  },
+  "migration": [
+    "noop.sql"
+  ],
+  "execution": {
+    "modes": [
+      "transaction"
+    ],
+    "statement_timeout_ms": 8000,
+    "lock_timeout_ms": 2000
+  }
+}

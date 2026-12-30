@@ -1,0 +1,15 @@
+test_exact_cost_boundary (__main__.CalibrationTests.test_exact_cost_boundary) ... ok
+test_invalid_parameter_selection (__main__.CalibrationTests.test_invalid_parameter_selection) ... ok
+test_larger_tolerance_cannot_override_failed_policy (__main__.CalibrationTests.test_larger_tolerance_cannot_override_failed_policy) ... ok
+test_legacy_cannot_pass_optional_ceiling (__main__.CalibrationTests.test_legacy_cannot_pass_optional_ceiling) ... ok
+test_minimum_repetitions (__main__.CalibrationTests.test_minimum_repetitions) ... ok
+test_mixed_runtime (__main__.CalibrationTests.test_mixed_runtime) ... ok
+test_mixed_version_or_plan (__main__.CalibrationTests.test_mixed_version_or_plan) ... ok
+test_no_duplicate_receipts (__main__.CalibrationTests.test_no_duplicate_receipts) ... ok
+test_profile_slots_and_redaction (__main__.CalibrationTests.test_profile_slots_and_redaction) ... ok
+test_wrong_signer_and_pin (__main__.CalibrationTests.test_wrong_signer_and_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.113s
+
+OK

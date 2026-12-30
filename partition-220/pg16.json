@@ -1,0 +1,50 @@
+{
+  "admission": false,
+  "cleanup": true,
+  "cutover": {
+    "all_writers_done_us": 14663078,
+    "clients": [
+      {
+        "after": 3,
+        "before": 2,
+        "id": 1,
+        "retries": 1
+      },
+      {
+        "after": 3,
+        "before": 2,
+        "id": 2,
+        "retries": 1
+      }
+    ],
+    "duplicate_rows": 0,
+    "first_ack_us": 14011515,
+    "missing_acks": 0,
+    "promote_us": 755236,
+    "remote_apply": true,
+    "restart_verified": true,
+    "rows": 1010,
+    "stop_us": 32792,
+    "timelines": [
+      1,
+      2
+    ],
+    "vm_exit_confirmed": true,
+    "writer_in_transaction": true
+  },
+  "engine": "2.2.0",
+  "image_sha256": "89a806b97f3c5bfa51a08ddef2e1ff468052441998f87083c38852dd6b9c59a7",
+  "partition": {
+    "bidirectional_loss": true,
+    "catchup_us": 870471,
+    "gap_bytes": 154864,
+    "inserted": 1000,
+    "offline_us": 13152262,
+    "stale_blocked": true,
+    "unfenced_blocked": true
+  },
+  "postgres": "16.16",
+  "schema": "pgchangeproof.partition/1",
+  "storage": "initramfs",
+  "topology": "two-qemu-guests"
+}

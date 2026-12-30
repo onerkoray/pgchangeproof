@@ -1,0 +1,8 @@
+{
+  "schema": "pgchangeproof.manifest/0",
+  "files": {
+    "observations.json": "4f6c553bb0138d60b1049b9099349ff59876bb617f8af7d11d46e1ad73848e94",
+    "report.json": "8092ceca6f05580d9801ebd49c0caea97a54d5c77cb9cc004a11ae9c2b3bc561",
+    "summary.md": "7c9717893b862fe0b77977d97b1d6431abfc0f824e4b910c3c2f14bd628e7dde"
+  }
+}

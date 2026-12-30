@@ -1,0 +1,27 @@
+name: Feature request
+description: Propose a change to PgChangeProof policies, CLI commands, evidence schemas, or release tooling.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What migration safety, verification, or provenance gap does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the CLI flag, schema change, policy rule, or workflow adjustment.
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Compatibility & security considerations
+      options:
+        - label: Preserves backward compatibility with existing PCPEV01 evidence archives
+        - label: Avoids exposing raw SQL, credentials, or driver messages
+        - label: Preserves unsafe_code = "forbid" and minimal dependencies

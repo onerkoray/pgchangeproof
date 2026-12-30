@@ -1,0 +1,6 @@
+pull_request pass act exit 0 archives 4 decision pass
+merge_group deny act exit 1 archives 4 decision fail
+workflow_dispatch policy act exit 1 archives 4 decision inconclusive
+workflow_dispatch risk act exit 1 archives 4 decision fail
+workflow_dispatch corrupt act exit 1 archives 4 decision invalid
+workflow_dispatch missing act exit 1 archives 2 decision blocked upstream

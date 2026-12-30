@@ -1,0 +1,1401 @@
+{
+  "admission": false,
+  "hold_seconds": 30,
+  "operations": 256,
+  "results": [
+    {
+      "cleanup": true,
+      "deadlocks": [
+        {
+          "after_retry": [
+            2,
+            2
+          ],
+          "after_survivor": [
+            1,
+            1
+          ],
+          "before": 0,
+          "commits": 1,
+          "resolution_us": 1006877,
+          "sqlstate": "40P01",
+          "victims": 1
+        },
+        {
+          "after_retry": [
+            4,
+            4
+          ],
+          "after_survivor": [
+            3,
+            3
+          ],
+          "before": 2,
+          "commits": 1,
+          "resolution_us": 1001885,
+          "sqlstate": "40P01",
+          "victims": 1
+        },
+        {
+          "after_retry": [
+            6,
+            6
+          ],
+          "after_survivor": [
+            5,
+            5
+          ],
+          "before": 4,
+          "commits": 1,
+          "resolution_us": 1009364,
+          "sqlstate": "40P01",
+          "victims": 1
+        }
+      ],
+      "final_sum": 60919,
+      "groups": [
+        {
+          "clients": 8,
+          "qps": 19363,
+          "read": {
+            "p50_us": 103,
+            "p95_us": 1083,
+            "p99_us": 2180
+          },
+          "readers": 6,
+          "rounds": [
+            {
+              "elapsed_us": 105767,
+              "overlap_us": 19177,
+              "qps": 19363,
+              "read": {
+                "p50_us": 73,
+                "p95_us": 721,
+                "p99_us": 1886
+              },
+              "write": {
+                "p50_us": 109,
+                "p95_us": 1157,
+                "p99_us": 2195
+              }
+            },
+            {
+              "elapsed_us": 103736,
+              "overlap_us": 35745,
+              "qps": 19742,
+              "read": {
+                "p50_us": 113,
+                "p95_us": 1497,
+                "p99_us": 2589
+              },
+              "write": {
+                "p50_us": 141,
+                "p95_us": 870,
+                "p99_us": 1857
+              }
+            },
+            {
+              "elapsed_us": 106243,
+              "overlap_us": 22039,
+              "qps": 19276,
+              "read": {
+                "p50_us": 103,
+                "p95_us": 1083,
+                "p99_us": 2180
+              },
+              "write": {
+                "p50_us": 145,
+                "p95_us": 1052,
+                "p99_us": 2378
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 141,
+            "p95_us": 1052,
+            "p99_us": 2195
+          },
+          "writers": 2
+        },
+        {
+          "clients": 8,
+          "qps": 21751,
+          "read": {
+            "p50_us": 73,
+            "p95_us": 786,
+            "p99_us": 1869
+          },
+          "readers": 4,
+          "rounds": [
+            {
+              "elapsed_us": 94153,
+              "overlap_us": 12138,
+              "qps": 21751,
+              "read": {
+                "p50_us": 73,
+                "p95_us": 786,
+                "p99_us": 1869
+              },
+              "write": {
+                "p50_us": 127,
+                "p95_us": 1421,
+                "p99_us": 2266
+              }
+            },
+            {
+              "elapsed_us": 94018,
+              "overlap_us": 11720,
+              "qps": 21783,
+              "read": {
+                "p50_us": 94,
+                "p95_us": 1527,
+                "p99_us": 2576
+              },
+              "write": {
+                "p50_us": 98,
+                "p95_us": 1124,
+                "p99_us": 2112
+              }
+            },
+            {
+              "elapsed_us": 122593,
+              "overlap_us": 24234,
+              "qps": 16705,
+              "read": {
+                "p50_us": 65,
+                "p95_us": 557,
+                "p99_us": 1656
+              },
+              "write": {
+                "p50_us": 140,
+                "p95_us": 1485,
+                "p99_us": 2475
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 127,
+            "p95_us": 1421,
+            "p99_us": 2266
+          },
+          "writers": 4
+        },
+        {
+          "clients": 32,
+          "qps": 31701,
+          "read": {
+            "p50_us": 202,
+            "p95_us": 2608,
+            "p99_us": 4324
+          },
+          "readers": 24,
+          "rounds": [
+            {
+              "elapsed_us": 258412,
+              "overlap_us": 39416,
+              "qps": 31701,
+              "read": {
+                "p50_us": 177,
+                "p95_us": 2686,
+                "p99_us": 4922
+              },
+              "write": {
+                "p50_us": 163,
+                "p95_us": 2933,
+                "p99_us": 6339
+              }
+            },
+            {
+              "elapsed_us": 230335,
+              "overlap_us": 53624,
+              "qps": 35565,
+              "read": {
+                "p50_us": 202,
+                "p95_us": 2586,
+                "p99_us": 4207
+              },
+              "write": {
+                "p50_us": 239,
+                "p95_us": 2355,
+                "p99_us": 4970
+              }
+            },
+            {
+              "elapsed_us": 274058,
+              "overlap_us": 96170,
+              "qps": 29891,
+              "read": {
+                "p50_us": 292,
+                "p95_us": 2608,
+                "p99_us": 4324
+              },
+              "write": {
+                "p50_us": 315,
+                "p95_us": 2824,
+                "p99_us": 4958
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 239,
+            "p95_us": 2824,
+            "p99_us": 4970
+          },
+          "writers": 8
+        },
+        {
+          "clients": 32,
+          "qps": 32985,
+          "read": {
+            "p50_us": 191,
+            "p95_us": 2319,
+            "p99_us": 3935
+          },
+          "readers": 16,
+          "rounds": [
+            {
+              "elapsed_us": 272150,
+              "overlap_us": 30911,
+              "qps": 30101,
+              "read": {
+                "p50_us": 155,
+                "p95_us": 2558,
+                "p99_us": 4639
+              },
+              "write": {
+                "p50_us": 222,
+                "p95_us": 3265,
+                "p99_us": 5588
+              }
+            },
+            {
+              "elapsed_us": 248348,
+              "overlap_us": 40944,
+              "qps": 32985,
+              "read": {
+                "p50_us": 235,
+                "p95_us": 2319,
+                "p99_us": 3559
+              },
+              "write": {
+                "p50_us": 309,
+                "p95_us": 2762,
+                "p99_us": 4386
+              }
+            },
+            {
+              "elapsed_us": 234964,
+              "overlap_us": 32632,
+              "qps": 34864,
+              "read": {
+                "p50_us": 191,
+                "p95_us": 2291,
+                "p99_us": 3935
+              },
+              "write": {
+                "p50_us": 195,
+                "p95_us": 2599,
+                "p99_us": 4515
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 222,
+            "p95_us": 2762,
+            "p99_us": 4515
+          },
+          "writers": 16
+        },
+        {
+          "clients": 64,
+          "qps": 37643,
+          "read": {
+            "p50_us": 430,
+            "p95_us": 4203,
+            "p99_us": 9203
+          },
+          "readers": 48,
+          "rounds": [
+            {
+              "elapsed_us": 430658,
+              "overlap_us": 96420,
+              "qps": 38044,
+              "read": {
+                "p50_us": 347,
+                "p95_us": 3932,
+                "p99_us": 9257
+              },
+              "write": {
+                "p50_us": 271,
+                "p95_us": 6388,
+                "p99_us": 13028
+              }
+            },
+            {
+              "elapsed_us": 440746,
+              "overlap_us": 139752,
+              "qps": 37173,
+              "read": {
+                "p50_us": 430,
+                "p95_us": 4629,
+                "p99_us": 9203
+              },
+              "write": {
+                "p50_us": 363,
+                "p95_us": 5486,
+                "p99_us": 11066
+              }
+            },
+            {
+              "elapsed_us": 435240,
+              "overlap_us": 91798,
+              "qps": 37643,
+              "read": {
+                "p50_us": 470,
+                "p95_us": 4203,
+                "p99_us": 8562
+              },
+              "write": {
+                "p50_us": 543,
+                "p95_us": 4523,
+                "p99_us": 9373
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 363,
+            "p95_us": 5486,
+            "p99_us": 11066
+          },
+          "writers": 16
+        },
+        {
+          "clients": 64,
+          "qps": 34145,
+          "read": {
+            "p50_us": 350,
+            "p95_us": 4648,
+            "p99_us": 9287
+          },
+          "readers": 32,
+          "rounds": [
+            {
+              "elapsed_us": 518638,
+              "overlap_us": 106305,
+              "qps": 31590,
+              "read": {
+                "p50_us": 273,
+                "p95_us": 5192,
+                "p99_us": 9511
+              },
+              "write": {
+                "p50_us": 385,
+                "p95_us": 7110,
+                "p99_us": 16224
+              }
+            },
+            {
+              "elapsed_us": 479823,
+              "overlap_us": 115621,
+              "qps": 34145,
+              "read": {
+                "p50_us": 352,
+                "p95_us": 4648,
+                "p99_us": 9287
+              },
+              "write": {
+                "p50_us": 541,
+                "p95_us": 5918,
+                "p99_us": 13355
+              }
+            },
+            {
+              "elapsed_us": 421757,
+              "overlap_us": 88800,
+              "qps": 38847,
+              "read": {
+                "p50_us": 350,
+                "p95_us": 4106,
+                "p99_us": 7760
+              },
+              "write": {
+                "p50_us": 496,
+                "p95_us": 5016,
+                "p99_us": 12089
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 496,
+            "p95_us": 5918,
+            "p99_us": 13355
+          },
+          "writers": 32
+        }
+      ],
+      "long": {
+        "age_us": [
+          30077349,
+          30076994
+        ],
+        "both_blocked_polls": 292,
+        "ddl_applied": false,
+        "ddl_timeout_us": 200781,
+        "dirty_reads": 0,
+        "final": [
+          1001,
+          1,
+          1
+        ],
+        "snapshot_values": [
+          0,
+          0
+        ],
+        "timeout_sqlstate": "55P03",
+        "visible_value": 1,
+        "wait_us": [
+          29670931,
+          29670907
+        ],
+        "write_timeout_us": 201067
+      },
+      "postgres": "16.16",
+      "reads": 99840,
+      "rows": 10000000,
+      "sha256": "e91f477f182f8e461d2d7d2618bee5b978cb8e48c8334ad3d4f300db76a9df82",
+      "table_bytes": 1078214656,
+      "verified_keys": 18464,
+      "writes": 59904
+    },
+    {
+      "cleanup": true,
+      "deadlocks": [
+        {
+          "after_retry": [
+            2,
+            2
+          ],
+          "after_survivor": [
+            1,
+            1
+          ],
+          "before": 0,
+          "commits": 1,
+          "resolution_us": 1001783,
+          "sqlstate": "40P01",
+          "victims": 1
+        },
+        {
+          "after_retry": [
+            4,
+            4
+          ],
+          "after_survivor": [
+            3,
+            3
+          ],
+          "before": 2,
+          "commits": 1,
+          "resolution_us": 1008337,
+          "sqlstate": "40P01",
+          "victims": 1
+        },
+        {
+          "after_retry": [
+            6,
+            6
+          ],
+          "after_survivor": [
+            5,
+            5
+          ],
+          "before": 4,
+          "commits": 1,
+          "resolution_us": 1001525,
+          "sqlstate": "40P01",
+          "victims": 1
+        }
+      ],
+      "final_sum": 60919,
+      "groups": [
+        {
+          "clients": 8,
+          "qps": 16535,
+          "read": {
+            "p50_us": 121,
+            "p95_us": 1225,
+            "p99_us": 2968
+          },
+          "readers": 6,
+          "rounds": [
+            {
+              "elapsed_us": 127248,
+              "overlap_us": 36707,
+              "qps": 16094,
+              "read": {
+                "p50_us": 121,
+                "p95_us": 1225,
+                "p99_us": 3654
+              },
+              "write": {
+                "p50_us": 145,
+                "p95_us": 732,
+                "p99_us": 2135
+              }
+            },
+            {
+              "elapsed_us": 120973,
+              "overlap_us": 14855,
+              "qps": 16929,
+              "read": {
+                "p50_us": 89,
+                "p95_us": 930,
+                "p99_us": 1887
+              },
+              "write": {
+                "p50_us": 151,
+                "p95_us": 1747,
+                "p99_us": 2565
+              }
+            },
+            {
+              "elapsed_us": 123851,
+              "overlap_us": 37467,
+              "qps": 16535,
+              "read": {
+                "p50_us": 131,
+                "p95_us": 1606,
+                "p99_us": 2968
+              },
+              "write": {
+                "p50_us": 160,
+                "p95_us": 1582,
+                "p99_us": 3462
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 151,
+            "p95_us": 1582,
+            "p99_us": 2565
+          },
+          "writers": 2
+        },
+        {
+          "clients": 8,
+          "qps": 17931,
+          "read": {
+            "p50_us": 89,
+            "p95_us": 844,
+            "p99_us": 1725
+          },
+          "readers": 4,
+          "rounds": [
+            {
+              "elapsed_us": 117505,
+              "overlap_us": 8630,
+              "qps": 17429,
+              "read": {
+                "p50_us": 57,
+                "p95_us": 1028,
+                "p99_us": 2264
+              },
+              "write": {
+                "p50_us": 114,
+                "p95_us": 1426,
+                "p99_us": 2669
+              }
+            },
+            {
+              "elapsed_us": 114213,
+              "overlap_us": 26286,
+              "qps": 17931,
+              "read": {
+                "p50_us": 89,
+                "p95_us": 844,
+                "p99_us": 1673
+              },
+              "write": {
+                "p50_us": 114,
+                "p95_us": 1272,
+                "p99_us": 2208
+              }
+            },
+            {
+              "elapsed_us": 87693,
+              "overlap_us": 22957,
+              "qps": 23354,
+              "read": {
+                "p50_us": 111,
+                "p95_us": 824,
+                "p99_us": 1725
+              },
+              "write": {
+                "p50_us": 126,
+                "p95_us": 723,
+                "p99_us": 1839
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 114,
+            "p95_us": 1272,
+            "p99_us": 2208
+          },
+          "writers": 4
+        },
+        {
+          "clients": 32,
+          "qps": 37601,
+          "read": {
+            "p50_us": 177,
+            "p95_us": 2242,
+            "p99_us": 4485
+          },
+          "readers": 24,
+          "rounds": [
+            {
+              "elapsed_us": 217861,
+              "overlap_us": 50428,
+              "qps": 37601,
+              "read": {
+                "p50_us": 151,
+                "p95_us": 2242,
+                "p99_us": 4983
+              },
+              "write": {
+                "p50_us": 110,
+                "p95_us": 3350,
+                "p99_us": 7041
+              }
+            },
+            {
+              "elapsed_us": 255613,
+              "overlap_us": 44138,
+              "qps": 32048,
+              "read": {
+                "p50_us": 177,
+                "p95_us": 2331,
+                "p99_us": 4485
+              },
+              "write": {
+                "p50_us": 176,
+                "p95_us": 2575,
+                "p99_us": 4895
+              }
+            },
+            {
+              "elapsed_us": 212311,
+              "overlap_us": 57855,
+              "qps": 38584,
+              "read": {
+                "p50_us": 262,
+                "p95_us": 2046,
+                "p99_us": 3314
+              },
+              "write": {
+                "p50_us": 211,
+                "p95_us": 2401,
+                "p99_us": 3512
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 176,
+            "p95_us": 2575,
+            "p99_us": 4895
+          },
+          "writers": 8
+        },
+        {
+          "clients": 32,
+          "qps": 31299,
+          "read": {
+            "p50_us": 218,
+            "p95_us": 2282,
+            "p99_us": 4749
+          },
+          "readers": 16,
+          "rounds": [
+            {
+              "elapsed_us": 298186,
+              "overlap_us": 41104,
+              "qps": 27472,
+              "read": {
+                "p50_us": 184,
+                "p95_us": 2748,
+                "p99_us": 4749
+              },
+              "write": {
+                "p50_us": 196,
+                "p95_us": 3202,
+                "p99_us": 6484
+              }
+            },
+            {
+              "elapsed_us": 245348,
+              "overlap_us": 52723,
+              "qps": 33389,
+              "read": {
+                "p50_us": 267,
+                "p95_us": 2282,
+                "p99_us": 5082
+              },
+              "write": {
+                "p50_us": 275,
+                "p95_us": 2474,
+                "p99_us": 4429
+              }
+            },
+            {
+              "elapsed_us": 261728,
+              "overlap_us": 44591,
+              "qps": 31299,
+              "read": {
+                "p50_us": 218,
+                "p95_us": 2076,
+                "p99_us": 3667
+              },
+              "write": {
+                "p50_us": 320,
+                "p95_us": 2717,
+                "p99_us": 4690
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 275,
+            "p95_us": 2717,
+            "p99_us": 4690
+          },
+          "writers": 16
+        },
+        {
+          "clients": 64,
+          "qps": 35949,
+          "read": {
+            "p50_us": 335,
+            "p95_us": 4226,
+            "p99_us": 10281
+          },
+          "readers": 48,
+          "rounds": [
+            {
+              "elapsed_us": 501819,
+              "overlap_us": 114399,
+              "qps": 32649,
+              "read": {
+                "p50_us": 304,
+                "p95_us": 4809,
+                "p99_us": 11797
+              },
+              "write": {
+                "p50_us": 235,
+                "p95_us": 7526,
+                "p99_us": 17199
+              }
+            },
+            {
+              "elapsed_us": 416511,
+              "overlap_us": 60741,
+              "qps": 39336,
+              "read": {
+                "p50_us": 367,
+                "p95_us": 4226,
+                "p99_us": 9399
+              },
+              "write": {
+                "p50_us": 342,
+                "p95_us": 4945,
+                "p99_us": 10077
+              }
+            },
+            {
+              "elapsed_us": 455753,
+              "overlap_us": 84647,
+              "qps": 35949,
+              "read": {
+                "p50_us": 335,
+                "p95_us": 4089,
+                "p99_us": 10281
+              },
+              "write": {
+                "p50_us": 380,
+                "p95_us": 4132,
+                "p99_us": 11515
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 342,
+            "p95_us": 4945,
+            "p99_us": 11515
+          },
+          "writers": 16
+        },
+        {
+          "clients": 64,
+          "qps": 34431,
+          "read": {
+            "p50_us": 370,
+            "p95_us": 4120,
+            "p99_us": 7914
+          },
+          "readers": 32,
+          "rounds": [
+            {
+              "elapsed_us": 506936,
+              "overlap_us": 78818,
+              "qps": 32319,
+              "read": {
+                "p50_us": 289,
+                "p95_us": 4120,
+                "p99_us": 7914
+              },
+              "write": {
+                "p50_us": 328,
+                "p95_us": 6683,
+                "p99_us": 14610
+              }
+            },
+            {
+              "elapsed_us": 475848,
+              "overlap_us": 49137,
+              "qps": 34431,
+              "read": {
+                "p50_us": 370,
+                "p95_us": 3959,
+                "p99_us": 7197
+              },
+              "write": {
+                "p50_us": 419,
+                "p95_us": 5282,
+                "p99_us": 13821
+              }
+            },
+            {
+              "elapsed_us": 457640,
+              "overlap_us": 82290,
+              "qps": 35801,
+              "read": {
+                "p50_us": 443,
+                "p95_us": 4354,
+                "p99_us": 8603
+              },
+              "write": {
+                "p50_us": 575,
+                "p95_us": 5114,
+                "p99_us": 9364
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 419,
+            "p95_us": 5282,
+            "p99_us": 13821
+          },
+          "writers": 32
+        }
+      ],
+      "long": {
+        "age_us": [
+          30069648,
+          30069483
+        ],
+        "both_blocked_polls": 292,
+        "ddl_applied": false,
+        "ddl_timeout_us": 201966,
+        "dirty_reads": 0,
+        "final": [
+          1001,
+          1,
+          1
+        ],
+        "snapshot_values": [
+          0,
+          0
+        ],
+        "timeout_sqlstate": "55P03",
+        "visible_value": 1,
+        "wait_us": [
+          29660202,
+          29660379
+        ],
+        "write_timeout_us": 201191
+      },
+      "postgres": "17.12",
+      "reads": 99840,
+      "rows": 10000000,
+      "sha256": "ea222d269f9b2bab7b80ae0fbac87812698890472b4fb8bce466edae04abeb64",
+      "table_bytes": 1078214656,
+      "verified_keys": 18464,
+      "writes": 59904
+    },
+    {
+      "cleanup": true,
+      "deadlocks": [
+        {
+          "after_retry": [
+            2,
+            2
+          ],
+          "after_survivor": [
+            1,
+            1
+          ],
+          "before": 0,
+          "commits": 1,
+          "resolution_us": 1002638,
+          "sqlstate": "40P01",
+          "victims": 1
+        },
+        {
+          "after_retry": [
+            4,
+            4
+          ],
+          "after_survivor": [
+            3,
+            3
+          ],
+          "before": 2,
+          "commits": 1,
+          "resolution_us": 1009268,
+          "sqlstate": "40P01",
+          "victims": 1
+        },
+        {
+          "after_retry": [
+            6,
+            6
+          ],
+          "after_survivor": [
+            5,
+            5
+          ],
+          "before": 4,
+          "commits": 1,
+          "resolution_us": 1001608,
+          "sqlstate": "40P01",
+          "victims": 1
+        }
+      ],
+      "final_sum": 60919,
+      "groups": [
+        {
+          "clients": 8,
+          "qps": 15999,
+          "read": {
+            "p50_us": 96,
+            "p95_us": 855,
+            "p99_us": 1709
+          },
+          "readers": 6,
+          "rounds": [
+            {
+              "elapsed_us": 128004,
+              "overlap_us": 44402,
+              "qps": 15999,
+              "read": {
+                "p50_us": 117,
+                "p95_us": 1044,
+                "p99_us": 2206
+              },
+              "write": {
+                "p50_us": 210,
+                "p95_us": 1384,
+                "p99_us": 2914
+              }
+            },
+            {
+              "elapsed_us": 185019,
+              "overlap_us": 15695,
+              "qps": 11069,
+              "read": {
+                "p50_us": 96,
+                "p95_us": 855,
+                "p99_us": 1709
+              },
+              "write": {
+                "p50_us": 310,
+                "p95_us": 2242,
+                "p99_us": 3614
+              }
+            },
+            {
+              "elapsed_us": 112227,
+              "overlap_us": 18627,
+              "qps": 18248,
+              "read": {
+                "p50_us": 94,
+                "p95_us": 595,
+                "p99_us": 1226
+              },
+              "write": {
+                "p50_us": 177,
+                "p95_us": 1325,
+                "p99_us": 2499
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 210,
+            "p95_us": 1384,
+            "p99_us": 2914
+          },
+          "writers": 2
+        },
+        {
+          "clients": 8,
+          "qps": 17946,
+          "read": {
+            "p50_us": 100,
+            "p95_us": 1066,
+            "p99_us": 1744
+          },
+          "readers": 4,
+          "rounds": [
+            {
+              "elapsed_us": 66829,
+              "overlap_us": 8946,
+              "qps": 30645,
+              "read": {
+                "p50_us": 54,
+                "p95_us": 427,
+                "p99_us": 1093
+              },
+              "write": {
+                "p50_us": 81,
+                "p95_us": 772,
+                "p99_us": 1940
+              }
+            },
+            {
+              "elapsed_us": 114114,
+              "overlap_us": 30629,
+              "qps": 17946,
+              "read": {
+                "p50_us": 100,
+                "p95_us": 1066,
+                "p99_us": 1744
+              },
+              "write": {
+                "p50_us": 121,
+                "p95_us": 1205,
+                "p99_us": 2232
+              }
+            },
+            {
+              "elapsed_us": 116384,
+              "overlap_us": 32646,
+              "qps": 17596,
+              "read": {
+                "p50_us": 108,
+                "p95_us": 1196,
+                "p99_us": 2086
+              },
+              "write": {
+                "p50_us": 131,
+                "p95_us": 1047,
+                "p99_us": 1993
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 121,
+            "p95_us": 1047,
+            "p99_us": 1993
+          },
+          "writers": 4
+        },
+        {
+          "clients": 32,
+          "qps": 31141,
+          "read": {
+            "p50_us": 179,
+            "p95_us": 2602,
+            "p99_us": 4519
+          },
+          "readers": 24,
+          "rounds": [
+            {
+              "elapsed_us": 270095,
+              "overlap_us": 37867,
+              "qps": 30330,
+              "read": {
+                "p50_us": 170,
+                "p95_us": 3029,
+                "p99_us": 5435
+              },
+              "write": {
+                "p50_us": 169,
+                "p95_us": 3300,
+                "p99_us": 6638
+              }
+            },
+            {
+              "elapsed_us": 240666,
+              "overlap_us": 42073,
+              "qps": 34038,
+              "read": {
+                "p50_us": 179,
+                "p95_us": 2602,
+                "p99_us": 4519
+              },
+              "write": {
+                "p50_us": 239,
+                "p95_us": 2720,
+                "p99_us": 4842
+              }
+            },
+            {
+              "elapsed_us": 263054,
+              "overlap_us": 37477,
+              "qps": 31141,
+              "read": {
+                "p50_us": 204,
+                "p95_us": 2482,
+                "p99_us": 4019
+              },
+              "write": {
+                "p50_us": 191,
+                "p95_us": 2901,
+                "p99_us": 4495
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 191,
+            "p95_us": 2901,
+            "p99_us": 4842
+          },
+          "writers": 8
+        },
+        {
+          "clients": 32,
+          "qps": 27840,
+          "read": {
+            "p50_us": 174,
+            "p95_us": 2628,
+            "p99_us": 5932
+          },
+          "readers": 16,
+          "rounds": [
+            {
+              "elapsed_us": 294247,
+              "overlap_us": 50497,
+              "qps": 27840,
+              "read": {
+                "p50_us": 130,
+                "p95_us": 2760,
+                "p99_us": 6005
+              },
+              "write": {
+                "p50_us": 218,
+                "p95_us": 3562,
+                "p99_us": 7500
+              }
+            },
+            {
+              "elapsed_us": 359941,
+              "overlap_us": 34502,
+              "qps": 22759,
+              "read": {
+                "p50_us": 174,
+                "p95_us": 2628,
+                "p99_us": 5932
+              },
+              "write": {
+                "p50_us": 196,
+                "p95_us": 3250,
+                "p99_us": 6285
+              }
+            },
+            {
+              "elapsed_us": 281175,
+              "overlap_us": 53901,
+              "qps": 29134,
+              "read": {
+                "p50_us": 199,
+                "p95_us": 2377,
+                "p99_us": 4724
+              },
+              "write": {
+                "p50_us": 242,
+                "p95_us": 2934,
+                "p99_us": 6270
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 218,
+            "p95_us": 3250,
+            "p99_us": 6285
+          },
+          "writers": 16
+        },
+        {
+          "clients": 64,
+          "qps": 34396,
+          "read": {
+            "p50_us": 306,
+            "p95_us": 4704,
+            "p99_us": 9701
+          },
+          "readers": 48,
+          "rounds": [
+            {
+              "elapsed_us": 483613,
+              "overlap_us": 107317,
+              "qps": 33878,
+              "read": {
+                "p50_us": 288,
+                "p95_us": 5542,
+                "p99_us": 11566
+              },
+              "write": {
+                "p50_us": 292,
+                "p95_us": 6322,
+                "p99_us": 15261
+              }
+            },
+            {
+              "elapsed_us": 476324,
+              "overlap_us": 114125,
+              "qps": 34396,
+              "read": {
+                "p50_us": 306,
+                "p95_us": 4704,
+                "p99_us": 9701
+              },
+              "write": {
+                "p50_us": 394,
+                "p95_us": 4463,
+                "p99_us": 9673
+              }
+            },
+            {
+              "elapsed_us": 398878,
+              "overlap_us": 106509,
+              "qps": 41075,
+              "read": {
+                "p50_us": 462,
+                "p95_us": 3859,
+                "p99_us": 7615
+              },
+              "write": {
+                "p50_us": 500,
+                "p95_us": 4222,
+                "p99_us": 8948
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 394,
+            "p95_us": 4463,
+            "p99_us": 9673
+          },
+          "writers": 16
+        },
+        {
+          "clients": 64,
+          "qps": 34191,
+          "read": {
+            "p50_us": 354,
+            "p95_us": 4657,
+            "p99_us": 9355
+          },
+          "readers": 32,
+          "rounds": [
+            {
+              "elapsed_us": 622944,
+              "overlap_us": 92099,
+              "qps": 26300,
+              "read": {
+                "p50_us": 216,
+                "p95_us": 4735,
+                "p99_us": 11430
+              },
+              "write": {
+                "p50_us": 280,
+                "p95_us": 7124,
+                "p99_us": 17184
+              }
+            },
+            {
+              "elapsed_us": 479178,
+              "overlap_us": 78440,
+              "qps": 34191,
+              "read": {
+                "p50_us": 354,
+                "p95_us": 4657,
+                "p99_us": 9126
+              },
+              "write": {
+                "p50_us": 441,
+                "p95_us": 5659,
+                "p99_us": 10752
+              }
+            },
+            {
+              "elapsed_us": 466139,
+              "overlap_us": 105336,
+              "qps": 35148,
+              "read": {
+                "p50_us": 409,
+                "p95_us": 3751,
+                "p99_us": 9355
+              },
+              "write": {
+                "p50_us": 516,
+                "p95_us": 4973,
+                "p99_us": 14657
+              }
+            }
+          ],
+          "write": {
+            "p50_us": 441,
+            "p95_us": 5659,
+            "p99_us": 14657
+          },
+          "writers": 32
+        }
+      ],
+      "long": {
+        "age_us": [
+          30027543,
+          30026741
+        ],
+        "both_blocked_polls": 291,
+        "ddl_applied": false,
+        "ddl_timeout_us": 200601,
+        "dirty_reads": 0,
+        "final": [
+          1001,
+          1,
+          1
+        ],
+        "snapshot_values": [
+          0,
+          0
+        ],
+        "timeout_sqlstate": "55P03",
+        "visible_value": 1,
+        "wait_us": [
+          29620290,
+          29619440
+        ],
+        "write_timeout_us": 201213
+      },
+      "postgres": "18.7",
+      "reads": 99840,
+      "rows": 10000000,
+      "sha256": "3b5fc68716e00b17a715df3d9443e61ac003a472cc889147be1b8a7c03dc5285",
+      "table_bytes": 1078214656,
+      "verified_keys": 18464,
+      "writes": 59904
+    }
+  ],
+  "schema": "pgchangeproof.contention-review/1",
+  "signer": "f1eaba5f2137b46c"
+}

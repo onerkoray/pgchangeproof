@@ -1,0 +1,22 @@
+  <section class="panel" id="panel-stress" hidden>
+    <div class="head">
+      <div class="line"><h2>Concurrency lab</h2><button id="stress-download">Export review JSON</button></div>
+      <p>1,000,000 rows · 5 repetitions · 64 lookups per reader per phase. Signed native lab runs are diagnostic. The merge gate uses separate Docker evidence.</p>
+    </div>
+    <div class="pad">
+      <div class="stress-options">
+        <div><span>Concurrent readers</span><div class="seg" role="group" aria-label="Reader count"><button data-readers="8">8</button><button data-readers="32">32</button><button data-readers="64">64</button></div></div>
+        <label>Compare with baseline<select class="sel" id="stress-phase"><option value="control">No change</option><option value="index_loss" selected>Index removed</option><option value="restored">Index restored</option></select></label>
+        <label>Metric<select class="sel" id="stress-metric"><option value="p95_us">p95 latency</option><option value="qps">Queries / second</option><option value="p99_us">p99 latency</option><option value="p50_us">Median latency</option></select></label>
+        <a href="#docs/stress">Method and limits →</a>
+      </div>
+      <div class="line"><h3 id="stress-title"></h3><small id="stress-count"></small></div>
+      <div id="stress-chart" aria-live="polite"></div>
+      <p class="stress-note">Bars show medians across five rounds on a shared scale. The assessment uses paired p95 and throughput changes. Select a server for details.</p>
+      <div class="stress-analysis">
+        <div><h3 id="stress-server"></h3><div id="stress-detail"></div></div>
+        <div><h3>Recommended actions</h3><div id="stress-advice"></div></div>
+      </div>
+      <details class="stress-proof"><summary>Measurement and signature details</summary><div id="stress-proof"></div></details>
+    </div>
+  </section>

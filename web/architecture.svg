@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="SQL passes through three isolated PostgreSQL servers and becomes verified evidence">
+<defs>
+  <pattern id="mesh15" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 15 30 0 60 15 30 30Z" stroke="#8094cc" stroke-width=".65" fill="none" opacity=".27"/><circle cx="30" cy="0" r="1.5" fill="#94a5d2"/></pattern>
+  <radialGradient id="fade15"><stop offset=".52" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+  <mask id="halo15"><ellipse cx="300" cy="245" rx="310" ry="172" fill="url(#fade15)"/></mask>
+  <linearGradient id="slate15" x2="0%" y2="100%"><stop stop-color="#f4f7ff"/><stop offset="1" stop-color="#c3d1ff"/></linearGradient>
+  <linearGradient id="face15"><stop stop-color="#e9efff"/><stop offset="1" stop-color="#c2cff4"/></linearGradient>
+  <linearGradient id="edge15"><stop stop-color="#455ec0"/><stop offset="1" stop-color="#2344aa"/></linearGradient>
+  <linearGradient id="db15"><stop stop-color="#5779e9"/><stop offset=".22" stop-color="#3152cd"/><stop offset=".58" stop-color="#2944b2"/><stop offset=".93" stop-color="#192d85"/><stop offset="1" stop-color="#2e4ac0"/></linearGradient>
+  <linearGradient id="top15" x1="0" x2=".7" y2="1"><stop stop-color="#96acff"/><stop offset="1" stop-color="#4363de"/></linearGradient>
+  <filter id="soft15" x="-60%" y="-90%" width="220%" height="300%"><feGaussianBlur stdDeviation="12"/></filter>
+  <g id="rack15" stroke="#324eac" stroke-width="1.45" stroke-linejoin="round">
+    <path d="M-117 0V32Q-117 36 -111 39L-7 91Q0 94 7 91L111 39Q117 36 117 32V0" fill="url(#face15)"/>
+    <path d="M0 60V92Q4 93 10 89L111 39Q117 36 117 32V0Z" fill="url(#edge15)"/>
+    <path d="M-111 -5 -7 -57Q0 -61 7 -57L111 -5Q123 0 111 6L7 58Q0 62 -7 58L-111 6Q-123 0 -111 -5Z" fill="url(#slate15)"/>
+    <path d="M-101 0 0 -50 101 0 0 51Z" stroke="#fff" stroke-width="1.4" fill="none"/>
+    <g transform="matrix(1 -.5 0 1 16 61)" stroke="#9eb3ff" stroke-width="2">
+      <path d="M0 0V16M5 0V16M10 0V16M15 0V16M20 0V16M25 0V16M30 0V16M35 0V16M40 0V16M45 0V16M50 0V16M55 0V16M60 0V16M65 0V16M70 0V16M75 0V16M80 0V16"/>
+    </g>
+    <g transform="matrix(1 .5 0 1 -38 43)" stroke="none"><circle cx="0" cy="13" r="4" fill="#16805e"/><circle cx="13" cy="13" r="4" fill="#8298d4"/></g>
+  </g>
+  <g id="disk15" stroke="#233eaa" stroke-width="1.6">
+    <path d="M-69 0V26A69 29 0 0 0 69 26V0" fill="url(#db15)"/>
+    <ellipse rx="69" ry="29" fill="url(#top15)" stroke="#aabfff"/>
+    <path d="M-55 25L-55 34" stroke="#abc4ff" stroke-linecap="round" stroke-width="4"/>
+    <path d="M-46 29V38M-40 31V40" stroke="#789afa" stroke-linecap="round" stroke-width="2"/>
+  </g>
+</defs>
+<rect width="600" height="420" fill="url(#mesh15)" mask="url(#halo15)"/>
+<path fill="#294093" opacity=".19" filter="url(#soft15)" d="M169 300 284 238 434 312 311 373Z"/>
+<g stroke="#98ace9" stroke-width="1.2" fill="none" stroke-dasharray="4 5">
+ <path d="m45 244 121 60 25-13m232-81 88-44 45 22m-57 150-55 27-44-22M172 167l-50-25 70-35 31 15"/>
+</g>
+<g fill="none" stroke="#5878dd" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M95 240 132 259 208 221M125 225 152 239 208 211M390 269 442 295 498 267M392 281 441 306 474 289M284 331V352L244 372"/>
+ <path d="M369 164 442 128 501 157" stroke="#8fa6f3" stroke-width="1.7"/>
+</g>
+<g fill="#fcfdff" stroke="#506ac1" stroke-width="2">
+ <ellipse cx="244" cy="372" rx="6" ry="3"/><ellipse cx="501" cy="157" rx="6" ry="3"/><ellipse cx="132" cy="259" rx="5" ry="3"/><ellipse cx="442" cy="295" rx="5" ry="3"/>
+</g>
+<g transform="translate(292 251)">
+ <use href="#rack15"/><use href="#rack15" y="-46"/><use href="#rack15" y="-92"/>
+ <g fill="#213b97" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">
+  <text transform="matrix(1 .5 0 1 -99 33)">PG 16</text>
+  <text transform="matrix(1 .5 0 1 -99 -13)">PG 17</text>
+  <text transform="matrix(1 .5 0 1 -99 -59)">PG 18</text>
+ </g>
+ <use href="#disk15" y="-126"/><use href="#disk15" y="-156"/><use href="#disk15" y="-186"/>
+ <ellipse cy="-186" rx="56" ry="21" fill="none" stroke="#b8c8ff" stroke-width="1.5"/>
+ <ellipse cy="-186" rx="43" ry="15" fill="#6c86ec" opacity=".48"/>
+</g>
+<g transform="translate(42 125) skewY(26)">
+ <rect width="95" height="79" x="4" y="6" rx="9" fill="#a1b7ff" stroke="#3f58ac" stroke-width="1.5"/>
+ <rect width="95" height="79" rx="9" fill="#192758" stroke="#425eb6" stroke-width="1.5"/>
+ <g fill="#91abff"><circle cx="12" cy="11" r="2.4"/><circle cx="20" cy="11" r="2.4"/><circle cx="28" cy="11" r="2.4"/></g>
+ <path d="M1 21H94" stroke="#5e72ad"/>
+ <path d="M13 36 22 44 13 52" fill="none" stroke="#ffbe58" stroke-width="3.5"/><text x="31" y="51" font-family="JetBrains Mono,monospace" font-size="21" letter-spacing="1" font-weight="600" fill="#fafbff">SQL</text>
+ <path d="M13 63H51m7 0H74" stroke="#87a3ff" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(492 233) skewY(-24)" stroke-linejoin="round">
+ <path d="M-8-63Q9-42 42-41V-4Q42 36-8 69Q-58 36-58-4V-41Q-25-42-8-63Z" fill="#839fee" stroke="#2b4dbe" stroke-width="2"/>
+ <path d="M0-60Q17-39 50-38V-1Q50 39 0 72Q-50 39-50-1V-38Q-17-39 0-60Z" fill="#edf3ff" stroke="#314eb7" stroke-width="2"/>
+ <path d="M0-46Q15-31 39-29V-1Q39 30 0 59Q-39 30-39-1V-29Q-15-31 0-46Z" fill="url(#edge15)"/>
+ <path d="M-19 5-5 20 21-10" fill="none" stroke="white" stroke-linecap="round" stroke-width="9"/>
+</g>
+<g fill="none" stroke="#7990d5" stroke-width="1.6"><path d="M130 79h14m-7-7v14m322-8h12m-6-6v12M89 309h10m-5-5v10m401 38h10m-5-5v10"/></g>
+</svg>

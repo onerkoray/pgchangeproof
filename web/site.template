@@ -1,0 +1,88 @@
+<header>
+  <div class="shell">
+    <!-- kd:brand -->
+    <a class="kd-brand" href="#home">__BRAND__ PgChangeProof</a>
+    <!-- /kd:brand -->
+    <nav aria-label="Main navigation" id="routes">
+      <a href="#home">Home</a><a href="#dashboard">Dashboard</a><a href="#demo">Interactive demo</a><a href="#docs">Docs</a>
+    </nav>
+    <div class="utilities"><a class="version" href="#docs/validation">v__VERSION__</a>
+      <button id="theme" aria-label="Switch to dark mode" title="Toggle color theme"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section id="page-home">
+  <div class="intro">
+    <div class="pitch">
+      <div class="eyebrow">PostgreSQL 16 · 17 · 18 · Preview 2</div>
+      <h1>Test migrations.<br><span>Merge with proof.</span></h1>
+      <p>Rehearse SQL changes in isolated databases, compare performance, and review signed evidence before you merge.</p>
+      <div class="actions">
+        <a class="action primary" href="#demo"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2.8L15 9 4 15.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Try the demo</a>
+        <a class="action" href="#docs"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" aria-hidden="true"><path d="M10 5Q7 2.6 2 4v12q5-1.4 8 1 3-2.4 8-1V4q-5-1.4-8 1v12"/></svg>Read the docs</a>
+      </div>
+    </div>
+    <div class="art">__ART__</div>
+  </div>
+  <div class="summary-box">
+    <div class="line report-title">
+      <div><h2>Rehearsal report</h2><p>Make <code>orders.memo</code> required</p></div>
+      <div id="home-order" class="seg" role="group" aria-label="Migration order"><button data-order="accepted">Backfill first</button><button data-order="rejected">Constraint first</button></div>
+    </div>
+    <div id="report" aria-live="polite"></div>
+    <div class="line report-end"><span id="signed-label"></span><a href="#dashboard" id="open-report">Open dashboard <span aria-hidden="true">→</span></a></div>
+  </div>
+  <div class="paths">
+    <a href="#dashboard/recovery"><b>Recovery lab ↗</b><p>Follow twelve injected faults across three database guests.</p></a>
+    <a href="#dashboard/endurance"><b>Durability lab ↗</b><p>Trace WAL, checkpoints and recovery after two abrupt stops.</p></a>
+    <a href="#dashboard/verifier"><b>Evidence explorer ↗</b><p>Browse 323 records or verify a bundle on this device.</p></a>
+    <a href="#dashboard/history"><b>Project history ↗</b><p>Compare risk across projects and open signed snapshots.</p></a>
+  </div>
+</section>
+
+<section id="page-demo" hidden>
+  <div class="eyebrow">Interactive demo</div>
+  <h1>Make a column required</h1>
+  <p class="lead">Some orders have a missing memo. Choose when to apply the constraint, then step through signed Docker recordings. This replay runs offline and executes no SQL.</p>
+  <div class="demo-layout">
+    <div class="panel">
+      <div class="pad">
+        <h2>Migration order</h2>
+        <div id="demo-order" class="seg" role="group" aria-label="Replay order"><button data-order="accepted">Backfill first</button><button data-order="rejected">Constraint first</button></div>
+        <div id="sql-steps"></div>
+        <div class="actions"><button class="action primary" id="advance">Run next step</button><button class="action" id="reset-demo">Reset</button></div>
+      </div>
+    </div>
+    <div class="panel"><div class="pad">
+      <div class="line"><h2>Policy preview</h2><span id="demo-badge" role="status"></span></div>
+      <label class="line" for="limit">Maximum risk <output id="limit-value" for="limit"></output></label>
+      <input id="limit" type="range" min="0" max="100" value="49">
+      <div id="demo-results"></div>
+      <p id="demo-feedback" aria-live="polite"></p>
+      <a class="text-link" id="open-decision" href="#dashboard">Review recorded decision →</a>
+    </div></div>
+  </div>
+  <p class="lead">The slider can tighten the recorded decision. Only the CLI can authorize a merge. <a href="#docs/start">Follow the walkthrough →</a></p>
+</section>
+
+<section id="page-docs" hidden>
+  <div class="reader">
+    <aside>
+      <h2>Documentation</h2>
+      <label for="doc-query">Search all guides</label>
+      <input type="search" id="doc-query" placeholder="Search docs…   /" autocomplete="off">
+      <nav id="guide-links" aria-label="Guides"></nav>
+    </aside>
+    <article id="guide">
+      <div class="line"><span class="tag" id="guide-group"></span><button id="save-md">Download .md</button></div>
+      <div id="guide-text"></div>
+      <div id="next-guide"></div>
+    </article>
+    <aside class="on-page"><div class="tag">On this page</div><nav id="toc" aria-label="Page contents"></nav></aside>
+  </div>
+</section>
+
+<section id="page-dashboard" hidden>
+  <div class="line"><h1>Migration dashboard</h1><button id="save-report">Export decision JSON</button></div>
+  <p class="lead">Review recorded PostgreSQL runs, compare query plans and verify signed evidence.</p>

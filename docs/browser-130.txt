@@ -1,0 +1,2 @@
+390 px: workload calibration, plan selection, overview/lint, simulator, 257 catalogue, WebCrypto Ed25519 valid/revoked/custom key/mismatch/tamper, zero network requests, keyring, 22/22 gates, 147 SBOM rows (filtered=2) and dark mode passed
+1366 px: workload calibration, plan selection, overview/lint, simulator, 257 catalogue, WebCrypto Ed25519 valid/revoked/custom key/mismatch/tamper, zero network requests, keyring, 22/22 gates, 147 SBOM rows (filtered=2) and dark mode passed

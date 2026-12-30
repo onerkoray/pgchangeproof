@@ -1,0 +1,423 @@
+{
+  "admission": false,
+  "engine": "2.1.0",
+  "schema": "pgchangeproof.ha/1",
+  "trials": [
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 16615,
+          "promote_us": 238199,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 22162,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 349160,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 21221,
+          "promote_us": 140873,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 37870,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 265926,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 253129,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 186609,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 1,
+      "postgres": "16.16",
+      "profile": "control",
+      "rebuild_us": 1351526,
+      "restart_verified": true,
+      "retry_ms": 5000,
+      "setup_us": 1732938
+    },
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 27740,
+          "promote_us": 144828,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 26806,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 289169,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 23625,
+          "promote_us": 159758,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 32155,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 277019,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 221800,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 213543,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 1,
+      "postgres": "16.16",
+      "profile": "fast",
+      "rebuild_us": 1527257,
+      "restart_verified": true,
+      "retry_ms": 250,
+      "setup_us": 1481673
+    },
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 11151,
+          "promote_us": 202507,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 29478,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 311315,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 18021,
+          "promote_us": 163093,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 20987,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 268590,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 111283,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 196427,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 2,
+      "postgres": "16.16",
+      "profile": "fast",
+      "rebuild_us": 1448935,
+      "restart_verified": true,
+      "retry_ms": 250,
+      "setup_us": 1571911
+    },
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 11668,
+          "promote_us": 119737,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 42870,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 226736,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 11573,
+          "promote_us": 129912,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 30624,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 227659,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 216871,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 161354,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 2,
+      "postgres": "16.16",
+      "profile": "control",
+      "rebuild_us": 1217575,
+      "restart_verified": true,
+      "retry_ms": 5000,
+      "setup_us": 1122034
+    },
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 10283,
+          "promote_us": 150272,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 30737,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 225106,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 16799,
+          "promote_us": 146738,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 26605,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 246623,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 207813,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 215246,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 3,
+      "postgres": "16.16",
+      "profile": "control",
+      "rebuild_us": 1252799,
+      "restart_verified": true,
+      "retry_ms": 5000,
+      "setup_us": 1294907
+    },
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 9036,
+          "promote_us": 115137,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 25256,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 197501,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 10920,
+          "promote_us": 184574,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 21969,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 267071,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 357412,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 231317,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 3,
+      "postgres": "16.16",
+      "profile": "fast",
+      "rebuild_us": 1147686,
+      "restart_verified": true,
+      "retry_ms": 250,
+      "setup_us": 1330456
+    },
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 33824,
+          "promote_us": 110090,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 60033,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 249126,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 36554,
+          "promote_us": 174016,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 27963,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 304355,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 144095,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 126515,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 4,
+      "postgres": "16.16",
+      "profile": "fast",
+      "rebuild_us": 1164575,
+      "restart_verified": true,
+      "retry_ms": 250,
+      "setup_us": 1129487
+    },
+    {
+      "cleanup": true,
+      "cutovers": [
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 35439,
+          "promote_us": 233466,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 32802,
+          "rows": 5001,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 386061,
+          "timelines": [
+            1,
+            2
+          ]
+        },
+        {
+          "duplicate_suppressed": true,
+          "fence_us": 12199,
+          "promote_us": 146978,
+          "remaining_bytes": 0,
+          "rolled_back": true,
+          "route_us": 38720,
+          "rows": 5003,
+          "source_stopped": true,
+          "standby_write_rejected": true,
+          "stop_to_commit_us": 273145,
+          "timelines": [
+            2,
+            3
+          ]
+        }
+      ],
+      "outage": {
+        "catchup_us": 200442,
+        "continued_writes": 5000,
+        "gap_bytes": 668432,
+        "isolated_us": 260484,
+        "stale_blocked": true,
+        "unfenced_blocked": true
+      },
+      "pair": 4,
+      "postgres": "16.16",
+      "profile": "control",
+      "rebuild_us": 1657093,
+      "restart_verified": true,
+      "retry_ms": 5000,
+      "setup_us": 1221569
+    }
+  ]
+}

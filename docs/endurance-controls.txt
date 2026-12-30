@@ -1,0 +1,25 @@
+test_autovacuum_missing (__main__.Endurance.test_autovacuum_missing) ... ok
+test_checkpoint_version (__main__.Endurance.test_checkpoint_version) ... ok
+test_commit_or_abort_mismatch (__main__.Endurance.test_commit_or_abort_mismatch) ... ok
+test_failed_disk_probe (__main__.Endurance.test_failed_disk_probe) ... ok
+test_incorrect_rank (__main__.Endurance.test_incorrect_rank) ... ok
+test_limits (__main__.Endurance.test_limits) ... ok
+test_lost_ack (__main__.Endurance.test_lost_ack) ... ok
+test_missing_latency (__main__.Endurance.test_missing_latency) ... ok
+test_no_overlap_with_window (__main__.Endurance.test_no_overlap_with_window) ... ok
+test_non_integral_counters (__main__.Endurance.test_non_integral_counters) ... ok
+test_profile (__main__.Endurance.test_profile) ... ok
+test_recovery_order (__main__.Endurance.test_recovery_order) ... ok
+test_release (__main__.Endurance.test_release) ... ok
+test_reset (__main__.Endurance.test_reset) ... ok
+test_segment_reader (__main__.Endurance.test_segment_reader) ... ok
+test_segment_shape (__main__.Endurance.test_segment_shape) ... ok
+test_separate_binding (__main__.Endurance.test_separate_binding) ... ok
+test_short_requires_explicit_profile (__main__.Endurance.test_short_requires_explicit_profile) ... ok
+test_tampered_snapshot (__main__.Endurance.test_tampered_snapshot) ... ok
+test_wrong_key (__main__.Endurance.test_wrong_key) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.596s
+
+OK

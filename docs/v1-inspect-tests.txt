@@ -1,0 +1,9 @@
+test_inspect_historical_m1_directory (__main__.InspectTests.test_inspect_historical_m1_directory) ... ok
+test_inspect_negative_cases (__main__.InspectTests.test_inspect_negative_cases) ... ok
+test_inspect_signed_ci_archives (__main__.InspectTests.test_inspect_signed_ci_archives) ... ok
+test_inspect_with_policy_override (__main__.InspectTests.test_inspect_with_policy_override) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.021s
+
+OK

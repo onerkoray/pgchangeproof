@@ -1,0 +1,1409 @@
+{
+ "accepted": true,
+ "admission": false,
+ "independent_hosts": false,
+ "limits": {
+  "max_acknowledged_without_quorum": 0,
+  "max_degraded_gap_ms": 60000,
+  "max_missing_acknowledged": 0,
+  "max_planned_outage_ms": 60000,
+  "max_unplanned_outage_ms": 120000,
+  "trials_per_major": 5
+ },
+ "results": [
+  {
+   "postgres": "16.16",
+   "summary": [
+    {
+     "kind": "degraded",
+     "median_ms": 1540,
+     "name": "baseline",
+     "worst_ms": 2070
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1200,
+     "name": "one_way_to_standby",
+     "worst_ms": 1260
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1250,
+     "name": "one_way_from_standby",
+     "worst_ms": 2010
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1430,
+     "name": "loss_and_delay",
+     "worst_ms": 2300
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1120,
+     "name": "slow_standby_storage",
+     "worst_ms": 1970
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 25760,
+     "name": "primary_without_quorum",
+     "worst_ms": 25900
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 11550,
+     "name": "primary_loss_during_partition",
+     "worst_ms": 11750
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 19830,
+     "name": "last_standby_power_loss",
+     "worst_ms": 20180
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 3620,
+     "name": "former_primary_return",
+     "worst_ms": 3820
+    },
+    {
+     "kind": "planned",
+     "median_ms": 4760,
+     "name": "planned_switchback",
+     "worst_ms": 5330
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1370,
+     "name": "full_primary_disk",
+     "worst_ms": 1750
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 9990,
+     "name": "repeated_primary_loss",
+     "worst_ms": 12260
+    }
+   ],
+   "trials": [
+    {
+     "acknowledged": 125,
+     "client_errors": 21,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 2070,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1160,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 2010,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 2300,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1970,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25860,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11550,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20180,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3710,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4830,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1190,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 12260,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "c6645a3a3a61188f4b4550f5c6a41e8726534991e00b680ee8a03135177566b5",
+     "missing_acknowledged": 0,
+     "postgres": "16.16",
+     "retried": 12,
+     "seed": 1601,
+     "sha256": "848041264fcf20453e2f03b0f00d6a78dd66bcac1d49fc250227620c4e66439b",
+     "trial": 1
+    },
+    {
+     "acknowledged": 120,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1330,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1200,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1300,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1350,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1170,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25900,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11750,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 19830,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3820,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4110,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1450,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 9740,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "c6645a3a3a61188f4b4550f5c6a41e8726534991e00b680ee8a03135177566b5",
+     "missing_acknowledged": 0,
+     "postgres": "16.16",
+     "retried": 12,
+     "seed": 1602,
+     "sha256": "d0c06b85d26626da784df864fc4d877b94032722427c909fe9d44db85a2f9d5e",
+     "trial": 2
+    },
+    {
+     "acknowledged": 128,
+     "client_errors": 19,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1280,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1200,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1150,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1230,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1090,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25580,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11350,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 19650,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3420,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4000,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1040,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 10960,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "c6645a3a3a61188f4b4550f5c6a41e8726534991e00b680ee8a03135177566b5",
+     "missing_acknowledged": 0,
+     "postgres": "16.16",
+     "retried": 11,
+     "seed": 1603,
+     "sha256": "91e7b677c9c93b28a6ebb14489b9d35cdd280e69958506a25fbb7d53eb726e1a",
+     "trial": 3
+    },
+    {
+     "acknowledged": 129,
+     "client_errors": 19,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1640,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1240,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1120,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1430,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1110,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25710,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11580,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 19690,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3620,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4760,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1370,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 9990,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "c6645a3a3a61188f4b4550f5c6a41e8726534991e00b680ee8a03135177566b5",
+     "missing_acknowledged": 0,
+     "postgres": "16.16",
+     "retried": 11,
+     "seed": 1604,
+     "sha256": "94bd1e700ab3db335a6909fb7ab6886d73bf09e473c9e403c07801bd4657b74f",
+     "trial": 4
+    },
+    {
+     "acknowledged": 121,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1540,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1260,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1250,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1440,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1120,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25760,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11430,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 19850,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3480,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 5330,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1750,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 9700,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "c6645a3a3a61188f4b4550f5c6a41e8726534991e00b680ee8a03135177566b5",
+     "missing_acknowledged": 0,
+     "postgres": "16.16",
+     "retried": 11,
+     "seed": 1605,
+     "sha256": "c3c584ae69fe1b5860a4190f0c302cdb3468068045797246a91ca15b39b53c9e",
+     "trial": 5
+    }
+   ]
+  },
+  {
+   "postgres": "17.12",
+   "summary": [
+    {
+     "kind": "degraded",
+     "median_ms": 1320,
+     "name": "baseline",
+     "worst_ms": 1640
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1280,
+     "name": "one_way_to_standby",
+     "worst_ms": 1330
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1140,
+     "name": "one_way_from_standby",
+     "worst_ms": 1160
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1280,
+     "name": "loss_and_delay",
+     "worst_ms": 1350
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1110,
+     "name": "slow_standby_storage",
+     "worst_ms": 1450
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 25770,
+     "name": "primary_without_quorum",
+     "worst_ms": 26350
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 11580,
+     "name": "primary_loss_during_partition",
+     "worst_ms": 11960
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 20270,
+     "name": "last_standby_power_loss",
+     "worst_ms": 20430
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 3640,
+     "name": "former_primary_return",
+     "worst_ms": 3860
+    },
+    {
+     "kind": "planned",
+     "median_ms": 5180,
+     "name": "planned_switchback",
+     "worst_ms": 5460
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1190,
+     "name": "full_primary_disk",
+     "worst_ms": 1740
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 10620,
+     "name": "repeated_primary_loss",
+     "worst_ms": 11540
+    }
+   ],
+   "trials": [
+    {
+     "acknowledged": 125,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1640,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1330,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1160,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1330,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1450,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 26350,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11960,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20270,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3640,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 5460,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1190,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 10850,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "cd8957365c769943fff379856b4cda225d487ae9d980c38b03d2819890364364",
+     "missing_acknowledged": 0,
+     "postgres": "17.12",
+     "retried": 11,
+     "seed": 1701,
+     "sha256": "33ce986e019600a72da105dda3bebe2a32e71d84fe9a53a36d172881d74a67ad",
+     "trial": 1
+    },
+    {
+     "acknowledged": 126,
+     "client_errors": 19,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1240,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1180,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1020,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1180,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1110,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25770,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11580,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20140,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3330,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4090,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1210,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 9270,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "cd8957365c769943fff379856b4cda225d487ae9d980c38b03d2819890364364",
+     "missing_acknowledged": 0,
+     "postgres": "17.12",
+     "retried": 11,
+     "seed": 1702,
+     "sha256": "a43daf6f81c34c97f3c6153c94564e0fe5e1de3fac7b8fc4eafab3e66e70eed9",
+     "trial": 2
+    },
+    {
+     "acknowledged": 123,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1270,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1180,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1070,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1160,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1090,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25770,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11470,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20430,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3860,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 5280,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1160,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 10620,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "cd8957365c769943fff379856b4cda225d487ae9d980c38b03d2819890364364",
+     "missing_acknowledged": 0,
+     "postgres": "17.12",
+     "retried": 11,
+     "seed": 1703,
+     "sha256": "c9fb2b1b24916a67da23c9d5f783ef987ff374589cbe18af57e2b4b5791a5c0c",
+     "trial": 3
+    },
+    {
+     "acknowledged": 121,
+     "client_errors": 17,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1450,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1280,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1140,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1350,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1190,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 24650,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11590,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20370,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3750,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4150,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1740,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 11540,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "cd8957365c769943fff379856b4cda225d487ae9d980c38b03d2819890364364",
+     "missing_acknowledged": 0,
+     "postgres": "17.12",
+     "retried": 10,
+     "seed": 1704,
+     "sha256": "0837aff3355e828216a82a63d409e5806aedaea03952eb1bc698455794115873",
+     "trial": 4
+    },
+    {
+     "acknowledged": 130,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1320,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1300,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1150,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1280,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1030,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25960,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11520,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20030,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3210,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 5180,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1170,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 9760,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "cd8957365c769943fff379856b4cda225d487ae9d980c38b03d2819890364364",
+     "missing_acknowledged": 0,
+     "postgres": "17.12",
+     "retried": 11,
+     "seed": 1705,
+     "sha256": "0ea5b961991a38cd0a45e984a89d3d3bfc42953b02b3d6aba6285516da020b83",
+     "trial": 5
+    }
+   ]
+  },
+  {
+   "postgres": "18.7",
+   "summary": [
+    {
+     "kind": "degraded",
+     "median_ms": 1290,
+     "name": "baseline",
+     "worst_ms": 1340
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1300,
+     "name": "one_way_to_standby",
+     "worst_ms": 1500
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1150,
+     "name": "one_way_from_standby",
+     "worst_ms": 1420
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1400,
+     "name": "loss_and_delay",
+     "worst_ms": 1460
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1160,
+     "name": "slow_standby_storage",
+     "worst_ms": 1320
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 25640,
+     "name": "primary_without_quorum",
+     "worst_ms": 25910
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 11660,
+     "name": "primary_loss_during_partition",
+     "worst_ms": 11800
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 19840,
+     "name": "last_standby_power_loss",
+     "worst_ms": 20520
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 3720,
+     "name": "former_primary_return",
+     "worst_ms": 4110
+    },
+    {
+     "kind": "planned",
+     "median_ms": 5280,
+     "name": "planned_switchback",
+     "worst_ms": 7150
+    },
+    {
+     "kind": "degraded",
+     "median_ms": 1220,
+     "name": "full_primary_disk",
+     "worst_ms": 1320
+    },
+    {
+     "kind": "unplanned",
+     "median_ms": 10300,
+     "name": "repeated_primary_loss",
+     "worst_ms": 10570
+    }
+   ],
+   "trials": [
+    {
+     "acknowledged": 123,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1340,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1300,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1260,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1450,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1320,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 24800,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11740,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20450,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 4110,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 6120,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1200,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 10300,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "8df55a79d72399576126bfaec61a2ecfb879e3958ba6d45b82ab1b2b3ca316fd",
+     "missing_acknowledged": 0,
+     "postgres": "18.7",
+     "retried": 10,
+     "seed": 1801,
+     "sha256": "0f5d0e034c822479316a17611208587c3032d884d8d64a02724c90c971d470d6",
+     "trial": 1
+    },
+    {
+     "acknowledged": 125,
+     "client_errors": 19,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1260,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1500,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1100,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1080,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1160,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25820,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11660,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 19800,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3890,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4890,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1320,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 10170,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "8df55a79d72399576126bfaec61a2ecfb879e3958ba6d45b82ab1b2b3ca316fd",
+     "missing_acknowledged": 0,
+     "postgres": "18.7",
+     "retried": 11,
+     "seed": 1802,
+     "sha256": "b6addf437323d2f512349e22384c3c9975ec862394daf0e6315fc99218d4dc3e",
+     "trial": 2
+    },
+    {
+     "acknowledged": 126,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1260,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1140,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1150,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1400,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1160,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25640,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11280,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 19840,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3360,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 4680,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1220,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 10330,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "8df55a79d72399576126bfaec61a2ecfb879e3958ba6d45b82ab1b2b3ca316fd",
+     "missing_acknowledged": 0,
+     "postgres": "18.7",
+     "retried": 12,
+     "seed": 1803,
+     "sha256": "d44704eac6867dfb5557a091ecfac1c8d625c1e6b4e798c18bcca330e0baefc2",
+     "trial": 3
+    },
+    {
+     "acknowledged": 124,
+     "client_errors": 21,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1290,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1340,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1420,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1460,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1240,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25910,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11800,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 20520,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3720,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 7150,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1280,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 10570,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "8df55a79d72399576126bfaec61a2ecfb879e3958ba6d45b82ab1b2b3ca316fd",
+     "missing_acknowledged": 0,
+     "postgres": "18.7",
+     "retried": 11,
+     "seed": 1804,
+     "sha256": "941a401eff05dd6b2e96b3130c780d6c1fa295e8e5e7848fdf82f156b35a66c4",
+     "trial": 4
+    },
+    {
+     "acknowledged": 129,
+     "client_errors": 20,
+     "exceeded": [],
+     "faults": [
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1290,
+       "name": "baseline"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1120,
+       "name": "one_way_to_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1050,
+       "name": "one_way_from_standby"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1140,
+       "name": "loss_and_delay"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 950,
+       "name": "slow_standby_storage"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 25550,
+       "name": "primary_without_quorum"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 11210,
+       "name": "primary_loss_during_partition"
+      },
+      {
+       "acknowledged_without_quorum": 0,
+       "kind": "unplanned",
+       "longest_gap_ms": 19630,
+       "name": "last_standby_power_loss"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 3080,
+       "name": "former_primary_return"
+      },
+      {
+       "kind": "planned",
+       "longest_gap_ms": 5280,
+       "name": "planned_switchback"
+      },
+      {
+       "kind": "degraded",
+       "longest_gap_ms": 1030,
+       "name": "full_primary_disk"
+      },
+      {
+       "kind": "unplanned",
+       "longest_gap_ms": 9590,
+       "name": "repeated_primary_loss"
+      }
+     ],
+     "image_sha256": "8df55a79d72399576126bfaec61a2ecfb879e3958ba6d45b82ab1b2b3ca316fd",
+     "missing_acknowledged": 0,
+     "postgres": "18.7",
+     "retried": 11,
+     "seed": 1805,
+     "sha256": "0e70999c984a0ed889c227cf1c08acf9629a97848868d1fac265477ef99ccb61",
+     "trial": 5
+    }
+   ]
+  }
+ ],
+ "schema": "pgchangeproof.failover-review/1",
+ "signer": "1b83b5268c482d3c"
+}

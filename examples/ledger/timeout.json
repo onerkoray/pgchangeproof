@@ -1,0 +1,50 @@
+{
+  "schema": "pgchangeproof.plan/1",
+  "fixture": "fixture.sql",
+  "migration": [
+    "increment.sql",
+    "delay.sql",
+    "backfill.sql"
+  ],
+  "contracts": [
+    {
+      "id": "conserved",
+      "file": "conserved.sql"
+    },
+    {
+      "id": "linked",
+      "file": "linked.sql"
+    },
+    {
+      "id": "memo_required",
+      "file": "pending.sql",
+      "after_file": "required.sql"
+    },
+    {
+      "id": "unchanged",
+      "file": "unchanged.sql"
+    }
+  ],
+  "probe": "probe.sql",
+  "table": "public.accounts",
+  "columns": [
+    "id",
+    "balance"
+  ],
+  "samples": 200,
+  "keys": 1000,
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 100000,
+    "min_samples": 100
+  },
+  "execution": {
+    "modes": [
+      "transaction",
+      "transaction",
+      "transaction"
+    ],
+    "statement_timeout_ms": 800,
+    "lock_timeout_ms": 400
+  }
+}

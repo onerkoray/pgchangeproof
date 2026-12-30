@@ -1,0 +1,356 @@
+{
+  "admission": false,
+  "daily_profile": false,
+  "minutes": 1,
+  "results": [
+    {
+      "cleanup": true,
+      "counts": [
+        582,
+        582,
+        582,
+        582
+      ],
+      "delta": {
+        "autovacuum": 1,
+        "block_hits": 23441,
+        "block_read_us": 36597,
+        "block_reads": 8340,
+        "checkpoint_buffers": 572,
+        "checkpoint_sync_us": 33000,
+        "checkpoint_write_us": 1777000,
+        "completed": 2,
+        "requested": 1,
+        "timed": 1,
+        "wal_bytes": 27634474,
+        "wal_fpi": 4395,
+        "wal_records": 18537,
+        "wal_sync_us": 4264691,
+        "wal_syncs": 2330
+      },
+      "drills": [
+        {
+          "catchup_us": 124193,
+          "damaged_copy_rejected": true,
+          "dump_sha256": "742b122658154908fff672ca6ba86da0846cd7f34ceb97a9992ff72f3e736b39",
+          "dump_us": 190955,
+          "fence_us": 37534,
+          "gap_bytes": 6246888,
+          "logical_restore_us": 123044,
+          "manifest_sha256": "251d0f5e75cb807aa2ebc9e62cceb3619fe04c7d6131b910dbc213cd365719e7",
+          "missing_archive_rejected": true,
+          "named_us": 1097614,
+          "pause_us": 2096353,
+          "physical_backup_us": 1692567,
+          "physical_ready_us": 1040150,
+          "postgres": "16.16",
+          "promotion_us": 131867,
+          "remaining_to_fence_bytes": 0,
+          "round": 1,
+          "rows": 50000,
+          "sha256": "7c0560d97918efe4d2bb184dc5404c3859e79f5f770124e324b6f6c8acde7b9f",
+          "through_write_us": 392405,
+          "timeline": [
+            1,
+            2
+          ],
+          "timestamp_us": 1224629
+        }
+      ],
+      "elapsed_us": 60099241,
+      "hours": [
+        {
+          "autovacuum": 1,
+          "checkpoints": 1,
+          "max_us": 80851,
+          "median_p95_us": 7824,
+          "minutes": 1,
+          "postmaster_peak_kib": 14148,
+          "runner_peak_kib": 5084,
+          "updates": 2328,
+          "wal_bytes": 23759800,
+          "worst_p95_us": 7824
+        }
+      ],
+      "min_per_minute": 2328,
+      "postgres": "16.16",
+      "restarts": [
+        {
+          "cycle": 1,
+          "markers": [
+            1
+          ],
+          "matched_rows": 100000,
+          "ready_us": 273537,
+          "redo": true,
+          "stop_us": 13327,
+          "uncommitted_visible": false
+        },
+        {
+          "cycle": 2,
+          "markers": [
+            1,
+            2
+          ],
+          "matched_rows": 100000,
+          "ready_us": 361711,
+          "redo": true,
+          "stop_us": 13744,
+          "uncommitted_visible": false
+        }
+      ],
+      "runner_first_kib": 5084,
+      "runner_last_kib": 5084,
+      "sha256": "48df3bd685b9f270d2fa8ca7187ee92a4ea1c56bb1d8e52ba46d981b7efa98e9",
+      "summary": {
+        "autovacuum": 1,
+        "checkpoints": 1,
+        "max_us": 80851,
+        "median_p95_us": 7824,
+        "minutes": 1,
+        "postmaster_peak_kib": 14148,
+        "runner_peak_kib": 5084,
+        "updates": 2328,
+        "wal_bytes": 23759800,
+        "worst_p95_us": 7824
+      },
+      "tps": 38.74,
+      "updates": 2328,
+      "verified_rows": 100000
+    },
+    {
+      "cleanup": true,
+      "counts": [
+        582,
+        582,
+        581,
+        583
+      ],
+      "delta": {
+        "autovacuum": 1,
+        "block_hits": 22756,
+        "block_read_us": 102234,
+        "block_reads": 9042,
+        "checkpoint_buffers": 537,
+        "checkpoint_sync_us": 27000,
+        "checkpoint_write_us": 1436000,
+        "completed": 2,
+        "requested": 1,
+        "timed": 1,
+        "wal_bytes": 27663943,
+        "wal_fpi": 4396,
+        "wal_records": 18779,
+        "wal_sync_us": 3937895,
+        "wal_syncs": 2322
+      },
+      "drills": [
+        {
+          "catchup_us": 112180,
+          "damaged_copy_rejected": true,
+          "dump_sha256": "be7826d92fecbfe790dd9e003b64747a0a7a1a4530796dbd7539a0ffa17c1c28",
+          "dump_us": 166521,
+          "fence_us": 19316,
+          "gap_bytes": 6263672,
+          "logical_restore_us": 98184,
+          "manifest_sha256": "9aff5d8c04099300463dedd8d505cb6720e733864939dfc108cff39f9a6bc06c",
+          "missing_archive_rejected": true,
+          "named_us": 1018190,
+          "pause_us": 2010653,
+          "physical_backup_us": 659908,
+          "physical_ready_us": 672119,
+          "postgres": "17.12",
+          "promotion_us": 135458,
+          "remaining_to_fence_bytes": 0,
+          "round": 1,
+          "rows": 50000,
+          "sha256": "ac379b3e2a10e9caee143165b3e5aa7d0fb843499e9f4f176a353fe946177798",
+          "through_write_us": 381305,
+          "timeline": [
+            1,
+            2
+          ],
+          "timestamp_us": 1027155
+        }
+      ],
+      "elapsed_us": 60068296,
+      "hours": [
+        {
+          "autovacuum": 1,
+          "checkpoints": 1,
+          "max_us": 66130,
+          "median_p95_us": 7251,
+          "minutes": 1,
+          "postmaster_peak_kib": 14560,
+          "runner_peak_kib": 5084,
+          "updates": 2328,
+          "wal_bytes": 23779558,
+          "worst_p95_us": 7251
+        }
+      ],
+      "min_per_minute": 2328,
+      "postgres": "17.12",
+      "restarts": [
+        {
+          "cycle": 1,
+          "markers": [
+            1
+          ],
+          "matched_rows": 100000,
+          "ready_us": 316790,
+          "redo": true,
+          "stop_us": 14937,
+          "uncommitted_visible": false
+        },
+        {
+          "cycle": 2,
+          "markers": [
+            1,
+            2
+          ],
+          "matched_rows": 100000,
+          "ready_us": 319731,
+          "redo": true,
+          "stop_us": 12722,
+          "uncommitted_visible": false
+        }
+      ],
+      "runner_first_kib": 5084,
+      "runner_last_kib": 5084,
+      "sha256": "c09359486de4a8905d9b4baf984215efe9930247ef5abebd4f12366620642c9e",
+      "summary": {
+        "autovacuum": 1,
+        "checkpoints": 1,
+        "max_us": 66130,
+        "median_p95_us": 7251,
+        "minutes": 1,
+        "postmaster_peak_kib": 14560,
+        "runner_peak_kib": 5084,
+        "updates": 2328,
+        "wal_bytes": 23779558,
+        "worst_p95_us": 7251
+      },
+      "tps": 38.76,
+      "updates": 2328,
+      "verified_rows": 100000
+    },
+    {
+      "cleanup": true,
+      "counts": [
+        583,
+        582,
+        581,
+        582
+      ],
+      "delta": {
+        "autovacuum": 1,
+        "block_hits": 22808,
+        "block_read_us": 224757,
+        "block_reads": 8843,
+        "checkpoint_buffers": 570,
+        "checkpoint_sync_us": 35000,
+        "checkpoint_write_us": 1353000,
+        "completed": 2,
+        "requested": 1,
+        "timed": 1,
+        "wal_bytes": 27516775,
+        "wal_fpi": 4383,
+        "wal_records": 18417,
+        "wal_sync_us": 3963081,
+        "wal_syncs": 2324
+      },
+      "drills": [
+        {
+          "catchup_us": 116969,
+          "damaged_copy_rejected": true,
+          "dump_sha256": "e0cf7105ed25f38d867a945d59d80f7aa64d11ffe4f6504f0511596278e48148",
+          "dump_us": 197860,
+          "fence_us": 19651,
+          "gap_bytes": 6266960,
+          "logical_restore_us": 169690,
+          "manifest_sha256": "be26f031cd4c440656ae96eabdda7071b664637f04b889b8491d3c80d0b1242f",
+          "missing_archive_rejected": true,
+          "named_us": 1570222,
+          "pause_us": 2162281,
+          "physical_backup_us": 746292,
+          "physical_ready_us": 771976,
+          "postgres": "18.7",
+          "promotion_us": 134895,
+          "remaining_to_fence_bytes": 0,
+          "round": 1,
+          "rows": 50000,
+          "sha256": "2123a222b98642b52eca10ef1381780c8502f94df08ab593e96a9e845f021452",
+          "through_write_us": 342191,
+          "timeline": [
+            1,
+            2
+          ],
+          "timestamp_us": 1599467
+        }
+      ],
+      "elapsed_us": 60109415,
+      "hours": [
+        {
+          "autovacuum": 1,
+          "checkpoints": 0,
+          "max_us": 70947,
+          "median_p95_us": 8108,
+          "minutes": 1,
+          "postmaster_peak_kib": 15464,
+          "runner_peak_kib": 5084,
+          "updates": 2328,
+          "wal_bytes": 23619224,
+          "worst_p95_us": 8108
+        }
+      ],
+      "min_per_minute": 2328,
+      "postgres": "18.7",
+      "restarts": [
+        {
+          "cycle": 1,
+          "markers": [
+            1
+          ],
+          "matched_rows": 100000,
+          "ready_us": 361946,
+          "redo": true,
+          "stop_us": 31352,
+          "uncommitted_visible": false
+        },
+        {
+          "cycle": 2,
+          "markers": [
+            1,
+            2
+          ],
+          "matched_rows": 100000,
+          "ready_us": 407200,
+          "redo": true,
+          "stop_us": 30467,
+          "uncommitted_visible": false
+        }
+      ],
+      "runner_first_kib": 5084,
+      "runner_last_kib": 5084,
+      "sha256": "e034c800a510b24aa6d51c9a183461820d5082e6ca38e891b37100f9ec67175b",
+      "summary": {
+        "autovacuum": 1,
+        "checkpoints": 0,
+        "max_us": 70947,
+        "median_p95_us": 8108,
+        "minutes": 1,
+        "postmaster_peak_kib": 15464,
+        "runner_peak_kib": 5084,
+        "updates": 2328,
+        "wal_bytes": 23619224,
+        "worst_p95_us": 8108
+      },
+      "tps": 38.73,
+      "updates": 2328,
+      "verified_rows": 100000
+    }
+  ],
+  "rounds": 1,
+  "schema": "pgchangeproof.resilience-review/1",
+  "set_sha256": "a6edc02111a43263a05b02239b434cd005338e68d6a7bf1a95c35691f350038d",
+  "signer": "c5ea52f0df75d417"
+}

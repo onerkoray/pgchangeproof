@@ -1,0 +1,68 @@
+{
+  "admission": false,
+  "common_minutes": 10,
+  "daily_profile": false,
+  "drill_signer": "9a4c1b1a3046149c",
+  "engine": "2.2.0",
+  "lab_pub_sha256": "42e96ddaf924a89b98f2a22cbc09b54348a0b7bc3292aad4674fc63a1258693b",
+  "reconciled": false,
+  "results": [
+    {
+      "clients": [
+        5671,
+        5641,
+        5650,
+        5666
+      ],
+      "drill_sha256": "7826bdd525977f6109867f7d5ddaae2454b981a65c6bac9ae58eff04687bf2f0",
+      "elapsed_us": 600000507,
+      "last_wal_counter_bytes": 131216992,
+      "major": 16,
+      "minutes": 10,
+      "postgres": "16.16",
+      "progress_sha256": "a38670ac8021356ac548c1cb3f9bedcb59cdfadb0b73965737fa5cfa7b6f35eb",
+      "reported_updates": 22628,
+      "slowest_minute": 2192,
+      "worst_minute_p95_us": 29843
+    },
+    {
+      "clients": [
+        5677,
+        5655,
+        5644,
+        5669
+      ],
+      "drill_sha256": "34a8c2283541504dd86f022a6ea31fd477ef39a62a13b9aafb653051664a5442",
+      "elapsed_us": 600000566,
+      "last_wal_counter_bytes": 127265394,
+      "major": 17,
+      "minutes": 10,
+      "postgres": "17.12",
+      "progress_sha256": "8c105874458a5cec5d174f517a9e1780572d703b3a5a7d36417cb179b1567e25",
+      "reported_updates": 22645,
+      "slowest_minute": 2222,
+      "worst_minute_p95_us": 24680
+    },
+    {
+      "clients": [
+        5650,
+        5672,
+        5668,
+        5646
+      ],
+      "drill_sha256": "6395c4d4f7fcd1e44ed62b11b18759d08b5828187bdaa8c4d15f709ceebd7479",
+      "elapsed_us": 600001285,
+      "last_wal_counter_bytes": 129607664,
+      "major": 18,
+      "minutes": 10,
+      "postgres": "18.7",
+      "progress_sha256": "c3a89ce9d7141f4bffd4b41d7d78f1b29e948a7b249a362e492d2d64df8a84c6",
+      "reported_updates": 22636,
+      "slowest_minute": 2194,
+      "worst_minute_p95_us": 30304
+    }
+  ],
+  "schema": "pgchangeproof.daily-checkpoint/1",
+  "sha256": "fae392ab0150997779856e0841e49e873c9087bd3bc5b403a897f7b281ead360",
+  "signer": "cbf3759818b59451"
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "pgchangeproof.report/0",
+  "verdict": "fail",
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 100000,
+    "min_samples": 100
+  },
+  "checks": [
+    {
+      "rule": "migration",
+      "status": "fail",
+      "detail": "SQLSTATE 23502"
+    },
+    {
+      "rule": "execution",
+      "status": "fail",
+      "detail": "1 of 4 committed, partial, Statement at step 3"
+    },
+    {
+      "rule": "contract_coverage",
+      "status": "inconclusive",
+      "detail": "5 required assertions"
+    },
+    {
+      "rule": "contract.conserved",
+      "status": "inconclusive",
+      "detail": "before true, after unknown, restored true"
+    },
+    {
+      "rule": "contract.linked",
+      "status": "inconclusive",
+      "detail": "before true, after unknown, restored true"
+    },
+    {
+      "rule": "contract.memo_required",
+      "status": "inconclusive",
+      "detail": "before true, after unknown, restored true"
+    },
+    {
+      "rule": "contract.no_marker",
+      "status": "inconclusive",
+      "detail": "before true, after unknown, restored true"
+    },
+    {
+      "rule": "contract.unchanged",
+      "status": "inconclusive",
+      "detail": "before true, after unknown, restored true"
+    },
+    {
+      "rule": "protected_rows",
+      "status": "inconclusive",
+      "detail": "Unavailable"
+    },
+    {
+      "rule": "fresh_restore",
+      "status": "pass",
+      "detail": "1000 to 1000 rows, 0 changed, 0 missing, 0 added, column coverage true"
+    },
+    {
+      "rule": "baseline",
+      "status": "pass",
+      "detail": "200 successful, 0 errors, p95 198 us"
+    },
+    {
+      "rule": "during",
+      "status": "pass",
+      "detail": "2 successful, 0 errors, p95 unavailable"
+    },
+    {
+      "rule": "post",
+      "status": "inconclusive",
+      "detail": "0 successful, 0 errors, p95 unavailable"
+    },
+    {
+      "rule": "reader_wait",
+      "status": "pass",
+      "detail": "2 polls, 0 blocked, max observed 0 us, max gap 10529 us, limit 100 ms"
+    }
+  ]
+}

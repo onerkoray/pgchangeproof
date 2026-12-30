@@ -1,0 +1,39 @@
+name: Static site bundle
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  site:
+    name: Build verified dashboard and homepage bundle
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Keep build paths out of packaged binaries
+        run: |
+          source scripts/portable-env.sh
+          printf 'CARGO_ENCODED_RUSTFLAGS=%s\n' "$CARGO_ENCODED_RUSTFLAGS" >> "$GITHUB_ENV"
+      - name: Build locked release binary
+        run: cargo build --release --locked
+      - name: Run offline pre-release quality gate
+        env:
+          PCP_BIN: ${{ github.workspace }}/target/release/pgchangeproof
+        run: python3 scripts/preflight.py --offline
+      - name: Build unified offline site
+        env:
+          PCP_BIN: ${{ github.workspace }}/target/release/pgchangeproof
+        run: |
+          python3 scripts/package_release.py --binary "$PCP_BIN" --out-dir dist/release
+          python3 scripts/build_v1_app.py
+          python3 scripts/check_site.py
+      - name: Upload static site artifact
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+        with:
+          name: pgchangeproof-site-${{ github.run_id }}-${{ github.run_attempt }}
+          path: dist/site/
+          if-no-files-found: error
+          retention-days: 30

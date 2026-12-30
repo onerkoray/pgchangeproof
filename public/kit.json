@@ -1,0 +1,10 @@
+{
+  "id": "pgchangeproof",
+  "title": "PgChangeProof · PostgreSQL migration rehearsals",
+  "description": "Rehearse PostgreSQL migrations on three major versions. Compare latency, inspect transactions and verify signed evidence offline.",
+  "tagline": "Test migrations. Merge with proof.",
+  "note": "Public preview 2 with synthetic data and lab signatures.",
+  "licence": "Apache-2.0 · SIL OFL (Inter, JetBrains Mono)",
+  "lang": "en",
+  "brand_href": "#home"
+}

@@ -1,0 +1,36 @@
+{
+  "admission": false,
+  "cleanup": true,
+  "commit": "remote_apply",
+  "duplicate_suppressed": true,
+  "engine": "2.3.0",
+  "members": [
+    2,
+    1,
+    0,
+    1
+  ],
+  "one_ack_us": 15515,
+  "postgres": "16.16",
+  "restart_verified": true,
+  "resume_us": 80383,
+  "rows": [
+    1000,
+    1001,
+    1002,
+    1003
+  ],
+  "schema": "pgchangeproof.quorum/1",
+  "stale_gap_bytes": 336,
+  "stale_rejected": true,
+  "stop_to_write_us": 274109,
+  "sync": "ANY 1",
+  "sync_wait_observed": true,
+  "timelines": [
+    1,
+    2
+  ],
+  "topology": "three-local-processes",
+  "unfenced_rejected": true,
+  "waiting_us": 2023483
+}

@@ -1,0 +1,94 @@
+  <section class="panel" id="panel-recovery" hidden>
+    <div class="head">
+      <div class="line"><h2>Failover under compound faults · 2.4.0</h2><button id="rec-fo-export">Export failover results</button></div>
+      <p>One primary · Two standbys · One client · Four Linux guests · Five trials per version</p>
+    </div>
+    <div class="pad">
+      <div class="line ha-choose"><label>PostgreSQL <select class="sel" id="rec-fo-server"></select></label><a href="#docs/failover">Read the protocol →</a></div>
+      <div id="rec-fo-summary" class="kpis rec-kpis" aria-live="polite"></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Injected fault</th><th>Expected effect</th><th>Median gap</th><th>Longest gap</th></tr></thead>
+        <tbody id="rec-fo-rows"></tbody>
+      </table></div>
+      <p class="ha-note">A gap is the longest time between two acknowledged writes from the same client. It includes deliberate observation periods and software emulation overhead. All guests share one physical host.</p>
+      <div class="ha-proof">Signed recordings · Guest image <code id="rec-fo-image"></code></div>
+    </div>
+    <div class="head">
+      <div class="line"><h2>Synchronous quorum · 2.3.0</h2><button id="rec-q-export">Export quorum results</button></div>
+      <p>One primary and two local standbys per trial. A commit waits until at least one standby replays it.</p>
+    </div>
+    <div class="pad">
+      <div class="dur-columns">
+        <div><h3>PostgreSQL 16</h3><div id="rec-q0"></div></div>
+        <div><h3>PostgreSQL 17</h3><div id="rec-q1"></div></div>
+        <div><h3>PostgreSQL 18</h3><div id="rec-q2"></div></div>
+      </div>
+      <p class="ha-note">Both standbys were stopped for a deliberate two-second hold. Promotion required a fenced primary and a caught-up standby. Each version ran once on a single host.</p>
+      <div class="ha-proof">Canary journal · <span id="rec-journal"></span> · <a href="#docs/readiness">Read the release criteria →</a><code id="rec-q-head"></code></div>
+    </div>
+    <div class="head">
+      <div class="line"><h2>Network partition · 2.3.0</h2><button id="rec-vm-export">Export VM results</button></div>
+      <p>Two Linux guests · One private link · Two concurrent writers · One trial per version</p>
+    </div>
+    <div class="pad">
+      <div class="line ha-choose"><label>PostgreSQL <select class="sel" id="rec-vm-server"></select></label><a href="#docs/partition">Read the experiment →</a></div>
+      <div class="dur-columns" aria-live="polite">
+        <div><h3>1 · Link down</h3><div id="rec-loss"></div></div>
+        <div><h3>2 · Writer offline</h3><div id="rec-vm-switch"></div></div>
+        <div><h3>3 · Ledger after restart</h3><div id="rec-vm-ledger"></div></div>
+      </div>
+      <p class="ha-note">The link recovered before the primary VM stopped. The first acknowledgement includes fencing, promotion, retries and polling. Both guests share a host and use memory-backed storage. These measurements apply only to this drill.</p>
+      <div class="ha-proof">Signed recording · SHA-256 <code id="rec-vm-sha"></code></div>
+    </div>
+    <div class="head">
+      <div class="line"><h2>Historical cutovers · 2.1.0</h2><button id="rec-ha-export">Export HA JSON</button></div>
+      <p>48 writer cutovers · 24 replication interruptions · 3 PostgreSQL versions</p>
+    </div>
+    <div class="pad">
+      <div class="line ha-choose"><label>PostgreSQL <select class="sel" id="rec-ha-server"></select></label><a href="#docs/ha">Review the protocol →</a></div>
+      <div class="dur-columns" aria-live="polite">
+        <div><h3>Control · 5,000 ms</h3><div id="rec-control"></div></div>
+        <div><h3>Fast · 250 ms</h3><div id="rec-fast"></div></div>
+        <div><h3>Matched cutovers</h3><div id="rec-comparison"></div></div>
+      </div>
+      <p class="ha-note">Time from stopping the old writer to the first confirmed write. Detection and standby rebuild are excluded. Each local trial checked stale and unfenced candidates, retried a write and verified the final ledger after restart.</p>
+      <div class="ha-proof">Signed recording · SHA-256 <code id="rec-ha-digest"></code></div>
+    </div>
+    <div class="head">
+      <div class="line"><h2 id="rec-heading">Replication and recovery</h2><button id="rec-download">Export review JSON</button></div>
+      <p id="rec-profile"></p>
+    </div>
+    <div class="pad">
+      <div class="stress-options">
+        <label>Measurement<select class="sel" id="rec-metric">
+          <option value="median_p95_us">Median minute p95</option>
+          <option value="worst_p95_us">Worst minute p95</option>
+          <option value="updates">Committed updates</option>
+          <option value="wal_bytes">WAL generated</option>
+          <option value="checkpoints">Checkpoints</option>
+          <option value="autovacuum">Autovacuum runs</option>
+          <option value="runner_peak_kib">Peak runner RSS</option>
+          <option value="postmaster_peak_kib">Peak postmaster RSS</option>
+        </select></label>
+        <label class="dur-time"><span id="rec-window">Hour</span> <output id="rec-clock" for="rec-hour"></output><input id="rec-hour" type="range" min="1" step="1"></label>
+        <a href="#docs/recovery">How to reproduce →</a>
+      </div>
+      <div id="rec-traces" aria-label="Select a PostgreSQL server"></div>
+      <p id="rec-note" class="stress-note"></p>
+      <div class="line dur-select"><h3 id="rec-server"></h3><span class="badge pass">All counters matched</span></div>
+      <div id="rec-summary" class="kpis"></div>
+      <div class="line rec-scope"><h3>Separate recovery drills</h3><label>Round <select class="sel" id="rec-round"></select></label></div>
+      <div class="dur-columns">
+        <div><h3>Standby and promotion</h3><div id="rec-lag"></div></div>
+        <div><h3>Backup and restore</h3><div id="rec-backup"></div></div>
+        <div><h3>Point-in-time recovery</h3><div id="rec-restore"></div></div>
+      </div>
+      <div class="line rec-scope"><h3>Independent diagnostics</h3><a href="#docs/recovery">Read the method →</a></div>
+      <div class="dur-columns">
+        <div><h3>After host interruption</h3><div id="rec-incident"></div></div>
+        <div><h3>Ledger and page checks</h3><div id="rec-ledger"></div></div>
+        <div><h3>Standby promotion</h3><div id="rec-trials"></div></div>
+      </div>
+      <details class="stress-proof"><summary>Evidence and timing boundaries</summary><div id="rec-proof"></div></details>
+    </div>
+  </section>

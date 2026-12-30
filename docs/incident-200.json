@@ -1,0 +1,102 @@
+{
+  "admission": false,
+  "daily_profile": false,
+  "minutes": 83,
+  "results": [
+    {
+      "admission": false,
+      "bad_checksums": 0,
+      "blocks_checked": 6877,
+      "clean_stop": true,
+      "clients": [
+        48902,
+        48903,
+        48903,
+        48901
+      ],
+      "daily_profile": false,
+      "drill_sha256": "f9f76d294a4322da852143c9697fae2f9c417ddab6c41a9bb13b0e1c527ad21d",
+      "marker_rows": 0,
+      "matched_rows": 100000,
+      "postgres": "16.16",
+      "progress_sha256": "91e99ce07ae15de2dca085a37f7bfb8ff57f98e6c121160e2820bba645a9acb8",
+      "recovered_clients": [
+        49216,
+        49216,
+        49216,
+        49213
+      ],
+      "recovered_updates": 196861,
+      "redo": true,
+      "reported_updates": 195609,
+      "rows_sha256": "9e65505e370a0e89ceaa0bdfe869dde226bb789f171a32cae2e4685f067fd842",
+      "schema": "pgchangeproof.offline-recovery/1",
+      "sha256": "adba96d817fda13216bc2c0f52e6f87fe8ddf58036590fa366e5b69b19e57637",
+      "tail_updates": 1252
+    },
+    {
+      "admission": false,
+      "bad_checksums": 0,
+      "blocks_checked": 6875,
+      "clean_stop": true,
+      "clients": [
+        48913,
+        48903,
+        48894,
+        48910
+      ],
+      "daily_profile": false,
+      "drill_sha256": "61857e4bb7580eed03c57f457b527f9be32cb7a1cdf7c670bbbad4dc670a94a3",
+      "marker_rows": 0,
+      "matched_rows": 100000,
+      "postgres": "17.12",
+      "progress_sha256": "13a1fe36ce79e2c696caa1c4246b769cda80990c487950739e711f47d966717c",
+      "recovered_clients": [
+        49227,
+        49217,
+        49209,
+        49225
+      ],
+      "recovered_updates": 196878,
+      "redo": true,
+      "reported_updates": 195620,
+      "rows_sha256": "0b0331f07e8096dadc617b2fab13be3fecf404cd9128d176fbe9d4705c4d260f",
+      "schema": "pgchangeproof.offline-recovery/1",
+      "sha256": "dbacf7b82be3894a23871466a1c9113ea512d57a316eb0e1081aaad91243b84f",
+      "tail_updates": 1258
+    },
+    {
+      "admission": false,
+      "bad_checksums": 0,
+      "blocks_checked": 6934,
+      "clean_stop": true,
+      "clients": [
+        48898,
+        48901,
+        48899,
+        48898
+      ],
+      "daily_profile": false,
+      "drill_sha256": "c9fde4245618fc8036259b782fe99dea81512f9ad39a642c51183327ef1164f0",
+      "marker_rows": 0,
+      "matched_rows": 100000,
+      "postgres": "18.7",
+      "progress_sha256": "830cf0ee193add93bb8dc333cf9c7f8da96d1bdec453bc67628da44c768798c8",
+      "recovered_clients": [
+        49211,
+        49212,
+        49211,
+        49210
+      ],
+      "recovered_updates": 196844,
+      "redo": true,
+      "reported_updates": 195596,
+      "rows_sha256": "b230d37dbdd41af4d552c5689cb73169adea25450f0f016e505fcc4948ba47a0",
+      "schema": "pgchangeproof.offline-recovery/1",
+      "sha256": "838efcae92fe291556bd610da19454fd442af9a26fe4588ced21baf7412ea96e",
+      "tail_updates": 1248
+    }
+  ],
+  "schema": "pgchangeproof.interruption-review/1",
+  "signer": "480f97ba18441b2d"
+}

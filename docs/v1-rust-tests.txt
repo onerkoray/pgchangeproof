@@ -1,0 +1,157 @@
+
+running 34 tests
+test analysis::tests::catalog_digest_distinguishes_definition_changes ... ok
+test analysis::tests::index_loss_requires_same_relation ... ok
+test analysis::profile_tests::per_loop_estimation_and_redaction ... ok
+test analysis::tests::zero_and_large_costs ... ok
+test calibrate::tests::isolated_spike_is_not_a_sustained_regression ... ok
+test analysis::tests::plan_keeps_topology_and_discards_literals ... ok
+test calibrate::tests::median_even_and_negative ... ok
+test calibrate::tests::nearest_rank_tail ... ok
+test calibrate::tests::threshold_is_inclusive ... ok
+test calibrate::tests::unstable_baseline_is_reported ... ok
+test cluster::tests::skipped_not_pass ... ok
+test cluster::tests::wrong_version_rejected ... ok
+test contention::tests::reserved_transaction_rows_are_never_used ... ok
+test docker::tests::immutable_launch ... ok
+test docker::tests::reject_unpinned_or_malformed_images ... ok
+test docker::tests::strict_ids ... ok
+test docker::tests::resource_budget ... ok
+test contention::tests::hot_keys_share_a_bounded_set ... ok
+test analysis::tests::invalid_or_overdeep_shapes_are_unavailable ... ok
+test endurance::tests::rank_rounds_up ... ok
+test endurance::tests::suspended_time_is_rejected ... ok
+test gate::tests::every_nonpass_has_veto_power ... ok
+test ha::tests::invalid_positions ... ok
+test ha::tests::segment_boundary ... ok
+test lint::tests::flags_non_atomic_prefix_and_insufficient_samples ... ok
+test inspect::tests::projects_latency_and_verdict_without_raw_windows ... ok
+test lint::tests::ignores_comments_and_string_literals ... ok
+test lint::tests::malformed_input_terminates ... ok
+test lint::tests::recorded_receipts_keep_their_original_rules ... ok
+test lint::tests::token_boundaries_do_not_hide_statements ... ok
+test load::tests::stable_seeded_partition ... ok
+test stress::tests::workload_is_bounded_and_repeatable ... ok
+test lint::tests::flags_concurrent_in_transaction_but_allows_autocommit ... ok
+test endurance::tests::partitioned_keys_cover_full_table ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+
+running 2 tests
+test missing_docker_never_falls_back_to_native ... ok
+test sweeping_is_scoped_and_retryable ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+
+running 4 tests
+test no_overwrite ... ok
+test wrong_pin_rejected ... ok
+test policy_replay ... ok
+test two_engine_bundles ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+
+running 4 tests
+test duplicate_contract_id_is_rejected ... ok
+test version_cannot_silently_drop_boundaries ... ok
+test strict_mode_count_and_enum ... ok
+test rejects_client_directives_and_explicit_transaction_control ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 4 tests
+test tests::every_truncation_rejected ... ok
+test tests::malformed_frames ... ok
+test tests::no_overwrite_including_empty_directory ... ok
+test tests::competing_publishers ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 8 tests
+test regression_tests::missing_lock_samples_do_not_hide_breach ... ok
+test regression_tests::wide_products_do_not_overflow ... ok
+test regression_tests::exact_basis_point_boundary ... ok
+test regression_tests::no_denominator_or_budget_never_passes ... ok
+test tests::gaps ... ok
+test tests::nearest_rank ... ok
+test tests::precedence ... ok
+test tests::coverage ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 6 tests
+test tests::rejects_invalid_labels_and_names ... ok
+test tests::rejects_noncanonical_and_overwrite ... ok
+test tests::artifact_sign_and_cross_domain_rejection ... ok
+test tests::rejects_secret_key_public_mismatch ... ok
+test tests::evidence_sign_and_strict_verify ... ok
+test tests::keyring_rotation_revocation_and_canonical_checks ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+
+running 1 test
+test engine_tests::engine_order_is_closed_and_unique ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 7 tests
+test autocommit_error_does_not_imply_rollback ... ok
+test mandatory_failure_snapshot_and_sqlstate ... ok
+test preserves_committed_prefix ... ok
+test commit_rejection_never_fabricates_a_statement_error ... ok
+test policy_rejects_impossible_timeouts ... ok
+test rejects_out_of_bounds_and_skipped_timing ... ok
+test only_one_legal_statement_history ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 2 tests
+test exact_and_typed ... ok
+test invalid_schedule_rejected ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running unittests src/main.rs (target/debug/deps/pgchangeproof-f912b4198c398662)
+     Running tests/cleanup.rs (target/debug/deps/cleanup-3d9f3e161fffc35d)
+     Running tests/offline.rs (target/debug/deps/offline-c95f2bbe037d2397)
+     Running tests/plan_v1.rs (target/debug/deps/plan_v1-29714587303e3c6e)
+     Running unittests src/lib.rs (target/debug/deps/pcp_evidence-d338b0a296e18c1e)
+     Running unittests src/lib.rs (target/debug/deps/pcp_policy-8ca569ae3f9f54f1)
+     Running unittests src/lib.rs (target/debug/deps/pcp_sign-9348ef63cad60da6)
+     Running unittests src/lib.rs (target/debug/deps/pcp_spec-8e88b70ed9e41371)
+     Running tests/journal.rs (target/debug/deps/journal-cbc85baf96bfb27c)
+     Running tests/workload.rs (target/debug/deps/workload-6c86058fabc1d984)
+   Doc-tests pcp_evidence
+   Doc-tests pcp_policy
+   Doc-tests pcp_sign
+   Doc-tests pcp_spec

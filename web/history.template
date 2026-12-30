@@ -1,0 +1,38 @@
+  <section id="panel-history" class="panel" hidden>
+    <div class="head">
+      <div class="line"><h2>Project history</h2><span class="tag" id="history-source">Signed lab evidence</span></div>
+      <p id="history-caption">Two example projects group real Docker recordings by workload. The order follows the release and scenario, not a production timeline.</p>
+    </div>
+    <div class="pad">
+      <div class="line history-tools">
+        <div class="filters">
+          <label>Project<select id="hist-project" class="sel" aria-label="Project"></select></label>
+          <label>Gate<select id="hist-gate" class="sel"><option value="">All outcomes</option><option value="pass">Passed</option><option value="fail">Failed</option><option value="inconclusive">Inconclusive</option></select></label>
+          <label>Source<select id="hist-event" class="sel"><option value="">All sources</option><option value="lab">Lab</option><option value="pull_request">Pull request</option><option value="merge_group">Merge queue</option><option value="workflow_dispatch">Manual</option></select></label>
+        </div>
+        <button id="hist-reset">Clear filters</button>
+      </div>
+      <div id="hist-stats" class="kpis" aria-live="polite"></div>
+      <div class="line"><h3>Peak risk by project</h3><small>0–100 · oldest to newest · last 16 matching runs</small></div>
+      <div id="hist-series"></div>
+      <div class="line"><h3>Migration history</h3><small>Newest first · select a row to compare</small></div>
+      <div class="hist-layout">
+        <div>
+          <div id="hist-rows"></div>
+          <div class="line" id="hist-pager"><button id="hist-prev">Previous</button><small id="hist-number"></small><button id="hist-next">Next</button></div>
+        </div>
+        <div id="hist-detail" aria-live="polite"></div>
+      </div>
+      <details id="hist-import">
+        <summary>Open a signed history snapshot</summary>
+        <p>Use a public key from an independent source. A signature authenticates the collector. It does not authorize a merge. <a href="#docs/history">Collection guide →</a></p>
+        <div class="hist-files">
+          <label>history.json<input type="file" id="hist-json" accept=".json"></label>
+          <label>history.json.sig<input type="file" id="hist-sig" accept=".sig"></label>
+          <label>Collector public key<input type="file" id="hist-key" accept=".pub,.json"></label>
+        </div>
+        <div class="actions"><button class="action primary" id="hist-verify">Verify and open</button><button id="hist-lab" class="action">Restore lab data</button></div>
+        <p role="status" id="hist-message"></p>
+      </details>
+    </div>
+  </section>

@@ -1,0 +1,28 @@
+{
+  "minutes": 1,
+  "rounds": 1,
+  "schema": "pgchangeproof.resilience-set/1",
+  "servers": [
+    {
+      "drills": [
+        "7c0560d97918efe4d2bb184dc5404c3859e79f5f770124e324b6f6c8acde7b9f"
+      ],
+      "postgres": "16.16",
+      "soak": "48df3bd685b9f270d2fa8ca7187ee92a4ea1c56bb1d8e52ba46d981b7efa98e9"
+    },
+    {
+      "drills": [
+        "ac379b3e2a10e9caee143165b3e5aa7d0fb843499e9f4f176a353fe946177798"
+      ],
+      "postgres": "17.12",
+      "soak": "c09359486de4a8905d9b4baf984215efe9930247ef5abebd4f12366620642c9e"
+    },
+    {
+      "drills": [
+        "2123a222b98642b52eca10ef1381780c8502f94df08ab593e96a9e845f021452"
+      ],
+      "postgres": "18.7",
+      "soak": "e034c800a510b24aa6d51c9a183461820d5082e6ca38e891b37100f9ec67175b"
+    }
+  ]
+}

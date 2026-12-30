@@ -1,0 +1,57 @@
+{
+  "admission": false,
+  "common_minutes": 83,
+  "daily_profile": false,
+  "reconciled": false,
+  "results": [
+    {
+      "clients": [
+        48902,
+        48903,
+        48903,
+        48901
+      ],
+      "elapsed_us": 4980000221,
+      "last_wal_counter_bytes": 676282430,
+      "major": 16,
+      "minutes": 83,
+      "progress_sha256": "91e99ce07ae15de2dca085a37f7bfb8ff57f98e6c121160e2820bba645a9acb8",
+      "reported_updates": 195609,
+      "slowest_minute": 2301,
+      "worst_minute_p95_us": 6079
+    },
+    {
+      "clients": [
+        48913,
+        48903,
+        48894,
+        48910
+      ],
+      "elapsed_us": 4980000330,
+      "last_wal_counter_bytes": 673207039,
+      "major": 17,
+      "minutes": 83,
+      "progress_sha256": "13a1fe36ce79e2c696caa1c4246b769cda80990c487950739e711f47d966717c",
+      "reported_updates": 195620,
+      "slowest_minute": 2302,
+      "worst_minute_p95_us": 7012
+    },
+    {
+      "clients": [
+        48898,
+        48901,
+        48899,
+        48898
+      ],
+      "elapsed_us": 4980000188,
+      "last_wal_counter_bytes": 667018998,
+      "major": 18,
+      "minutes": 83,
+      "progress_sha256": "830cf0ee193add93bb8dc333cf9c7f8da96d1bdec453bc67628da44c768798c8",
+      "reported_updates": 195596,
+      "slowest_minute": 2304,
+      "worst_minute_p95_us": 6926
+    }
+  ],
+  "schema": "pgchangeproof.soak-progress/1"
+}

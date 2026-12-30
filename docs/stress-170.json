@@ -1,0 +1,1561 @@
+{
+  "admission": false,
+  "limits": {
+    "floor_us": 1000,
+    "lock_ms": 100,
+    "relative_bps": 2000,
+    "throughput_bps": 2000
+  },
+  "results": [
+    {
+      "postgres": "16.16",
+      "queries": 64,
+      "repeats": 5,
+      "rows": 1000000,
+      "sha256": "84b3e502f82f90150742d07f4e6c3a6e9a6d1b02e7285284f34711b179ac87d3",
+      "tiers": [
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 8,
+          "clients": 8,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": 41,
+                "noise": 1722,
+                "pairs": [
+                  -716,
+                  90,
+                  41,
+                  615,
+                  -1036
+                ],
+                "state": "unstable",
+                "threshold": 1722
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -1230,
+                "noise": 1725,
+                "pairs": [
+                  -1230,
+                  -5533,
+                  -5610,
+                  -1098,
+                  -655
+                ],
+                "state": "within_tolerance",
+                "threshold": 2000
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 14583,
+                "noise": 5553,
+                "pairs": [
+                  13037,
+                  16701,
+                  14583,
+                  12732,
+                  16579
+                ],
+                "state": "regression",
+                "threshold": 5553
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9265,
+                "noise": 204,
+                "pairs": [
+                  9505,
+                  9514,
+                  9243,
+                  9197,
+                  9265
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": 161,
+                "noise": 1608,
+                "pairs": [
+                  161,
+                  842,
+                  -375,
+                  219,
+                  -574
+                ],
+                "state": "unstable",
+                "threshold": 1608
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 443,
+                "noise": 7194,
+                "pairs": [
+                  2508,
+                  2841,
+                  -6323,
+                  443,
+                  -4078
+                ],
+                "state": "unstable",
+                "threshold": 7194
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 126320,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 2560,
+          "windows": {
+            "baseline": {
+              "p50_us": 172,
+              "p95_us": 1187,
+              "p99_us": 2932,
+              "qps": 10814
+            },
+            "control": {
+              "p50_us": 151,
+              "p95_us": 1208,
+              "p99_us": 2569,
+              "qps": 16614
+            },
+            "index_loss": {
+              "p50_us": 3590,
+              "p95_us": 15750,
+              "p99_us": 24746,
+              "qps": 806
+            },
+            "restored": {
+              "p50_us": 202,
+              "p95_us": 1692,
+              "p99_us": 2989,
+              "qps": 12376
+            }
+          }
+        },
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 32,
+          "clients": 32,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -889,
+                "noise": 1437,
+                "pairs": [
+                  -1770,
+                  -894,
+                  -312,
+                  -889,
+                  -410
+                ],
+                "state": "unstable",
+                "threshold": 1437
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -1184,
+                "noise": 2505,
+                "pairs": [
+                  -1184,
+                  -830,
+                  336,
+                  -2386,
+                  -2019
+                ],
+                "state": "unstable",
+                "threshold": 2505
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 37049,
+                "noise": 6492,
+                "pairs": [
+                  37049,
+                  39213,
+                  39136,
+                  33852,
+                  33561
+                ],
+                "state": "regression",
+                "threshold": 6492
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9217,
+                "noise": 147,
+                "pairs": [
+                  9286,
+                  9062,
+                  9266,
+                  9186,
+                  9217
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -1161,
+                "noise": 327,
+                "pairs": [
+                  -1184,
+                  -1161,
+                  798,
+                  -1270,
+                  538
+                ],
+                "state": "within_tolerance",
+                "threshold": 1000
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 1,
+                "median": 890,
+                "noise": 2169,
+                "pairs": [
+                  890,
+                  437,
+                  2362,
+                  -2812,
+                  1613
+                ],
+                "state": "unstable",
+                "threshold": 2169
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 133351,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 10240,
+          "windows": {
+            "baseline": {
+              "p50_us": 384,
+              "p95_us": 4380,
+              "p99_us": 7341,
+              "qps": 18882
+            },
+            "control": {
+              "p50_us": 360,
+              "p95_us": 3403,
+              "p99_us": 6022,
+              "qps": 19505
+            },
+            "index_loss": {
+              "p50_us": 11185,
+              "p95_us": 41429,
+              "p99_us": 80491,
+              "qps": 1478
+            },
+            "restored": {
+              "p50_us": 460,
+              "p95_us": 3298,
+              "p99_us": 6073,
+              "qps": 15837
+            }
+          }
+        },
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 64,
+          "clients": 64,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -293,
+                "noise": 1902,
+                "pairs": [
+                  -1866,
+                  341,
+                  -293,
+                  387,
+                  -412
+                ],
+                "state": "unstable",
+                "threshold": 1902
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -626,
+                "noise": 4440,
+                "pairs": [
+                  -2106,
+                  1094,
+                  -1836,
+                  935,
+                  -626
+                ],
+                "state": "unstable",
+                "threshold": 4440
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 85842,
+                "noise": 16044,
+                "pairs": [
+                  80494,
+                  85842,
+                  73301,
+                  86940,
+                  93149
+                ],
+                "state": "regression",
+                "threshold": 16044
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9341,
+                "noise": 165,
+                "pairs": [
+                  9308,
+                  9449,
+                  9286,
+                  9403,
+                  9341
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": 46,
+                "noise": 1230,
+                "pairs": [
+                  -364,
+                  740,
+                  -241,
+                  46,
+                  1031
+                ],
+                "state": "unstable",
+                "threshold": 1230
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 674,
+                "noise": 2796,
+                "pairs": [
+                  510,
+                  1863,
+                  -667,
+                  1606,
+                  674
+                ],
+                "state": "unstable",
+                "threshold": 2796
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 159096,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 20480,
+          "windows": {
+            "baseline": {
+              "p50_us": 823,
+              "p95_us": 5696,
+              "p99_us": 11473,
+              "qps": 22550
+            },
+            "control": {
+              "p50_us": 755,
+              "p95_us": 5284,
+              "p99_us": 9861,
+              "qps": 24617
+            },
+            "index_loss": {
+              "p50_us": 22597,
+              "p95_us": 90541,
+              "p99_us": 167246,
+              "qps": 1523
+            },
+            "restored": {
+              "p50_us": 775,
+              "p95_us": 5742,
+              "p99_us": 10944,
+              "qps": 21401
+            }
+          }
+        }
+      ]
+    },
+    {
+      "postgres": "17.12",
+      "queries": 64,
+      "repeats": 5,
+      "rows": 1000000,
+      "sha256": "d4eda06cf9c0ae47ba0cc7f0eed87abdf10ee2201a90a3b19687368797e92dee",
+      "tiers": [
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 8,
+          "clients": 8,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": 18,
+                "noise": 804,
+                "pairs": [
+                  18,
+                  -268,
+                  -779,
+                  286,
+                  54
+                ],
+                "state": "within_tolerance",
+                "threshold": 1000
+              },
+              "state": "within_tolerance",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -451,
+                "noise": 1800,
+                "pairs": [
+                  -3709,
+                  149,
+                  -2424,
+                  -451,
+                  -35
+                ],
+                "state": "within_tolerance",
+                "threshold": 2000
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 11560,
+                "noise": 3972,
+                "pairs": [
+                  16265,
+                  11560,
+                  17863,
+                  10236,
+                  11414
+                ],
+                "state": "regression",
+                "threshold": 3972
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9371,
+                "noise": 75,
+                "pairs": [
+                  9383,
+                  9371,
+                  9396,
+                  8833,
+                  9283
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": 270,
+                "noise": 1260,
+                "pairs": [
+                  1150,
+                  -150,
+                  322,
+                  -1601,
+                  270
+                ],
+                "state": "unstable",
+                "threshold": 1260
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 640,
+                "noise": 2133,
+                "pairs": [
+                  1325,
+                  1627,
+                  640,
+                  -13972,
+                  -71
+                ],
+                "state": "unstable",
+                "threshold": 2133
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 127667,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 2560,
+          "windows": {
+            "baseline": {
+              "p50_us": 199,
+              "p95_us": 1163,
+              "p99_us": 2880,
+              "qps": 12363
+            },
+            "control": {
+              "p50_us": 126,
+              "p95_us": 983,
+              "p99_us": 2688,
+              "qps": 13571
+            },
+            "index_loss": {
+              "p50_us": 3372,
+              "p95_us": 12709,
+              "p99_us": 18731,
+              "qps": 866
+            },
+            "restored": {
+              "p50_us": 177,
+              "p95_us": 1433,
+              "p99_us": 2843,
+              "qps": 11534
+            }
+          }
+        },
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 32,
+          "clients": 32,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 1,
+                "median": -199,
+                "noise": 2280,
+                "pairs": [
+                  -995,
+                  -97,
+                  -959,
+                  -199,
+                  2567
+                ],
+                "state": "unstable",
+                "threshold": 2280
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 1,
+                "median": -1705,
+                "noise": 3369,
+                "pairs": [
+                  -1705,
+                  -2173,
+                  -3364,
+                  -582,
+                  3933
+                ],
+                "state": "unstable",
+                "threshold": 3369
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 38862,
+                "noise": 5301,
+                "pairs": [
+                  42841,
+                  38130,
+                  41120,
+                  38862,
+                  37095
+                ],
+                "state": "regression",
+                "threshold": 5301
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9251,
+                "noise": 144,
+                "pairs": [
+                  9319,
+                  8939,
+                  9251,
+                  9211,
+                  9299
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -273,
+                "noise": 2193,
+                "pairs": [
+                  -932,
+                  -1136,
+                  436,
+                  -273,
+                  456
+                ],
+                "state": "unstable",
+                "threshold": 2193
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -31,
+                "noise": 2319,
+                "pairs": [
+                  -11,
+                  -2824,
+                  -31,
+                  -804,
+                  1630
+                ],
+                "state": "unstable",
+                "threshold": 2319
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 132136,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 10240,
+          "windows": {
+            "baseline": {
+              "p50_us": 476,
+              "p95_us": 3600,
+              "p99_us": 6366,
+              "qps": 20014
+            },
+            "control": {
+              "p50_us": 393,
+              "p95_us": 3401,
+              "p99_us": 5678,
+              "qps": 21243
+            },
+            "index_loss": {
+              "p50_us": 10571,
+              "p95_us": 42478,
+              "p99_us": 80345,
+              "qps": 1534
+            },
+            "restored": {
+              "p50_us": 497,
+              "p95_us": 3327,
+              "p99_us": 5789,
+              "qps": 19767
+            }
+          }
+        },
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 64,
+          "clients": 64,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -1249,
+                "noise": 3759,
+                "pairs": [
+                  465,
+                  4,
+                  -1249,
+                  -1270,
+                  -2513
+                ],
+                "state": "unstable",
+                "threshold": 3759
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 1133,
+                "noise": 3096,
+                "pairs": [
+                  2165,
+                  1329,
+                  -398,
+                  1133,
+                  -2975
+                ],
+                "state": "unstable",
+                "threshold": 3096
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 77785,
+                "noise": 37917,
+                "pairs": [
+                  73561,
+                  96155,
+                  77785,
+                  103832,
+                  65146
+                ],
+                "state": "regression",
+                "threshold": 37917
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9273,
+                "noise": 546,
+                "pairs": [
+                  9273,
+                  9307,
+                  9057,
+                  9455,
+                  8992
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -698,
+                "noise": 2376,
+                "pairs": [
+                  -698,
+                  1061,
+                  -4722,
+                  -1158,
+                  -571
+                ],
+                "state": "unstable",
+                "threshold": 2376
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -626,
+                "noise": 8484,
+                "pairs": [
+                  -626,
+                  3233,
+                  -5633,
+                  1113,
+                  -3454
+                ],
+                "state": "unstable",
+                "threshold": 8484
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 152511,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 20480,
+          "windows": {
+            "baseline": {
+              "p50_us": 851,
+              "p95_us": 6907,
+              "p99_us": 14066,
+              "qps": 20892
+            },
+            "control": {
+              "p50_us": 688,
+              "p95_us": 6580,
+              "p99_us": 15337,
+              "qps": 18116
+            },
+            "index_loss": {
+              "p50_us": 20914,
+              "p95_us": 87094,
+              "p99_us": 176813,
+              "qps": 1589
+            },
+            "restored": {
+              "p50_us": 910,
+              "p95_us": 5590,
+              "p99_us": 13206,
+              "qps": 22177
+            }
+          }
+        }
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "queries": 64,
+      "repeats": 5,
+      "rows": 1000000,
+      "sha256": "69fbb530c7ff1bc7753e597cb294d931a8202b4fcae76b9c76eea6f601c72fcb",
+      "tiers": [
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 8,
+          "clients": 8,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -223,
+                "noise": 816,
+                "pairs": [
+                  -1254,
+                  49,
+                  -628,
+                  -223,
+                  -53
+                ],
+                "state": "within_tolerance",
+                "threshold": 1000
+              },
+              "state": "within_tolerance",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 337,
+                "noise": 507,
+                "pairs": [
+                  -5627,
+                  424,
+                  337,
+                  168,
+                  1903
+                ],
+                "state": "within_tolerance",
+                "threshold": 2000
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 12401,
+                "noise": 1626,
+                "pairs": [
+                  13643,
+                  12672,
+                  10577,
+                  12401,
+                  11859
+                ],
+                "state": "regression",
+                "threshold": 1626
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9412,
+                "noise": 12,
+                "pairs": [
+                  9412,
+                  9415,
+                  9389,
+                  9303,
+                  9416
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": 53,
+                "noise": 1104,
+                "pairs": [
+                  313,
+                  421,
+                  -361,
+                  -578,
+                  53
+                ],
+                "state": "unstable",
+                "threshold": 1104
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 1618,
+                "noise": 7668,
+                "pairs": [
+                  4454,
+                  1618,
+                  -938,
+                  -2264,
+                  3294
+                ],
+                "state": "unstable",
+                "threshold": 7668
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 128174,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 2560,
+          "windows": {
+            "baseline": {
+              "p50_us": 181,
+              "p95_us": 1308,
+              "p99_us": 2940,
+              "qps": 15356
+            },
+            "control": {
+              "p50_us": 145,
+              "p95_us": 1085,
+              "p99_us": 2348,
+              "qps": 13543
+            },
+            "index_loss": {
+              "p50_us": 3424,
+              "p95_us": 13709,
+              "p99_us": 19673,
+              "qps": 938
+            },
+            "restored": {
+              "p50_us": 146,
+              "p95_us": 1233,
+              "p99_us": 3465,
+              "qps": 11854
+            }
+          }
+        },
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 32,
+          "clients": 32,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -461,
+                "noise": 1347,
+                "pairs": [
+                  -829,
+                  -461,
+                  -12,
+                  -917,
+                  842
+                ],
+                "state": "unstable",
+                "threshold": 1347
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -534,
+                "noise": 5028,
+                "pairs": [
+                  -3442,
+                  -534,
+                  1025,
+                  -2369,
+                  1142
+                ],
+                "state": "unstable",
+                "threshold": 5028
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 36592,
+                "noise": 5133,
+                "pairs": [
+                  36592,
+                  34199,
+                  34881,
+                  39756,
+                  37916
+                ],
+                "state": "regression",
+                "threshold": 5133
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9286,
+                "noise": 228,
+                "pairs": [
+                  9362,
+                  9327,
+                  9286,
+                  9088,
+                  9090
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -228,
+                "noise": 618,
+                "pairs": [
+                  -186,
+                  -228,
+                  -54,
+                  -970,
+                  -759
+                ],
+                "state": "within_tolerance",
+                "threshold": 1000
+              },
+              "state": "within_tolerance",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": -1752,
+                "noise": 498,
+                "pairs": [
+                  504,
+                  -1586,
+                  -1870,
+                  -2451,
+                  -1752
+                ],
+                "state": "within_tolerance",
+                "threshold": 2000
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 129431,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 10240,
+          "windows": {
+            "baseline": {
+              "p50_us": 474,
+              "p95_us": 3432,
+              "p99_us": 6419,
+              "qps": 20669
+            },
+            "control": {
+              "p50_us": 373,
+              "p95_us": 3196,
+              "p99_us": 4906,
+              "qps": 20042
+            },
+            "index_loss": {
+              "p50_us": 10241,
+              "p95_us": 39597,
+              "p99_us": 79039,
+              "qps": 1501
+            },
+            "restored": {
+              "p50_us": 436,
+              "p95_us": 3143,
+              "p99_us": 5598,
+              "qps": 22476
+            }
+          }
+        },
+        {
+          "advice": [
+            {
+              "action": "Retain the composite index until a replacement serves both lookup keys. Recheck buffer usage.",
+              "code": "LOOKUP_PATH_LOST",
+              "priority": "high",
+              "reason": "The composite lookup disappeared in every changed plan."
+            },
+            {
+              "action": "Compare plans at the same client count. Rehearse the change again after restoring the access path.",
+              "code": "P95_REGRESSION",
+              "priority": "high",
+              "reason": "Paired p95 exceeded the noise-adjusted threshold repeatedly."
+            },
+            {
+              "action": "Check CPU and buffer pressure under peak concurrency before scheduling this migration.",
+              "code": "CAPACITY_DROP",
+              "priority": "high",
+              "reason": "Repeated throughput loss exceeded the configured budget."
+            },
+            {
+              "action": "Set a bounded lock timeout and move long work outside the exclusive section.",
+              "code": "LOCK_DRILL",
+              "priority": "medium",
+              "reason": "A deliberately held exclusive lock exceeded the wait budget."
+            },
+            {
+              "action": "Repeat on a quiet host. Do not treat a noisy comparison as a clean pass.",
+              "code": "REPEAT_NOISY_RUN",
+              "priority": "review",
+              "reason": "Control drift or noisy pairs limit attribution."
+            }
+          ],
+          "blocked": 64,
+          "clients": 64,
+          "comparisons": {
+            "control": {
+              "latency_us": {
+                "exceeded": 0,
+                "median": -217,
+                "noise": 1329,
+                "pairs": [
+                  -932,
+                  -217,
+                  -419,
+                  93,
+                  108
+                ],
+                "state": "unstable",
+                "threshold": 1329
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 17,
+                "noise": 2484,
+                "pairs": [
+                  -2666,
+                  17,
+                  -811,
+                  137,
+                  1085
+                ],
+                "state": "unstable",
+                "threshold": 2484
+              }
+            },
+            "index_loss": {
+              "latency_us": {
+                "exceeded": 5,
+                "median": 76928,
+                "noise": 8415,
+                "pairs": [
+                  79733,
+                  75036,
+                  91858,
+                  70486,
+                  76928
+                ],
+                "state": "regression",
+                "threshold": 8415
+              },
+              "state": "regression",
+              "throughput_drop_bps": {
+                "exceeded": 5,
+                "median": 9343,
+                "noise": 78,
+                "pairs": [
+                  9264,
+                  9346,
+                  9343,
+                  9317,
+                  9376
+                ],
+                "state": "regression",
+                "threshold": 2000
+              }
+            },
+            "restored": {
+              "latency_us": {
+                "exceeded": 1,
+                "median": 919,
+                "noise": 2838,
+                "pairs": [
+                  -27,
+                  3100,
+                  1348,
+                  -478,
+                  919
+                ],
+                "state": "unstable",
+                "threshold": 2838
+              },
+              "state": "unstable",
+              "throughput_drop_bps": {
+                "exceeded": 0,
+                "median": 822,
+                "noise": 210,
+                "pairs": [
+                  371,
+                  1888,
+                  822,
+                  764,
+                  892
+                ],
+                "state": "within_tolerance",
+                "threshold": 2000
+              }
+            }
+          },
+          "filtered": [
+            0,
+            16383,
+            0
+          ],
+          "lock_p95_us": 139860,
+          "plan_blocks": [
+            4,
+            236,
+            4
+          ],
+          "queries_per_phase": 20480,
+          "windows": {
+            "baseline": {
+              "p50_us": 902,
+              "p95_us": 5534,
+              "p99_us": 9850,
+              "qps": 23833
+            },
+            "control": {
+              "p50_us": 866,
+              "p95_us": 5233,
+              "p99_us": 9995,
+              "qps": 25534
+            },
+            "index_loss": {
+              "p50_us": 19335,
+              "p95_us": 82019,
+              "p99_us": 158086,
+              "qps": 1628
+            },
+            "restored": {
+              "p50_us": 885,
+              "p95_us": 6402,
+              "p99_us": 12179,
+              "qps": 21864
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "schema": "pgchangeproof.stress-review/1",
+  "signer": "ca3656c3109cf43b"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "pgchangeproof.plan/0",
+  "fixture": "fixture.sql",
+  "migration": [
+    "lock.sql",
+    "pause.sql"
+  ],
+  "contracts": [
+    {
+      "id": "conserved",
+      "file": "conserved.sql"
+    },
+    {
+      "id": "linked",
+      "file": "linked.sql"
+    }
+  ],
+  "probe": "probe.sql",
+  "table": "public.accounts",
+  "columns": [
+    "id",
+    "balance"
+  ],
+  "samples": 200,
+  "keys": 1000,
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 100000,
+    "min_samples": 100
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "admission": false,
+  "binary_sha256": "1873efa2a1d4110310759e9dfc2d1051023f12deb220fc604288952e3e22cbcd",
+  "engine": "2.4.0",
+  "journal_head_sha256": "d78d85dc214c0a37ebcac30d2beca386f3b4855820c11a124c705926117d091d",
+  "key_sha256": "e8fbc5b307d520a72bf627b18f3cc08c2bf482ba374aacb30c89b7d6f0aba2ee",
+  "minutes": 1440,
+  "schema": "pgchangeproof.campaign-binding/1",
+  "set_sha256": "2a6ef6d19d7279930786d017fc7b32c08ce85389a8119aa402d9d44f4c7833df"
+}

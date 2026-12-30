@@ -1,0 +1,61 @@
+{
+  "schema": "pgchangeproof.report/0",
+  "verdict": "fail",
+  "policy": {
+    "max_wait_ms": 100,
+    "max_post_p95_us": 100000,
+    "min_samples": 100
+  },
+  "checks": [
+    {
+      "rule": "migration",
+      "status": "pass",
+      "detail": "Committed"
+    },
+    {
+      "rule": "contract_coverage",
+      "status": "pass",
+      "detail": "2 required assertions"
+    },
+    {
+      "rule": "contract.conserved",
+      "status": "pass",
+      "detail": "before true, after true, restored true"
+    },
+    {
+      "rule": "contract.linked",
+      "status": "pass",
+      "detail": "before true, after true, restored true"
+    },
+    {
+      "rule": "protected_rows",
+      "status": "fail",
+      "detail": "1000 to 1000 rows, 2 changed, 0 missing, 0 added, column coverage true"
+    },
+    {
+      "rule": "fresh_restore",
+      "status": "pass",
+      "detail": "1000 to 1000 rows, 0 changed, 0 missing, 0 added, column coverage true"
+    },
+    {
+      "rule": "baseline",
+      "status": "pass",
+      "detail": "200 successful, 0 errors, p95 2091 us"
+    },
+    {
+      "rule": "during",
+      "status": "pass",
+      "detail": "12 successful, 0 errors, p95 unavailable"
+    },
+    {
+      "rule": "post",
+      "status": "pass",
+      "detail": "200 successful, 0 errors, p95 2290 us"
+    },
+    {
+      "rule": "reader_wait",
+      "status": "pass",
+      "detail": "4 polls, 0 blocked, max observed 0 us, max gap 30091 us, limit 100 ms"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+ALTER TABLE public.accounts ADD CONSTRAINT balances_unique UNIQUE (balance) DEFERRABLE INITIALLY DEFERRED

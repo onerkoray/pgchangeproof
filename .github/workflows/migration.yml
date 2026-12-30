@@ -1,0 +1,196 @@
+name: Migration rehearsal
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, edited]
+  merge_group:
+    types: [checks_requested]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pcp-migration-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+env:
+  PCP_REQUIRE_CURRENT: "1"
+  PCP_EVENT_BOUND: "1"
+  PCP_REQUIRE_18: "1"
+  PCP_MAX_RISK: "49"
+  PCP_REQUIRE_SCHEMA_MATCH: "1"
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+  TRUEUP_ARCHIVE_URL: ${{ vars.TRUEUP_ARCHIVE_URL }}
+  PCP_BASE: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.sha }}
+jobs:
+  pg16:
+    name: Rehearse PostgreSQL 16
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    outputs:
+      seal: ${{ steps.delivery.outputs.seal }}
+    steps:
+      - name: Load reviewed engine and policy
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.PCP_BASE }}
+          persist-credentials: false
+          path: trusted
+      - name: Read proposed SQL
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          path: candidate
+          persist-credentials: false
+          sparse-checkout: changes
+      - name: Stage the ordered SQL with base contracts
+        run: python3 -I trusted/ci/stage.py candidate staged
+      - name: Run a fresh disposable worker
+        working-directory: trusted
+        run: bash ci/live.sh 16
+      - name: Bind evidence to this attempt
+        id: delivery
+        run: python3 -I trusted/ci/exchange.py seal delivery 16
+      - name: Archive PostgreSQL 16 evidence
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+        with:
+          name: pcp-pg16-${{ github.run_id }}-${{ github.run_attempt }}
+          path: delivery/
+          if-no-files-found: error
+          retention-days: 14
+  pg17:
+    name: Rehearse PostgreSQL 17
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    outputs:
+      seal: ${{ steps.delivery.outputs.seal }}
+    steps:
+      - name: Load reviewed engine and policy
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.PCP_BASE }}
+          persist-credentials: false
+          path: trusted
+      - name: Read proposed SQL
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          path: candidate
+          persist-credentials: false
+          sparse-checkout: changes
+      - name: Stage the ordered SQL with base contracts
+        run: python3 -I trusted/ci/stage.py candidate staged
+      - name: Run a fresh disposable worker
+        working-directory: trusted
+        run: bash ci/live.sh 17
+      - name: Bind evidence to this attempt
+        id: delivery
+        run: python3 -I trusted/ci/exchange.py seal delivery 17
+      - name: Archive PostgreSQL 17 evidence
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+        with:
+          name: pcp-pg17-${{ github.run_id }}-${{ github.run_attempt }}
+          path: delivery/
+          if-no-files-found: error
+          retention-days: 14
+  pg18:
+    name: Rehearse PostgreSQL 18
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    outputs:
+      seal: ${{ steps.delivery.outputs.seal }}
+    steps:
+      - name: Load reviewed engine and policy
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.PCP_BASE }}
+          persist-credentials: false
+          path: trusted
+      - name: Read proposed SQL
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          path: candidate
+          persist-credentials: false
+          sparse-checkout: changes
+      - name: Stage the ordered SQL with base contracts
+        run: python3 -I trusted/ci/stage.py candidate staged
+      - name: Run a fresh disposable worker
+        working-directory: trusted
+        run: bash ci/live.sh 18
+      - name: Bind evidence to this attempt
+        id: delivery
+        run: python3 -I trusted/ci/exchange.py seal delivery 18
+      - name: Archive PostgreSQL 18 evidence
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+        with:
+          name: pcp-pg18-${{ github.run_id }}-${{ github.run_attempt }}
+          path: delivery/
+          if-no-files-found: error
+          retention-days: 14
+  admission:
+    name: PgChangeProof merge gate
+    if: ${{ always() }}
+    needs: [pg16, pg17, pg18]
+    outputs:
+      allow: ${{ steps.verdict.outputs.allow }}
+      decision_sha256: ${{ steps.verdict.outputs.decision_sha256 }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Block incomplete rehearsals
+        env:
+          PG16: ${{ needs.pg16.result }}
+          PG17: ${{ needs.pg17.result }}
+          PG18: ${{ needs.pg18.result }}
+        run: |
+          if [[ "$PG16" != success || "$PG17" != success || "$PG18" != success ]]; then
+            echo '## BLOCK · Incomplete rehearsal or artifact upload' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - name: Load reviewed engine and policy
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.PCP_BASE }}
+          persist-credentials: false
+          path: trusted
+      - name: Read proposed SQL
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          path: candidate
+          persist-credentials: false
+          sparse-checkout: changes
+      - name: Stage the ordered SQL with base contracts
+        run: python3 -I trusted/ci/stage.py candidate staged
+      - name: Build reviewed verifier
+        working-directory: trusted
+        run: cargo build --locked
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: pcp-pg16-${{ github.run_id }}-${{ github.run_attempt }}
+          path: received/pg16
+          digest-mismatch: error
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: pcp-pg17-${{ github.run_id }}-${{ github.run_attempt }}
+          path: received/pg17
+          digest-mismatch: error
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: pcp-pg18-${{ github.run_id }}-${{ github.run_attempt }}
+          path: received/pg18
+          digest-mismatch: error
+      - name: Verify all three archives and enforce the base policy
+        id: verdict
+        env:
+          SEAL16: ${{ needs.pg16.outputs.seal }}
+          SEAL17: ${{ needs.pg17.outputs.seal }}
+          SEAL18: ${{ needs.pg18.outputs.seal }}
+          PCP_BIN: trusted/target/debug/pgchangeproof
+        run: python3 -I trusted/ci/exchange.py admit received staged/plan.json decision
+      - name: Archive the decision on pass or rejection
+        if: ${{ always() && (steps.verdict.outcome == 'success' || steps.verdict.outcome == 'failure') }}
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+        with:
+          name: pcp-decision-${{ github.run_id }}-${{ github.run_attempt }}
+          path: decision/
+          if-no-files-found: error
+          retention-days: 14

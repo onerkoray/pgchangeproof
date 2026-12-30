@@ -1,0 +1,169 @@
+name: Native builds and release qualification
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+"]  # Preview tags never enter production qualification.
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    name: Test and package (${{ matrix.target }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            target: x86_64-unknown-linux-gnu
+          - os: windows-2025
+            target: x86_64-pc-windows-msvc
+          - os: macos-15
+            target: aarch64-apple-darwin
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 35
+    env:
+      TARGET: ${{ matrix.target }}
+      PYTHONUTF8: "1"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Match the release tag and use portable build paths
+        run: python ci/candidate.py prepare
+      - name: Compile and run native contracts
+        run: |
+          cargo fmt --all --check
+          cargo clippy --workspace --all-targets --locked --target "$TARGET" -- -D warnings
+          cargo test --workspace --locked --target "$TARGET"
+          cargo build --release --locked --target "$TARGET"
+          python scripts/generate_sbom.py --check
+          python ci/candidate.py package
+      - name: Run the full Linux compatibility suite
+        if: runner.os == 'Linux'
+        run: python scripts/preflight.py --offline
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
+        with:
+          path: candidate/*.zip
+          name: candidate-${{ matrix.target }}-${{ github.run_attempt }}
+          if-no-files-found: error
+          retention-days: 14
+  rehearsal:
+    name: Release rehearsal (PostgreSQL ${{ matrix.pg }})
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        pg: [16, 17, 18]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: trusted
+          persist-credentials: false
+      - name: Rehearse the release commit
+        working-directory: trusted
+        env:
+          PG: ${{ matrix.pg }}
+          TRUEUP_ARCHIVE_URL: ${{ vars.TRUEUP_ARCHIVE_URL }}
+        run: |
+          python3 -I ci/stage.py . ../staged
+          bash ci/live.sh "$PG"
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
+        with:
+          name: release-pg${{ matrix.pg }}-${{ github.run_attempt }}
+          path: delivery/
+          if-no-files-found: error
+          retention-days: 14
+  qualify:
+    name: Bind release candidates to database evidence
+    needs: [build, rehearsal]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: release-pg*-${{ github.run_attempt }}
+          path: deliveries
+          digest-mismatch: error
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: candidate-*-${{ github.run_attempt }}
+          path: candidates
+          digest-mismatch: error
+      - name: Require current engine and three passing receipts
+        run: |
+          mkdir received
+          for pg in 16 17 18; do
+            mv "deliveries/release-pg$pg-$GITHUB_RUN_ATTEMPT" "received/pg$pg"
+          done
+          test -z "$(ls -A deliveries)"
+          cargo build --locked --release
+          python3 -I ci/qualification.py --received received --candidates candidates --verifier target/release/pgchangeproof --out qualification.zip
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
+        with:
+          name: qualification-${{ github.run_attempt }}
+          path: qualification.zip
+          if-no-files-found: error
+          retention-days: 14
+  provenance:
+    needs: [build, qualify]
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') && github.ref_protected
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: candidate-*-${{ github.run_attempt }}
+          path: candidates
+          digest-mismatch: error
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: qualification-${{ github.run_attempt }}
+          path: qualified
+          digest-mismatch: error
+      - name: Require exactly the three native packages
+        shell: bash
+        run: |
+          test -s qualified/qualification.zip
+          test "$(find candidates -mindepth 2 | wc -l)" -eq 3
+          for target in x86_64-unknown-linux-gnu x86_64-pc-windows-msvc aarch64-apple-darwin; do
+            test -s "candidates/candidate-$target-$GITHUB_RUN_ATTEMPT/pgchangeproof-$GITHUB_REF_NAME-$target.zip"
+          done
+      - name: Attest the complete candidate packages
+        id: provenance
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+        with:
+          subject-path: |
+            candidates/*/*.zip
+            qualified/qualification.zip
+          create-storage-record: false
+      - name: Verify repository, workflow and source identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUNDLE: ${{ steps.provenance.outputs.bundle-path }}
+        run: |
+          for file in candidates/*/*.zip qualified/qualification.zip; do
+            gh attestation verify "$file" --bundle "$BUNDLE" --repo "$GITHUB_REPOSITORY" \
+              --signer-workflow "$GITHUB_REPOSITORY/.github/workflows/release.yml" \
+              --source-ref "$GITHUB_REF" --source-digest "$GITHUB_SHA" --deny-self-hosted-runners
+          done
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
+        with:
+          path: ${{ steps.provenance.outputs.bundle-path }}
+          name: verified-provenance-${{ github.run_attempt }}
+          if-no-files-found: error
+          retention-days: 30

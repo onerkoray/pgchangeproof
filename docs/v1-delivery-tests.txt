@@ -1,0 +1,8 @@
+test_existing_package_preserved (__main__.Delivery.test_existing_package_preserved) ... ok
+test_reject_changes_before_replacement (__main__.Delivery.test_reject_changes_before_replacement) ... ok
+test_strict_inventory (__main__.Delivery.test_strict_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.570s
+
+OK
