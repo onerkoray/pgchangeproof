@@ -1,0 +1,90 @@
+{
+  "admission": false,
+  "builds": [
+    {
+      "artifacts": [
+        {
+          "artifact": "candidate-aarch64-apple-darwin-1",
+          "binary": "7a3ed13aef547e66b35a326cb083df8c2576f15ffea3a8096835b496b6745b8f",
+          "outer": "af3aeb7bbb32e8f073773f12ea1c244afcfd72c53fbd1a6db9777be381ea77f8",
+          "package": "bf47150041bb1191a89e5b1e34443a5f22d1a63d52a3bbf269b3d3d3a265c1c6"
+        },
+        {
+          "artifact": "candidate-x86_64-unknown-linux-gnu-1",
+          "binary": "5f2e24f1f5bd5f8dbf04170780d07d95928536be6e63b6b1b8384af1b0306314",
+          "outer": "217d5826d47b0a149e1b59c747eef87bfd94fdbabb9fa73f4ed259cd2a6fe988",
+          "package": "e472f1f28d1de6f25e28071e4a8133f93ad3e18b9ec12cd1fa9cd71a3a26db01"
+        },
+        {
+          "artifact": "candidate-x86_64-pc-windows-msvc-1",
+          "binary": "8ba15e8871521a5054802cb9f9d5a07116f00adf858c85769cef5105b0369a88",
+          "outer": "edf96fbb2a91c124b12f7aa3c4b11d1eb0b93f207e046dbf71fdc8e5861c867c",
+          "package": "c1cc42fd69dd1b618362f161c4012d93c6555705e9019212e9d77908e678aeea"
+        }
+      ],
+      "attempt": 1,
+      "commit": "c6d6e1e0666c248efc4d08b04099db38c53ab1e0",
+      "run": 52802063602
+    },
+    {
+      "artifacts": [
+        {
+          "artifact": "candidate-aarch64-apple-darwin-1",
+          "binary": "3bcb0284e58d96e984072e1464d722bbcaa8acf26012bb9142b5c6149f112cc0",
+          "outer": "de676fe4aea1079945a0e9b97d1b0ef8fb063ed1c1094b9a48eff3b934f30e53",
+          "package": "d0fea3d93f0f4f591a515c4dfe877288db0d668ea58731acaf183a0035d2c0a1"
+        },
+        {
+          "artifact": "candidate-x86_64-pc-windows-msvc-1",
+          "binary": "1bc12c8d2e305a126f8ff06eae5ee94f5226fb7a9ce6e711b9e1f659cb1077c7",
+          "outer": "c4ec765ff58c00f3b8760f4414c1beb2d467a4d49a4fdd2692a62e54d3f25b96",
+          "package": "a0aa3104772858d6b60f950ca4cab5f6afe586c4292da2d5749da338bea0568b"
+        },
+        {
+          "artifact": "candidate-x86_64-unknown-linux-gnu-1",
+          "binary": "5f2e24f1f5bd5f8dbf04170780d07d95928536be6e63b6b1b8384af1b0306314",
+          "outer": "ba5be4124262c6bad27b0c6203c073c571d7d28e47febad2a84ece9897fb86d2",
+          "package": "e472f1f28d1de6f25e28071e4a8133f93ad3e18b9ec12cd1fa9cd71a3a26db01"
+        }
+      ],
+      "attempt": 1,
+      "commit": "5a9cbff739a3c02a2f809d5211d189c614481c31",
+      "run": 52802709513
+    }
+  ],
+  "campaign": {
+    "admission": false,
+    "campaign_binary_sha256": "1873efa2a1d4110310759e9dfc2d1051023f12deb220fc604288952e3e22cbcd",
+    "candidate_binary_sha256": "5f2e24f1f5bd5f8dbf04170780d07d95928536be6e63b6b1b8384af1b0306314",
+    "engine": "2.4.0",
+    "limits_passed": true,
+    "matched_and_passed": false,
+    "same_binary": false,
+    "schema": "pgchangeproof.campaign-match/1"
+  },
+  "pull_request": {
+    "artifacts": [
+      {
+        "artifact": "pcp-decision-52802059757-1",
+        "outer": "b4a701f9e8179f9831f256c9741b156bd7985160727e3b12ea33d51e421a61a2"
+      },
+      {
+        "artifact": "pcp-pg16-52802059757-1",
+        "outer": "7c9b0047ceed7f295c5a0883e0f8b6695f3455bbe13a5daf2ccb506a31c02000"
+      },
+      {
+        "artifact": "pcp-pg17-52802059757-1",
+        "outer": "e9faa468a45012774b2899e4cf60bb230ddf69b782e6230b412051d72aa6c00b"
+      },
+      {
+        "artifact": "pcp-pg18-52802059757-1",
+        "outer": "ef77244882108f94babf4ef6dd43c5e2e6bfe892e7123e843c9507478adf970c"
+      }
+    ],
+    "attempt": 1,
+    "commit": "c6d6e1e0666c248efc4d08b04099db38c53ab1e0",
+    "run": 52802059757
+  },
+  "repository": "onerkoray/pgchangeproof",
+  "schema": "pgchangeproof.hosted-review/1"
+}

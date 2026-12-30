@@ -61,8 +61,8 @@ def decide(limits,observed):
                   if (v<limits[k] if k.startswith("min_") else v>limits[k]))
 
 
-def assess(run,pin,minutes=1440,cli=CLI):
-    progress,final=journal.reconcile(run,pin,minutes,cli)
+def assess(run,pin,minutes=1440,cli=CLI,*,bound_binary=None):
+    progress,final=journal.reconcile(run,pin,minutes,cli,binary=bound_binary)
     raw=read(run/"acceptance.json",8192)
     _,committed=journal.recorded_engine(run/"journal",minutes)
     exact(journal.digest(raw),committed)

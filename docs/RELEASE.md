@@ -2,7 +2,7 @@
 
 ## Trust model
 
-The public-key files in this snapshot identify local experiments. This candidate has no production signature or public GitHub release. Keep the production approver, release signer and evidence producer under independent custody. Protect the reviewed checkout and trusted CLI on each station. Treat the downloaded files as data. The promotion tools never execute a downloaded candidate.
+The public-key files in this snapshot identify local experiments. Preview 2 is public and carries lab signatures only. The [hosted review](HOSTED-2.4.0.md) separates subsequent builds from the original campaign. Keep the production approver, release signer and evidence producer under independent custody. Protect the reviewed checkout and trusted CLI on each station. Treat the downloaded files as data. The promotion tools never execute a downloaded candidate.
 
 ## Daily prerequisite
 

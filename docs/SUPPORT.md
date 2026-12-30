@@ -12,13 +12,13 @@ Other major versions are rejected. The recorded patch versions are listed in the
 
 ## Platforms
 
-| Platform | Offline commands | Live Docker rehearsal | Status in this candidate |
+| Platform | Offline commands | Live Docker rehearsal | Status across preview and hosted tests |
 | --- | --- | --- | --- |
 | Linux x86-64, GNU | Yes | Yes, with cgroup v2 | Built and tested |
 | Linux x86-64, musl | Yes | Not packaged | Built and tested offline |
 | Windows x86-64, GNU | Yes | No | Cross-compiled. Offline commands tested under Wine |
-| Windows x86-64, MSVC | Yes | No | Built by the hosted workflow. Not executed here |
-| macOS on Apple silicon | Yes | No | Built by the hosted workflow. Not executed here |
+| Windows x86-64, MSVC | Yes | No | [Hosted tests and packaging passed](HOSTED-2.4.0.md) |
+| macOS on Apple silicon | Yes | No | [Hosted tests and packaging passed](HOSTED-2.4.0.md) |
 
 Live commands need PostgreSQL server and client tools of the same patch version. The Python tools need Python 3.11 or later and no additional packages. Building from source needs Rust 1.89.
 

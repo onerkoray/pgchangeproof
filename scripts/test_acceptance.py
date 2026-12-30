@@ -14,6 +14,7 @@ import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import daily_assess as daily
+import campaign_match
 import journal
 from privacy import inspect_bytes, scan
 from recovery_review import ROOT, collect
@@ -29,6 +30,26 @@ class Criteria(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.tmp = Path(folder.name)
         self.raw = (ROOT/"ops/acceptance.json").read_bytes()
+
+    def test_candidate_binding_is_diagnostic_only(self):
+        report = dict(daily_profile=True, minutes=1440, criteria_sha256=journal.digest(self.raw),
+                      accepted=True)
+        a, b = "a" * 64, "b" * 64
+        for current, passed, expected in [(a,True,True), (a,False,False), (b,True,False)]:
+            result = campaign_match.compare(current, a, dict(report, accepted=passed))
+            self.assertIs(result["matched_and_passed"], expected)
+            self.assertIs(result["admission"], False)
+        for invalid in [dict(minutes=10), dict(daily_profile=False), dict(criteria_sha256=b)]:
+            with self.assertRaises(ValueError):
+                campaign_match.compare(a, a, dict(report, **invalid))
+        with self.assertRaises(ValueError):
+            campaign_match.compare(None, None, report)
+
+    def test_reject_candidate_before_unpacking(self):
+        candidate = self.tmp / "wrong.zip"
+        candidate.write_bytes(b"not a package")
+        with self.assertRaises(ValueError):
+            campaign_match.candidate_digest(candidate, "0" * 64)
 
     def test_canary_commits_to_the_published_limits(self):
         engine,committed = journal.recorded_engine(CANARY/"journal",10)

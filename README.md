@@ -8,9 +8,9 @@ PgChangeProof rehearses PostgreSQL migrations on synthetic data before you merge
 
 ### Hosted checks after publication
 
-[PR #1](https://github.com/onerkoray/pgchangeproof/pull/1) passed [three PostgreSQL rehearsals and the merge gate](https://github.com/onerkoray/pgchangeproof/actions/runs/52802059757). The [Windows MSVC](https://github.com/onerkoray/pgchangeproof/actions/runs/52802063602/job/163441789535) and [Linux GNU](https://github.com/onerkoray/pgchangeproof/actions/runs/52802063602/job/163441789086) jobs built, tested and packaged the corrected CLI on native runners. These checks cover the post-preview commit. The original Preview 2 downloads retain the lab build.
+[PR #1](https://github.com/onerkoray/pgchangeproof/pull/1) passed the PostgreSQL 16, 17 and 18 merge gate. Native tests and packaging passed on Linux, Windows and Apple Silicon in both [the macOS 15 matrix](https://github.com/onerkoray/pgchangeproof/actions/runs/52802063602) and [the macOS 26 matrix](https://github.com/onerkoray/pgchangeproof/actions/runs/52802709513).
 
-See the [native build history](https://github.com/onerkoray/pgchangeproof/actions/workflows/release.yml) for Apple Silicon and subsequent runs. The merge queue trial, independent-host failover and production signing remain open.
+The hosted Linux executable differs from the one in the signed 24-hour lab campaign. The selected release binary needs its own uninterrupted day. See the [hosted review](docs/HOSTED-2.4.0.md) for package hashes, reproduction steps and open conditions. Preview 2 downloads retain the original lab build.
 
 ## Start here
 

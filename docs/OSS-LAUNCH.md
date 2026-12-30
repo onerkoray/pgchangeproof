@@ -1,6 +1,6 @@
 # Public launch checklist
 
-Preview 2 is available for evaluation with the original lab evidence. The following controls track production readiness. See [validation](VALIDATION-2.4.0.md) for the remaining limitations.
+Preview 2 is available for evaluation with the original lab evidence. The following controls track production readiness. See the [hosted review](HOSTED-2.4.0.md) and [original lab results](VALIDATION-2.4.0.md).
 
 - Review the exact repository export and all nested archives with the privacy scanner. Exclude lab binaries, signed snapshot inventories, private keys, build caches and old local history from the initial source commit.
 - Reproduce the offline contracts and hosted Linux, Windows and Apple Silicon jobs. Exercise the Docker workers under the review policy on the intended runners.
