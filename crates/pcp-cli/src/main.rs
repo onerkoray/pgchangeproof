@@ -45,7 +45,7 @@ struct Cli {
 #[derive(Subcommand)]
 enum Action {
     /// Require all submitted PostgreSQL majors to pass their original and independent merge policies.
-    Gate(gate::Args),
+    Gate(Box<gate::Args>),
     /// Assess a local promotion snapshot without connecting to a server or changing roles.
     HaCheck(ha::Args),
     /// Summarize repeated signed paired workloads. Diagnostic only.
@@ -242,7 +242,7 @@ fn entry(code: &mut u8) -> Result<u8> {
     let cli = Cli::parse();
     ctrlc::set_handler(|| CANCELED.store(true, Ordering::Release))?;
     match cli.command {
-        Action::Gate(args) => gate::run(args, code),
+        Action::Gate(args) => gate::run(*args, code),
         Action::HaCheck(args) => ha::run(args, code),
         Action::Stress(args) => stress::run(args, code),
         Action::Contention(args) => contention::run(args, code),
