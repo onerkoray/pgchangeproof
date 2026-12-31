@@ -2,6 +2,8 @@
 
 [Interactive demo](https://pgchangeproof.korayoner.dev/#demo) · [Dashboard](https://pgchangeproof.korayoner.dev/#dashboard) · [Documentation](https://pgchangeproof.korayoner.dev/#docs) · [Preview downloads](https://github.com/onerkoray/pgchangeproof/releases/tag/v2.4.0-preview.2) · [Open source directory](https://oss.korayoner.dev/#pgchangeproof)
 
+[Cite v2.4.0-preview.2](CITATION.cff) · [DOI 10.5281/zenodo.25832558](https://doi.org/10.5281/zenodo.25832558)
+
 PgChangeProof rehearses PostgreSQL migrations on synthetic data before you merge them. It records which statements committed, checks your data contracts, measures reader waits and writes portable evidence for review. The merge workflow requires PostgreSQL 16, 17 and 18 to pass independently.
 
 **Public preview for evaluation only.** The 24-hour lab campaign passed. This build has no production signature. The included public keys identify lab evidence only. See the [lab validation report](docs/VALIDATION-2.4.0.md) for the original scope and limitations.
