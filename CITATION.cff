@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use version 2.4.0-preview.2, please cite this release."
+type: software
+title: "PgChangeProof. PostgreSQL migration rehearsals on synthetic data"
+doi: "10.5281/zenodo.25832558"
+version: "2.4.0-preview.2"
+date-released: "2026-12-30"
+authors:
+  - family-names: "Öner"
+    given-names: "Koray"
+    orcid: "https://orcid.org/0009-0005-8730-3577"
+license: Apache-2.0
+repository-code: "https://github.com/onerkoray/pgchangeproof"
+url: "https://github.com/onerkoray/pgchangeproof/releases/tag/v2.4.0-preview.2"
+commit: "14d84c226c0b3f10ac41f1732e6c5cf2ed36f1d9"
